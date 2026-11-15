@@ -17,7 +17,6 @@ def get_url_list(url):
     url_list=[]
     response=requests.get(url)
     text= etree.HTML(response.content)
-    #text = re.sub(r"[()（）\[\]【】〖〗{}｛｝]", "", text)
     content_list=text.xpath("/html/body/div[1]/div[2]/div[2]/div/div/div[3]/div[1]/ul/li")
     for content in content_list:
         href = content.xpath("string(./a/@href)").strip()
@@ -66,34 +65,39 @@ def get_fujian(url):
 def get_publisher(url):
     response=requests.get(url)
     text=etree.HTML(response.content)
+    publishers=[]
     notice_items = text.xpath("//div[1]/div[2]/div[2]/div/div/div[3]/div[1]/ul/li")
     for item in notice_items:
         publisher= "".join(item.xpath("./text()")).strip()
-    print(publisher)
-    return publisher
+        publishers.append(publisher)
 
 if __name__=="__main__":
 
     informations=[]
     for i in range(1, 51):
+        count=0
         page_url=get_page_url(i)
-        get_publisher(page_url)
-    #     url_list=get_url_list(page_url)
-    #     for url in url_list:
-    #         get_publisher(url)
-    #         title=get_title(url)
-    #         body_text=get_body_text(url)
-    #         date=get_date(url)
-    #         fujian=get_fujian(url)
-    #         informations.append({
-    #             "title":title,
-    #             "body_text":body_text,
-    #             "url":url,
-    #             "date":date,
-    #             "fujian":fujian,
-    #         })
+        publisher_list=get_publisher(page_url)
+        url_list=get_url_list(page_url)
+        for url in url_list:
+            get_publisher(url)
+            title=get_title(url)
+            body_text=get_body_text(url)
+            date=get_date(url)
+            fujian=get_fujian(url)
+            publisher=publisher_list[count]
+            count+=1
+            informations.append({
+                "附件名称":title,
+                "正文内容":body_text,
+                "链接":url,
+                "日期":date,
+                "附件信息":fujian,
+            })
+        print(f"第{i+1}页已经爬取完毕！")
+    with open("jiaowuchu.csv",'w',encoding="utf-8-sig",newline="")as f:
+        fieldname=['附件名称','正文内容','链接','日期','附件信息']
+        writer=csv.DictWriter(f,fieldname=fieldname)
         
-    # df=pd.DataFrame(informations)
-    # df.to_csv("福大教务处.csv",index=False,encoding="utf-8-sig")
 
             
