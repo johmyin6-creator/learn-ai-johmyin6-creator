@@ -1,0 +1,1442 @@
+{
+  "total": 65,
+  "rows": [
+    {
+      "anchor": "b9770f4d-f586-4373-bdac-ce6389065946",
+      "img": "https://summer-resource.obs.cn-north-4.myhuaweicloud.com:443/org-LOGO_48da873acdb34fc784fdb459e051277f.png?AccessKeyId=PVWAQ81YUWFDVEUNOSXR&Expires=1881230643&Signature=sIeLf%2FHMJQWqiMU9aSeEIU6ALzg%3D",
+      "title": "openEuler 社区",
+      "titleEN": "openEuler",
+      "url": "https://www.openeuler.org/zh/",
+      "urlEN": "https://www.openeuler.org/en/",
+      "description": "openEuler是由开放原子开源基金会孵化及运营的开源项目，面向数字基础设施的操作系统，支持服务器、云计算、边缘计算、嵌入式等应用场景，支持多样性计算，致力于提供安全、稳定、易用的操作系统。通过为应用提供确定性保障能力，支持OT领域应用及OT与ICT的融合。",
+      "descriptionEn": "openEuler is an open source operating system designed for digital infrastructure. openEuler supports a diverse range of devices, and covers various application scenarios, and interfaces with other OSs such as OpenHarmony, achieving ecosystem interoperability through shared capabilities. With a unified OS architecture supporting all mainstream computing architectures, openEuler is one of the best open source OSs for diverse computing powers. It introduces the concept of the versatile-scenario OS, which achieves flexible version build and service composition through a full-stack atomization decoupling and Lego-style architecture, making it ideal for servers, cloud computing, edge computing, and embedded systems. ",
+      "full_des": "openEuler是由开放原子开源基金会孵化及运营的开源项目，面向数字基础设施的操作系统，支持服务器、云计算、边缘计算、嵌入式等应用场景，支持多样性计算，致力于提供安全、稳定、易用的操作系统。通过为应用提供确定性保障能力，支持OT领域应用及OT与ICT的融合。",
+      "full_desEN": "openEuler is an open source operating system designed for digital infrastructure. openEuler supports a diverse range of devices, and covers various application scenarios, and interfaces with other OSs such as OpenHarmony, achieving ecosystem interoperability through shared capabilities. With a unified OS architecture supporting all mainstream computing architectures, openEuler is one of the best open source OSs for diverse computing powers. It introduces the concept of the versatile-scenario OS, which achieves flexible version build and service composition through a full-stack atomization decoupling and Lego-style architecture, making it ideal for servers, cloud computing, edge computing, and embedded systems. ",
+      "tech_tag": "[[\"os\",\"Linux\"],[\"os\",\"Complier\"],[\"os\",\"RISC-V\"],[\"datas\",\"Embedded Database\"]]",
+      "domain_tag": "[\"C#\",\"C++\",\"Java\",\"Python\"]",
+      "mail_list": [],
+      "email": "contact@openeuler.io",
+      "emailEN": "contact@openeuler.io",
+      "mainRepo": [
+        "https://gitee.com/openeuler/"
+      ],
+      "programNum": 0,
+      "supportLanguage": 0,
+      "license": [
+        "MulanPSL"
+      ],
+      "canPublishDirection": -1
+    },
+    {
+      "anchor": "c6db8ca1-273e-4ba9-b5b7-d0bf10dee1eb",
+      "img": "https://summer-resource.obs.cn-north-4.myhuaweicloud.com:443/org-LOGO_c4e008205039443dbca4fc8db6ee1307.png?AccessKeyId=PVWAQ81YUWFDVEUNOSXR&Expires=1881230643&Signature=YqB6DI3Gb5DWcn0OhRjF5EU4SjI%3D",
+      "title": "昇思MindSpore",
+      "titleEN": "",
+      "url": "https://www.mindspore.cn",
+      "urlEN": "",
+      "description": "昇思MindSpore是新一代覆盖端边云全场景的开源AI框架，旨在开创全新的AI编程范式，降低开发者门槛，为开发者打造开发友好、运行高效、部署灵活的AI框架，推动人工智能生态繁荣发展。",
+      "descriptionEn": "",
+      "full_des": "昇思MindSpore是新一代覆盖端边云全场景的开源AI框架，旨在开创全新的AI编程范式，降低开发者门槛，为开发者打造开发友好、运行高效、部署灵活的AI框架，推动人工智能生态繁荣发展。昇思在致力于技术创新的同时，着力打造学习型社区环境，希望凝聚开发者力量共建社区，与开发者共同学习和成长。",
+      "full_desEN": "",
+      "tech_tag": "[[\"datas\",\"AI\"],[\"datas\",\"Deep Learning\"]]",
+      "domain_tag": "[\"Python\"]",
+      "mail_list": [],
+      "email": "contact@public.mindspore.cn",
+      "emailEN": "",
+      "mainRepo": [
+        "https://gitee.com/mindspore/mindspore"
+      ],
+      "programNum": 0,
+      "supportLanguage": 1,
+      "license": [
+        "Apache 2.0"
+      ],
+      "canPublishDirection": -1
+    },
+    {
+      "anchor": "4db41f94-f35e-48cd-b6d9-cd5512f5a213",
+      "img": "https://summer-resource.obs.cn-north-4.myhuaweicloud.com:443/org-LOGO_8ca09729684f4ce1a6748098b4d131e1.png?AccessKeyId=PVWAQ81YUWFDVEUNOSXR&Expires=1881230643&Signature=THtTUrUwnoiFOZ22lnA1zniNWAI%3D",
+      "title": "龙蜥社区OpenAnolis",
+      "titleEN": "OpenAnolis",
+      "url": "https://openanolis.cn",
+      "urlEN": "https://openanolis.cn",
+      "description": "龙蜥社区（OpenAnolis）成立于 2020 年 9 月，是面向国际的开源操作系统根社区与创新平台。社区立足云计算打造数字创新基石，汇聚企事业单位、高等院校、科研单位、个人开发者等多元角色，持续推动软、硬件及应用生态繁荣发展。2026 年，龙蜥社区正式升级为 AI 原生操作系统社区，以“AI 原生 + 云智融合”为核心战略，引领下一代 Agentic 操作系统的演进方向，让操作系统从“承载 AI”走向“理解 AI、调度 AI、协同 AI”。",
+      "descriptionEn": "OpenAnolis Community was established in September 2020 as an international, foundational open-source operating system community and innovation platform. Grounded in cloud computing to build the cornerstone of digital innovation, the community brings together a wide range of stakeholders — enterprises, public institutions, universities, research institutes, and individual developers — to continuously drive the prosperity of software, hardware, and application ecosystems. In 2026, OpenAnolis officially transformed into an AI-native operating system community, adopting \"AI-native + cloud-AI convergence\" as its core strategy to lead the evolution of next-generation Agentic OS, enabling operating systems to transition from merely \"hosting AI\" to \"understanding AI, orchestrating AI, and collaborating with AI.\"",
+      "full_des": "龙蜥操作系统（Anolis OS）搭载了ANCK 版本的内核，性能和稳定性经过历年“双 11”历练，能为云上典型用户场景带来 40% 的综合性能提升，故障率降低 50%，兼容 Linux 生态，支持一键迁移，并提供全栈国密能力。最新 Anolis OS 23 版本已发布，新增对智能计算的全面支持，内置 rpm 格式的 AI 组件、主流 AI 框架 tensorflow2、pytorch ，支持一键安装 nvidia GPU 驱动、CUDA 库等。龙蜥社区将基于 Anolis OS 23 构建 AI 容器镜像生态，提供主流的 AI 训练/推理镜像，并发布开箱即用的 modelscope / huggingface AI 大模型实践镜像，稳步提升 AI 的支持蓝图。\n下载体验链接：https://openanolis.cn/download",
+      "full_desEN": "Anolis OS, powered by the ANCK kernel, has been battle-tested through multiple Singles' Day (11.11) shopping festivals. It delivers a 40% overall performance improvement for typical cloud workloads, reduces failure rates by 50%, maintains full compatibility with the Linux ecosystem, supports one-click migration, and provides a complete suite of China's national cryptographic standards (SM series). The latest release, Anolis OS 23, adds comprehensive support for intelligent computing with built-in RPM-packaged AI components, mainstream AI frameworks including TensorFlow 2 and PyTorch, and one-click installation of NVIDIA GPU drivers and CUDA libraries. The OpenAnolis community is building an AI container image ecosystem on top of Anolis OS 23, offering mainstream AI training and inference images along with ready-to-use images featuring ModelScope and Hugging Face large model workflows, steadily expanding its AI support roadmap.\nDownload and try it here：https://openanolis.cn/download",
+      "tech_tag": "[[\"os\",\"Linux\"],[\"os\",\"RISC-V\"],[\"os\",\"x86\"],[\"codelang\",\"Programming Language\"]]",
+      "domain_tag": "[\"C\",\"C++\",\"Java\",\"Python\"]",
+      "mail_list": [],
+      "email": "developers@openanolis.org",
+      "emailEN": "developers@openanolis.org",
+      "mainRepo": [
+        "https://gitee.com/anolis"
+      ],
+      "programNum": 3,
+      "supportLanguage": 0,
+      "license": [
+        "https://gitee.com/src-anolis-os/anolis-release/blob/a8/MulanPSL"
+      ],
+      "canPublishDirection": 1
+    },
+    {
+      "anchor": "22d73285-4482-4613-b94d-e026d3159f4b",
+      "img": "https://summer-resource.obs.cn-north-4.myhuaweicloud.com:443/org-LOGO_8cfd38ccffbb4f3e9f1fd43b4d375ebc.png?AccessKeyId=PVWAQ81YUWFDVEUNOSXR&Expires=1881230643&Signature=jegsbVRjog1vTwugZEGJw9dHnUI%3D",
+      "title": "openGauss 社区",
+      "titleEN": "",
+      "url": "https://opengauss.org/zh/",
+      "urlEN": "",
+      "description": "openGauss是一款开源关系型数据库管理系统，采用木兰宽松许可证v2发行。openGauss内核深度融合华为在数据库领域多年的经验，结合企业级场景需求，持续构建竞争力特性。同时openGauss也是一个开源的数据库平台，鼓励社区贡献、合作。",
+      "descriptionEn": "",
+      "full_des": "openGauss是一款开源关系型数据库管理系统，采用木兰宽松许可证v2发行。openGauss内核深度融合华为在数据库领域多年的经验，结合企业级场景需求，持续构建竞争力特性。同时openGauss也是一个开源的数据库平台，鼓励社区贡献、合作。",
+      "full_desEN": "",
+      "tech_tag": "[[\"os\",\"CentOS\"],[\"os\",\"ARM\"],[\"os\",\"Linux\"],[\"os\",\"x86\"]]",
+      "domain_tag": "[\"C++\",\"C\",\"Java\",\"SQL\"]",
+      "mail_list": [],
+      "email": "contact@opengauss.org",
+      "emailEN": "",
+      "mainRepo": [
+        "https://gitee.com/opengauss"
+      ],
+      "programNum": 0,
+      "supportLanguage": 1,
+      "license": [
+        "木兰宽松许可证v2"
+      ],
+      "canPublishDirection": -1
+    },
+    {
+      "anchor": "8d995d4c-b188-4690-9a53-c022dc7c19e3",
+      "img": "https://summer-resource.obs.cn-north-4.myhuaweicloud.com:443/org-LOGO_ac74ea0ae7834beaa9375c692692da91.png?AccessKeyId=PVWAQ81YUWFDVEUNOSXR&Expires=1881230643&Signature=0jZL7oxjaWvvZS4m1q9yMWScfBs%3D",
+      "title": "RuyiAI",
+      "titleEN": "RuyiAI",
+      "url": "https://www.ruyiai.org/",
+      "urlEN": "https://www.ruyiai.org/",
+      "description": "中国科学院软件研究所智能软件研究中心推出 RuyiAI 系统软件栈（以下简称 RuyiAI ）。当前，RISC-V 凭借开放、可扩展的特点，已经成为 AI 算力平台的重要发展方向。然而，AI 系统软件生态的各个层级对 RISC-V 的支持与适配仍存在明显不足。RuyiAI 面向 RISC-V 指令集架构，致力于构建统一、高效、可扩展的人工智能系统软件栈，为 AI 模型在各类 RISC-V 平台部署筑牢软件根基。",
+      "descriptionEn": "The Intelligent Software Research Center of the Institute of Software, Chinese Academy of Sciences (ISCAS) has launched the RuyiAI System Software Stack (RuyiAI). With its open and extensible architecture, RISC-V has emerged as a key development trajectory for AI compute platforms. However, support and adaptation for RISC-V across all layers of the AI system software ecosystem remain significantly underdeveloped. RuyiAI is dedicated to building a unified, efficient, and scalable AI system software stack, and providing a solid software foundation for the deployment of AI models across diverse RISC-V platforms.",
+      "full_des": "RuyiAI 以 PyTorch 和 MLIR 为生态锚点，以 RuyiAI Compiler 、RuyiAI Library 和 RuyiAI DSL 为关键组件，搭配推理框架、硬件抽象层与运行时环境，形成端到端的推理部署方案。其中，RuyiAI Compiler 负责接入 AI 模型并进行多级编译优化；RuyiAI Library 聚焦关键算子的极致性能优化；RuyiAI DSL 针对灵活的融合算子提供高性能实现。各关键组件相互协同，形成统一的推理部署体系，推动 RuyiAI 成为 RISC-V AI 系统软件栈的新起点。\n此外，RuyiAI 团队积极联动多方伙伴推进技术合作与生态落地，构建全方位、多层次的协同体系。通过与上游社区、产业伙伴及高校团队的持续合作，RuyiAI 正不断完善面向 RISC-V 的人工智能系统软件生态。未来，RuyiAI 将以产业真实应用需求为牵引，维护关键软件生态，持续迭代完善核心组件，紧贴产业实际场景推动软硬件协同演进，携手合作伙伴，共建开放共赢的 RISC-V AI 产业生态。",
+      "full_desEN": "RuyiAI anchors its ecosystem on PyTorch and MLIR, with the RuyiAI Compiler, RuyiAI Library, and RuyiAI DSL as its core components. Complemented by an inference framework, a hardware abstraction layer, and a runtime environment, it forms an end-to-end inference and deployment solution.\nSpecifically, the RuyiAI Compiler is responsible for ingesting AI models and performing multi-level compilation optimization; the RuyiAI Library focuses on peak performance optimization for key operators; and the RuyiAI DSL delivers high-performance implementations for flexible fused operators. These core components work in synergy to form a unified inference and deployment system, establishing RuyiAI as a new starting point for RISC-V AI system software stacks.\nFurthermore, the RuyiAI team actively collaborates with a wide range of partners to advance technical cooperation and ecosystem adoption, building a comprehensive, multi-level collaboration framework. Through ongoing partnerships with upstream communities, industry partners, and academic teams, RuyiAI continues to refine the AI system software ecosystem for RISC-V.\nGoing forward, driven by real-world industrial application demands, RuyiAI will sustain key software ecosystems, iteratively improve its core components, and advance the co-evolution of software and hardware aligned with practical industrial scenarios. Together with its partners, RuyiAI will build an open, win-win RISC-V AI industrial ecosystem.",
+      "tech_tag": "[[\"os\",\"Compiler\"],[\"datas\",\"AI\"],[\"codelang\",\"Programming Language\"],[\"os\",\"RISC-V\"]]",
+      "domain_tag": "[\"C++\",\"Python\",\"Shell\"]",
+      "mail_list": [],
+      "email": "ruyiai-stack@outlook.com",
+      "emailEN": "ruyiai-stack@outlook.com",
+      "mainRepo": [
+        "https://github.com/RuyiAI-Stack"
+      ],
+      "programNum": 0,
+      "supportLanguage": 0,
+      "license": [
+        "Apache-2.0"
+      ],
+      "canPublishDirection": 1
+    },
+    {
+      "anchor": "966d75b6-6602-41a3-a30c-f1cb0e4fb754",
+      "img": "https://summer-resource.obs.cn-north-4.myhuaweicloud.com:443/org-LOGO_79aa574ee3bf4f8ba2c096f977ad5da7.png?AccessKeyId=PVWAQ81YUWFDVEUNOSXR&Expires=1881230643&Signature=bLxQOp3uA%2FAt%2FdhNzc%2BKni%2FXPKk%3D",
+      "title": "Cloudpods",
+      "titleEN": "",
+      "url": "https://www.cloudpods.org",
+      "urlEN": "",
+      "description": "Cloudpods是一个开源、云原生的多云和私有云融合平台",
+      "descriptionEn": "",
+      "full_des": "Cloudpods是一个开源的Golang实现的云原生的融合多云/混合云的云平台，也就是一个“云上之云”。Cloudpods不仅可以管理本地的虚拟机和物理机资源，还可以管理多个云平台和云账号。Cloudpods隐藏了这些异构基础设施资源的数据模型和API的差异，对外暴露了一套统一的API，允许用户就像用一个云一样地访问多云。从而大大降低了访问多云的复杂度，提升了管理多云的效率。",
+      "full_desEN": "",
+      "tech_tag": "[[\"os\",\"KVM\"],[\"dev\",\"AIOps\"],[\"os\",\"Linux\"],[\"os\",\"QEMU\"]]",
+      "domain_tag": "[\"Go\"]",
+      "mail_list": [
+        "lizexi@yunion.cn",
+        "qiujian@yunion.cn"
+      ],
+      "email": "operation@yunion.cn",
+      "emailEN": "",
+      "mainRepo": [
+        "https://github.com/yunionio/cloudpods"
+      ],
+      "programNum": 0,
+      "supportLanguage": 1,
+      "license": [
+        "Apache License"
+      ],
+      "canPublishDirection": -1
+    },
+    {
+      "anchor": "03c26314-96aa-44b6-acf2-8e717aaee807",
+      "img": "https://summer-resource.obs.cn-north-4.myhuaweicloud.com:443/org-LOGO_eae495f747084f09a81d7108e2a6809c.png?AccessKeyId=PVWAQ81YUWFDVEUNOSXR&Expires=1881230643&Signature=SVQ3BK3Dif8ZL82g12gxdBiTY5A%3D",
+      "title": "RustSBI",
+      "titleEN": "",
+      "url": "https://rustsbi.com",
+      "urlEN": "",
+      "description": "RustSBI 是面向 RISC-V 架构的开源固件社区，核心项目以 Rust 实现 Supervisor Binary Interface（SBI），可运行在 M-mode 或 HS-mode，为操作系统内核、虚拟化软件和模拟器提供统一底层接口。社区围绕 rustsbi 主仓库，维护核心库、原型化固件、平台适配、测试工具、文档与公开报告，并通过 issue、discussion 等方式协作。RustSBI 重视安全性、可扩展性和嵌入式 Rust 生态适配，适用于裸机启动、教学实验、SoC 移植、虚拟化与可信系统研究。作为社区驱动的基础软件项目，RustSBI 不仅提供可复用的 SBI 实现，也沉淀了 RISC-V 固件开发经验，推动 Rust 在底层系统软件中的实践。",
+      "descriptionEn": "",
+      "full_des": "RustSBI 是面向 RISC-V 架构的开源固件与启动环境项目，目标是使用 Rust 语言实现安全、可扩展、易移植的 Supervisor Binary Interface（SBI）支持。SBI 是 RISC-V 特权架构中连接操作系统内核与底层机器环境的重要接口，负责为运行在 S-mode 或 VS-mode 的软件提供启动、定时器、中断、IPI、远程 fence、系统复位等基础能力。RustSBI 正是围绕这一关键接口展开，通过 Rust 的类型系统、模块化抽象和嵌入式生态能力，为 RISC-V 裸机平台、虚拟化软件、模拟器和操作系统实验环境提供统一的底层支撑。\n\n从项目形态上看，RustSBI 并不是单一的固件镜像，而是一套围绕 SBI 规范构建的生态化基础软件。其核心仓库 rustsbi 提供 SBI 实现所需的 trait、扩展抽象和实现生成机制，可作为库被不同平台、bootloader、hypervisor 或 emulator 集成。对于希望快速适配硬件平台的开发者，RustSBI 还提供 Prototyper 思路，用于在较短时间内构建可启动的 SBI 环境；对于有深度平台需求的厂商或研究团队，也可以基于核心库开发独立的、面向特定 SoC 或开发板的 RustSBI 实现。这种“核心库 + 平台适配 + 工具生态”的设计，使 RustSBI 既能服务教学和原型验证，也能支撑更复杂的系统软件研究与工程移植。\n\nRustSBI 的一个重要特点是将 Rust 嵌入式生态引入 RISC-V 固件开发。传统固件通常大量依赖 C 和汇编实现，开发者需要直接处理底层寄存器、内存布局、异常入口和平台差异，容易引入内存安全与接口不一致问题。RustSBI 在保留底层控制能力的同时，利用 Rust 的所有权、类型约束和模块边界，降低常见内存错误风险，并让 SBI 扩展、平台信息、设备树处理和启动流程更容易被组织为可复用组件。对于操作系统、虚拟化和可信执行环境研究者而言，这意味着他们可以在更清晰的接口之上构建系统，而不必从零编写完整的机器模式固件。\n\n在社区层面，RustSBI 围绕 GitHub 组织维护多个相关仓库，包括核心库、公开报告与会议资料、awesome-rustsbi 资源列表，以及面向不同芯片和平台的底层组件。社区通过 issue、discussion、文档和示例项目沉淀使用经验，鼓励开发者报告基于 RustSBI 的 bootloader 使用问题，分享新的平台适配成果。随着 RISC-V 在教学、国产芯片、嵌入式设备、服务器和虚拟化场景中的应用扩展，RustSBI 为开源社区提供了一个更现代化的固件开发入口，也为 Rust 在系统底层软件中的实践提供了具体案例。\n\n总体而言，RustSBI 的价值不仅在于“用 Rust 重写一个 SBI 实现”，而在于围绕 RISC-V 启动链路建立一个可复用、可扩展、面向社区协作的固件基础设施。它向上连接操作系统内核、hypervisor 和模拟器，向下连接具体 SoC、开发板和机器环境，在软硬件之间形成稳定的抽象层。对于 RISC-V 生态来说，RustSBI 可以降低新平台适配成本，推动 SBI 规范实现的工程化复用；对于 Rust 生态来说，它展示了 Rust 在固件、bootloader 和机器模式软件中的可行性；对于系统研究来说，它提供了一个便于实验、扩展和验证的底层平台。随着更多硬件平台、操作系统实验和安全机制接入，RustSBI 有望继续成为 RISC-V 开源基础软件生态中的重要组成部分。",
+      "full_desEN": "",
+      "tech_tag": "[[\"os\",\"RISC-V\"],[\"codelang\",\"Programming Language\"]]",
+      "domain_tag": "[\"Rust\"]",
+      "mail_list": [
+        "luojia@rustsbi.com",
+        " plucky@rustsbi.com",
+        " nanahigh@openatom.club"
+      ],
+      "email": "contact@rustsbi.com",
+      "emailEN": "",
+      "mainRepo": [
+        "https://github.com/rustsbi/rustsbi"
+      ],
+      "programNum": 3,
+      "supportLanguage": 1,
+      "license": [
+        "MIT",
+        " Mulan-PSL v2.0"
+      ],
+      "canPublishDirection": -1
+    },
+    {
+      "anchor": "56e91299-431b-4fd6-aa26-4f3618d33343",
+      "img": "https://summer-resource.obs.cn-north-4.myhuaweicloud.com:443/org-LOGO_5f01113a77cf4aacb0a6764715502973.png?AccessKeyId=PVWAQ81YUWFDVEUNOSXR&Expires=1881230643&Signature=U71m92JIjLy9xNTuGEilctjvo5w%3D",
+      "title": "RT-Thread",
+      "titleEN": "RT-Thread",
+      "url": "https://club.rt-thread.org/",
+      "urlEN": "https://www.rt-thread.io/",
+      "description": "RT-Thread 诞生于2006年，是国内以开源中立、 社区化发展起来的一款高可靠实时操作系统 ，由睿赛德科技负责开发维护和运营 。",
+      "descriptionEn": "RT-Thread born in 2006, it's an open-source, neutral, and community-based real-time operating system (RTOS). The software has the characteristics of very low resource occupancy, high reliability, high scalability, can be greatly used in sensing nodes, wireless connection chips and many resource-constrained scenes, also widely applied in gateway, IPC, smart speakers, and many other high-performance applications.",
+      "full_des": "RT-Thread 诞生于2006年，是国内以开源中立、 社区化发展起来的一款高可靠实时操作系统 ，由睿赛德科技负责开发维护和运营 。因其十五年的沉淀积累， 专业化的运营推广，其高可靠性、安全、高可伸缩性和中间组件丰富易用等特性极大地满足了市场需求。目前已经成为市面上装机量最大（超25亿台）、开发者数量最多（超25万）软硬件生态最好的操作系统之一，被广泛应用于航空、电力、轨道交通、车载、工业自动化、消费电子等众多行业领域。",
+      "full_desEN": "RT-Thread born in 2006, it's an open-source, neutral, and community-based real-time operating system (RTOS). The software has the characteristics of very low resource occupancy, high reliability, high scalability, can be greatly used in sensing nodes, wireless connection chips and many resource-constrained scenes, also widely applied in gateway, IPC, smart speakers, and many other high-performance applications.\n\nRT-Thread is also considered as an IoT platform with its rich middle-tier components and great hardware and software ecosystem, with almost every key basic component required for IoT devices, such as network protocols, file systems, low power management, etc. It supports all mainstream compiling tools such as GCC, Keil, IAR, etc., and a variety of standard interfaces, such as POSIX, CMSIS, C++application environment, Micropython, and Javascript, easy for developers to port a wide range of applications. RT-Thread also offers great commercial support to all the mainstream CPU architectures such as ARM Cortex-M/R/A, RISC-V, MIPS, X86, Xtensa, etc.\n\nWe and the community strive to create a New Class of IoT operating system with great hardware and software ecosystem, get everything connected, keep information flowing, and make opensource project benefits more people!",
+      "tech_tag": "[[\"os\",\"RTOS\"]]",
+      "domain_tag": "[\"C\"]",
+      "mail_list": [],
+      "email": "business@rt-thread.com",
+      "emailEN": "songyingying@rt-thread.com",
+      "mainRepo": [
+        "https://github.com/RT-Thread/rt-thread"
+      ],
+      "programNum": 0,
+      "supportLanguage": 0,
+      "license": [
+        "Apache-2.0"
+      ],
+      "canPublishDirection": -1
+    },
+    {
+      "anchor": "9b2ca59c-8114-49c0-b664-197880284d4e",
+      "img": "https://summer-resource.obs.cn-north-4.myhuaweicloud.com:443/org-LOGO_1e76ad7cc6f845599a1ed7a417ed5b44.png?AccessKeyId=PVWAQ81YUWFDVEUNOSXR&Expires=1881230643&Signature=sTQsmR7NtOWP7c7IIdswUzkVBbM%3D",
+      "title": "DORA-rs开源项目",
+      "titleEN": "DORA-rs Open Source Project",
+      "url": "https://www.dora-rs.ai",
+      "urlEN": "https://www.dora-rs.ai",
+      "description": "DORA-rs是一个先进的开源的自动驾驶及机器人中间件框架和数据流计算平台。在技术架构和开源治理上替代ROS，服务自动驾驶、具身智能等场景的新需求。\nDORA-rs主要由中国和欧洲开发者联合开发，贡献者主要包括大学、企业以及个人开发者、2023年项目已捐献给开放原子开源基金会。\nDORA-rs采用了安全可信的Rust语言开发,支持弹性数据流计算框架、多样化的中间件选择、云端协同计算，为智能汽车/机器人的软件开发提供了又一个更加现代化的平台选择，在开发速度、软件质量、安全可信方面满足机器人对下一代软件平台的严格需求。DORA-rs还满足机器人的多种业务形态，包括 AMR, Fleet management、工业机器人云边端协同等；\nDORA-rs依托中国这个全球最大的新能源汽车和机器人市场，通过产学研联合构建一个有全球影响力的开源生态。",
+      "descriptionEn": "DORA-rs is an advanced open-source framework and dataflow computing platform for autonomous driving and embodied robotics. It serves as an architecture and open-source governance alternative to ROS, catering to the new demands of scenarios such as autonomous driving and embodied intelligence.DORA-rs is primarily jointly developed by developers from China and Europe and was donated to the OpenAtom Open Source Foundation in 2023.\nDeveloped in the secure and reliable Rust language, DORA-rs supports an elastic dataflow computing framework, diverse middleware options, and cloud-edge collaboration. It provides another modern platform choice for software development in intelligent vehicles and robots, meeting the stringent requirements of robots for the next-generation software platform in terms of development speed, software quality, and security. DORA-rs also supports a variety of robotic business models, including AMR, fleet management, and cloud-edge collaboration for industrial robots.",
+      "full_des": "1、基于 Rust 语言的框架 – 利用 Rust 语言的内存安全性和高性能特性\n- 如果你查看 AutoSAR C++ 规范，它主要通过编程规则来实现内存安全性\n2、中间件抽象（发布/订阅、远程过程调用、点对点通道）\n- Zenoh（及其 Zenoh-pico、Zenoh-DDS 等）是一个真正的基于内存安全的 Rust 语言实现的设备-边缘-云中间件；支持多节点和多网络部署\n- 但用户也可以通过中间件抽象使用其他通信中间件，如 DDS、ZeroMQ 等\n3、分布式部署的数据流图控制平面\n- 可以使用 YAML 规范声明性地指定节点内部（例如管道任务）和跨节点（图的图）的端到端数据流图，利用云原生工具\n- ADS 特定的任务调度算法（例如运行至完成任务、软实时、截止时间和水印等）\n4、ADS 特定的任务调度算法（例如运行至完成任务、软实时、截止时间和水印等\n- 利用云原生生态系统进行云集成（北向）以实现管理、遥测和工具功能\n- 数据流组件（操作符、源、汇）的生命周期管理（LCM），特别是车辆和机器人中的源端组件",
+      "full_desEN": "1. Rust-based framework – Leveraging the memory safety and high-performance characteristics of the Rust language\n- If you look at the AutoSAR C++ specifications, they primarily achieve memory safety through programming rules.2. Middleware abstraction (publish/subscribe, remote procedure call, point-to-point channels)\n2. Middleware abstraction (publish/subscribe, remote procedure call, point-to-point channels)\n- Zenoh (and its variants such as Zenoh-pico, Zenoh-DDS, etc.) is a truly memory-safe middleware implementation in Rust, supporting device-edge-cloud deployment with multi-node and multi-network capabilities.\n- However, users can also use other communication middleware through middleware abstraction, such as DDS, ZeroMQ, etc.\n3. Control plane for distributed deployment of dataflow graphs\n- End-to-end dataflow graphs within nodes (e.g., pipeline tasks) and across nodes (graphs of graphs) can be declaratively specified using YAML specifications, leveraging cloud-native tools.\n- ADS-specific task scheduling algorithms (e.g., run-to-completion tasks, soft real-time, deadlines, and watermarks).\n4. ADS-specific task scheduling algorithms (e.g., run-to-completion tasks, soft real-time, deadlines, and watermarks)\n- Utilizing the cloud-native ecosystem for cloud integration (northbound) to achieve management, telemetry, and tooling functions\n- Lifecycle management (LCM) of dataflow components (operators, sources, sinks), especially for source-end components in vehicles and robots.",
+      "tech_tag": "[[\"datas\",\"AI\"],[\"datas\",\"PyTorch\"],[\"datas\",\"OpenCV\"]]",
+      "domain_tag": "[\"C++\",\"Python\",\"Rust\"]",
+      "mail_list": [],
+      "email": "info@dora-rs.org",
+      "emailEN": "info@dora-rs.org",
+      "mainRepo": [
+        "https://github.com/dora-rs/dora"
+      ],
+      "programNum": 0,
+      "supportLanguage": 0,
+      "license": [
+        "Apache 2.0"
+      ],
+      "canPublishDirection": -1
+    },
+    {
+      "anchor": "ed183144-0b8f-4ab4-a5e1-2ade205141c8",
+      "img": "https://summer-resource.obs.cn-north-4.myhuaweicloud.com:443/org-LOGO_f3de176cb2a44c8d84b65457b532bb88.png?AccessKeyId=PVWAQ81YUWFDVEUNOSXR&Expires=1881230643&Signature=XEG6K3e5vF2fu4yQc1%2FNNGy9L10%3D",
+      "title": "洛书编程语言社区",
+      "titleEN": "",
+      "url": "https://losu.tech",
+      "urlEN": "",
+      "description": "洛书（Losu）是一门新兴的开源脚本语言，针对资源受限场景与轻业务开发设计，拥有着简单的语法、优秀的性能与高度可移植性。",
+      "descriptionEn": "",
+      "full_des": "洛书（Losu）是一款来自国内学生开源社区的新兴编程语言，针对资源受限场景与轻业务开发设计，强调轻量化、模块化与高可移植性，旨在提供轻量级、动态化的脚本编程能力，提高项目灵活性、扩展性和定制功能。\n洛书拥有简洁且富有表现力的语法，支持函数式和面向对象等多种编程范式，兼具动态灵活与安全高效。\n洛书拥有完全由标准 C 实现的高性能运行时，仅需占用数十KB的系统资源，可以运行在各类CPU与OS上，甚至是裸机环境，并且拥有原生的并发支持。\n另外，洛书也可以被移植到 WebAssembly 环境，基于浏览器、nodejs等环境运行，享受 javascript 生态。\n在运营方面，洛书先后参与 Coscon 开源社中国开源年会，OS2ATC等开源活动，并以创始理事身份参与编程语言开放社区（PLOC）建设工作、参与《国产编程语言蓝皮书》；成为首个获评 Gitee GVP 的国产编程语言类项目；",
+      "full_desEN": "",
+      "tech_tag": "[[\"codelang\",\"Programming Language\"],[\"os\",\"Compiler\"]]",
+      "domain_tag": "[\"C\",\"C++\"]",
+      "mail_list": [
+        "fangmiao@neuq.edu.cn",
+        "1079561605@qq.com",
+        "475581993@qq.com",
+        "2718569366@qq.com",
+        "485889137@qq.com"
+      ],
+      "email": "losulang@foxmail.com",
+      "emailEN": "",
+      "mainRepo": [
+        "https://gitee.com/chen-chaochen/lpk"
+      ],
+      "programNum": 0,
+      "supportLanguage": 1,
+      "license": [
+        "MIT"
+      ],
+      "canPublishDirection": -1
+    },
+    {
+      "anchor": "a1906c80-af3d-4189-b26d-dfd2d86a2d3a",
+      "img": "https://summer-resource.obs.cn-north-4.myhuaweicloud.com:443/org-LOGO_91c77a1a3c5248abb6d3a18d2ddd7588.png?AccessKeyId=PVWAQ81YUWFDVEUNOSXR&Expires=1881230643&Signature=W4hJAi4nsoKH8EiS8DEuUT5VxbY%3D",
+      "title": "EulixOS",
+      "titleEN": "",
+      "url": "https://eulixos.com/",
+      "urlEN": "",
+      "description": "傲来操作系统（EulixOS）是由中科院软件所 / 中科南京软件技术研究院团队基于 openEuler 打造的操作系统发行版，其开发目标是集成软件所的最新科研成果，面向开源爱好者、科研人员和学生，为在线服务、高性能计算、AI 计算等使用场景提供一款安全、易用的操作系统。",
+      "descriptionEn": "",
+      "full_des": "目前已发布EulixOS 2.0 RISC-V版本，欢迎加入我们，一起开启EulixOS 3.0 RISC-V的新旅程。\n",
+      "full_desEN": "",
+      "tech_tag": "[[\"os\",\"Linux\"],[\"os\",\"RISC-V\"],[\"datas\",\"AI\"],[\"datas\",\"LLM\"],[\"datas\",\"PyTorch\"],[\"cloudnative\",\"Spark\"],[\"os\",\"QEMU\"]]",
+      "domain_tag": "[\"C\",\"C++\",\"Java\",\"Python\"]",
+      "mail_list": [
+        "yudong@njis.ac.cn",
+        "jincheng@nj.iscas.ac.cn",
+        "zhouquan1511@163.com",
+        "xiaofei@njis.ac.cn",
+        "wangfan222@mails.ucas.ac.cn",
+        "zhangfei@njis.ac.cn",
+        "jichenchen@iscas.ac.cn"
+      ],
+      "email": "lydcumt@foxmail.com",
+      "emailEN": "",
+      "mainRepo": [
+        "https://gitee.com/eulixos/"
+      ],
+      "programNum": 10,
+      "supportLanguage": 1,
+      "license": [
+        "GPL"
+      ],
+      "canPublishDirection": -1
+    },
+    {
+      "anchor": "718924df-94a6-4085-80f4-d8c4e2999562",
+      "img": "https://summer-resource.obs.cn-north-4.myhuaweicloud.com:443/org-LOGO_53140fa4d2f34ae89f42c283207d51a1.png?AccessKeyId=PVWAQ81YUWFDVEUNOSXR&Expires=1881230643&Signature=mcD9ZhQRL%2BnQ6mhAZLplWRubp8M%3D",
+      "title": "openKylin社区",
+      "titleEN": "openKylin",
+      "url": "https://www.openkylin.top",
+      "urlEN": "https://www.openkylin.top",
+      "description": "OpenAtom openKylin（简称“openKylin”）是由开放原子开源基金会孵化及运营的开源项目。openKylin系部署量已超2400万，服务全球用户超240万，来自188个国家和地区，汇聚超2万名贡献者。社区生态繁荣，吸引超2000家会员单位和超130所高校参与，在全球创建了157个SIG组和53个用户组。openKylin社区连续三年被中国信通院评为“先进级可信开源社区”，凭借桌面根技术的重大突破，荣膺“央企十大国之重器”与“CCF科技进步特等奖”等累计获奖超50项。",
+      "descriptionEn": "OpenAtom openKylin (referred to as \"openKylin\") is an open source project incubated and operated by the OpenAtom Foundation. It was co-founded by basic software and hardware enterprises, non-profit organizations, community organizations, universities, research institutions, and individual developers. With the community vision of \"providing the world with an open source operating system deeply integrated with artificial intelligence technology,\" openKylin aims to build a globally leading intelligent operating system open source root community based on open source, voluntary, equal, and collaborative principles, and promote the prosperity and development of Linux open source technology and its software and hardware ecosystem.",
+      "full_des": "openKylin社区通过共建模式已累计创建4743个代码仓库，发布10个阶段性操作系统版本，最新版本为openKylin 2.0 SP2版本，适用于 X86、ARM、RISC-V、LoongArch等主流架构的个人电脑、平板电脑及教育开发版。支持德语、西班牙语、藏语等超100种语言，新增磐石架构、KART AI子系统等100多项特性，适配了联想开天AI PC、AI无人小车等智能硬件。2025年发布首个RISC-V RVA23版本，预载openKylin系统的全国产AIPC正式推出。生态层面，穗彩科技GLOS v1.0等衍生版本完成认证，共落地29个创新型与规模型应用场景，广泛服务于党政、金融、能源、交通、教育等关键领域。",
+      "full_desEN": "OpenAtom openKylin (referred to as \"openKylin\") is an open source project incubated and operated by the OpenAtom Foundation. It was co-founded by basic software and hardware enterprises, non-profit organizations, community organizations, universities, research institutions, and individual developers. With the community vision of \"providing the world with an open source operating system deeply integrated with artificial intelligence technology,\" openKylin aims to build a globally leading intelligent operating system open source root community based on open source, voluntary, equal, and collaborative principles, and promote the prosperity and development of Linux open source technology and its software and hardware ecosystem.",
+      "tech_tag": "[[\"os\",\"x86\"],[\"os\",\"RISC-V\"],[\"os\",\"Linux\"],[\"os\",\"ARM\"]]",
+      "domain_tag": "[\"C\",\"C++\",\"Python\",\"Rust\"]",
+      "mail_list": [
+        "contact@openkylin.top"
+      ],
+      "email": "contact@openkylin.top",
+      "emailEN": "contact@openkylin.top",
+      "mainRepo": [
+        "https://gitee.com/openkylin"
+      ],
+      "programNum": 4,
+      "supportLanguage": 0,
+      "license": [
+        "MulanPSL"
+      ],
+      "canPublishDirection": -1
+    },
+    {
+      "anchor": "cd2fb95f-429c-4f75-a358-ad55fc500fcb",
+      "img": "https://summer-resource.obs.cn-north-4.myhuaweicloud.com:443/org-LOGO_39ba8abdbbe6412a8020c7b692ecdea0.png?AccessKeyId=PVWAQ81YUWFDVEUNOSXR&Expires=1881230643&Signature=dCMNb51yv5wXPSp5wGcPIWj9AOo%3D",
+      "title": "Project C",
+      "titleEN": "Project C",
+      "url": "https://gitlab.com/alfredchen/projectc",
+      "urlEN": "https://gitlab.com/alfredchen/projectc",
+      "description": "Project C是一个开源Linux Kernel项目，为Linux Kernel提供BMQ和PDS两种CPU调度算法。",
+      "descriptionEn": "Project C, a project to provide BMQ(Bit Map Queue) and PDS-mq(Priority and Deadline based Skiplist multiple queue) cpu scheduler for linux kernel.",
+      "full_des": "Project C\n\n由来与现状\nProject C从2014的个人开发博客发展而来，如今是在Gitlab上的一个开源社区。社区致力开发和维护Linux内核的替代CPU调度算法。\n如今Project C开发基于最新的Linux内核分支，以单一Linux内核补丁形式提供BMQ(Bit Map Queue) 和PDS-mq(Priority and Deadline based Skiplist multiple queue)两种CPU调度器。\n* BMQ是受Google Fuchsia系统zircon内核中CPU调度算法启发的Linux实现。\n* PDS-mq是由BFS算法深度演化而来高效CPU调度算法。\n\n成果\n调度算法有独立的第三方测试报告。\n开源新闻网站（phoronix）有对BMQ和PDS-mq的跟踪报道。\nProject C的调度算法被大学CPU调度算法课题材料提及引用。\n若干Linux发行版本的第三方内核发布者有提供包含Project C补丁的内核源码和二进制内核。\n\n未来\n社区将持续改进当前的BMQ/PDS-mq算法，同时将开发更简单高效的调度算法。在系统支持方面，社区将谋求增加Linux LTS(Long Term Support)分支的支持，并研究现有算法在其他系统上的移植。",
+      "full_desEN": "Project C\nThis is the patch repository for Project C, a project to provide BMQ(Bit Map Queue) and PDS-mq(Priority and Deadline based Skiplist multiple queue) cpu scheduler in one single patch set.\nThe patches can apply upon mainline linux kernel tree, and categoried by kernel release.\nFor bug reporting and discussion, please use source code repository at\n\nhttps://gitlab.com/alfredchen/linux-prjc\n\nThird party Testing&Report\n\nhttps://docs.google.com/spreadsheets/d/163U3H-gnVeGopMrHiJLeEY1b7XlvND2yoceKbOvQRm4/edit#gid=1819453664\nhttps://www.reddit.com/r/linux_gaming/comments/ix6kyv/cpu_scheduler_benchmark_6_games_bmq_pds_undead_pds/\n\nDevelopment blog (Just for talks&discussion)\n\nhttps://cchalpha.blogspot.com",
+      "tech_tag": "[[\"os\",\"Linux\"]]",
+      "domain_tag": "[\"C\"]",
+      "mail_list": [
+        "cchalpha@gmail.com"
+      ],
+      "email": "cchalpha@gmail.com",
+      "emailEN": "cchalpha@gmail.com",
+      "mainRepo": [
+        "https://gitlab.com/alfredchen/linux-prjc",
+        "https://gitlab.com/alfredchen/projectc"
+      ],
+      "programNum": 0,
+      "supportLanguage": 0,
+      "license": [
+        "GPL",
+        "GPL"
+      ],
+      "canPublishDirection": -1
+    },
+    {
+      "anchor": "565a7ada-dc49-46bc-bde5-15c075646e5a",
+      "img": "https://summer-resource.obs.cn-north-4.myhuaweicloud.com:443/org-LOGO_8faa15acbfe44604891951f1088324b5.png?AccessKeyId=PVWAQ81YUWFDVEUNOSXR&Expires=1881230643&Signature=%2B2xC3NQS18ULbzpJr4yadhTAbP0%3D",
+      "title": "MoonBit 社区",
+      "titleEN": "MoonBit Community",
+      "url": "https://www.moonbitlang.cn/",
+      "urlEN": "https://www.moonbitlang.cn/",
+      "description": "MoonBit 社区源于粤港澳大湾区数字经济研究院（https://www.idea.edu.cn/）基础软件中心 MoonBit 项目，项目发起人张宏波现任 IDEA 基础软件中心首席科学家、MoonBit 平台负责人，是通用程序语言 ReScript 的作者，程序语言 OCaml 前核心开发人员。本科毕业于清华大学电子系，在美国宾夕法尼亚大学读博期间受 Bloomberg 邀请，从事函数式语言编译器的开发工作。\n\nMoonBit 开源后，希望培育起生态系统，并着重扩展标准库。标准库范围广泛，包括高质量的数据结构、哈希算法、数学库、测试框架等等。MoonBit 的愿景远不止于成为另一门程序设计语言，而是旨在构建一个全方位的开发生态系统。",
+      "descriptionEn": "The MoonBit community originated from the MoonBit project of the Basic Software Center of the Guangdong-Hong Kong-Macao Greater Bay Area Digital Economy Research Institute (https://www.idea.edu.cn/). The project initiator Zhang Hongbo is currently the chief scientist of the IDEA Basic Software Center and the person in charge of the MoonBit platform. He is the author of the general programming language ReScript and the former core developer of the programming language OCaml. He graduated from the Department of Electronics of Tsinghua University with a bachelor's degree. While studying for a PhD at the University of Pennsylvania, he was invited by Bloomberg to engage in the development of functional language compilers.\n\nAfter MoonBit is open sourced, we hope to cultivate an ecosystem and focus on expanding the standard library. The standard library is extensive and includes high-quality data structures, hashing algorithms, math libraries, testing frameworks, and more. MoonBit's vision is",
+      "full_des": "作为所有上层软件应用的基石，基础软件支撑着计算机系统软件运行及网络环境。过去几十年，计算机性能飞速增长，但软件体验并未相应提升，优化软件性能的潜力仍然巨大。中国作为全球基础软件行业的后发者，应如何抓住机遇乘势而上，是业界持续努力解决的问题。\n\n借鉴了核心开发团队过去十几年在OCaml、 BuckleScript、ReasonML, ReScript, Flow等程序语言及其工具开发上的经验，IDEA研究院基础软件中心自主开发了一套全新的软件核心开发工具——Moonbit（月兔）开发平台，涵盖了通用程序语言设计、编译器、构建系统、IDE、部署工具等，在语言设计、编译器和构建系统上实现高度的垂直整合，为用户提供更佳的开发体验和性能，致力打造未来世界级的基础软件生态。",
+      "full_desEN": "As the cornerstone of all upper-layer software applications, basic software supports the operation of computer system software and the network environment. Computer performance has grown rapidly over the past few decades, but software experience has not improved accordingly, and the potential for optimizing software performance is still huge. As a latecomer in the global basic software industry, how China should seize opportunities and ride on the momentum is a problem that the industry continues to work hard to solve.\n\nDrawing on the core development team’s experience in the development of OCaml, BuckleScript, ReasonML, ReScript, Flow and other programming languages ​​and tools over the past decade, the IDEA Research Institute’s Basic Software Center independently developed a set of new software core development tools - Moonbit (Yuetu) development platform covers general programming language design, compilers, build systems, IDEs, deployment tools, etc. It achieves a high degree of vertical integration in language design, compilers and build systems to provide users with a better development experience. and performance, and strive to create a world-class basic software ecosystem in the future.",
+      "tech_tag": "[[\"codelang\",\"Programming Language\"]]",
+      "domain_tag": "[\"MoonBit\"]",
+      "mail_list": [],
+      "email": "yuzongen@idea.edu.cn",
+      "emailEN": "yuzongen@idea.edu.cn",
+      "mainRepo": [
+        "https://github.com/moonbitlang"
+      ],
+      "programNum": 1,
+      "supportLanguage": 0,
+      "license": [
+        "Apache License 2.0"
+      ],
+      "canPublishDirection": 1
+    },
+    {
+      "anchor": "c28cdb25-7a67-41f7-a8fd-af68eebe5646",
+      "img": "https://summer-resource.obs.cn-north-4.myhuaweicloud.com:443/org-LOGO_286b0c0591b848758bfd82451cd1bba8.png?AccessKeyId=PVWAQ81YUWFDVEUNOSXR&Expires=1881230643&Signature=uN00ZdXnfTb6GftpwDLr1COg55I%3D",
+      "title": "Jeandle",
+      "titleEN": "Jeandle",
+      "url": "https://github.com/jeandle",
+      "urlEN": "https://github.com/jeandle",
+      "description": "Jeandle 是一个面向 Java 的高性能即时编译器（Just-in-Time Compiler，JIT）",
+      "descriptionEn": "Jeandle is a high performance Just-in-Time compiler for Java.",
+      "full_des": "Jeandle 是一个面向 Java 的即时编译器（Just-in-Time Compiler，JIT）。它构建于 OpenJDK 之上，并利用 LLVM 编译器基础设施进行编译优化和代码生成，旨在提供强大的编译优化能力并生成高性能代码。",
+      "full_desEN": "Jeandle is a Just-in-Time compiler for Java. It is built on OpenJDK and leverages the LLVM compiler infrastructure to generate machine code, aiming to provide powerful compilation optimizations and deliver high-performance code.",
+      "tech_tag": "[[\"os\",\"Compiler\"],[\"os\",\"LLVM\"]]",
+      "domain_tag": "[\"C++\",\"Java\"]",
+      "mail_list": [],
+      "email": "taofengliu@outlook.com",
+      "emailEN": "taofengliu@outlook.com",
+      "mainRepo": [
+        "https://github.com/jeandle/jeandle-jdk",
+        "https://github.com/jeandle/jeandle-llvm"
+      ],
+      "programNum": 2,
+      "supportLanguage": 0,
+      "license": [
+        "The GNU General Public License with \"CLASSPATH\" Exception",
+        "The Apache License v2.0 with LLVM Exceptions"
+      ],
+      "canPublishDirection": -1
+    },
+    {
+      "anchor": "67e15b46-25ff-4f88-b538-7173368ea3c3",
+      "img": "https://summer-resource.obs.cn-north-4.myhuaweicloud.com:443/org-LOGO_2b2f7cb0a74a4c5c85c277dc7aa33b0b.png?AccessKeyId=PVWAQ81YUWFDVEUNOSXR&Expires=1881230643&Signature=%2Blyho26pSMmL4gf3P7k9g69Bp1o%3D",
+      "title": "buckyball",
+      "titleEN": null,
+      "url": "https://docs.buckyball.tech/",
+      "urlEN": null,
+      "description": "Buckyball 是一个面向领域专用架构（DSA）与NPU的开源架构框架，致力于提供统一、可复用、可扩展的系统基础设施，让研究者和开发者能够更高效地构建、验证、集成和共享各类 DSA。项目软件栈基于buddy compiler与RuyiAI进行构建。\n",
+      "descriptionEn": null,
+      "full_des": "Buckyball 是一个面向领域专用架构（Domain-Specific Architecture，DSA）与NPU的通用开源架构框架。随着人工智能、高性能计算、图计算等领域的发展，越来越多的专用加速器不断涌现。然而，一个 DSA 项目的价值不仅在于计算单元本身，更依赖于完整的系统支持，包括指令接口、任务调度、存储系统、软件栈、验证流程、性能分析以及仿真环境等。这些基础设施在不同项目中高度相似，却往往需要重复开发，增加了研发成本，也影响了成果的复用与推广。\n\nBuckyball 希望将这些共性的系统能力沉淀为统一、可复用、可扩展的开源基础设施，让研究者和开发者能够更加专注于 DSA 本身的设计与创新，更加快速、高质量地完成从设计、验证到系统集成的全过程。同时，我们也希望通过开放协作，推动 DSA 基础设施的共享，降低领域专用架构的研发门槛，构建更加开放、繁荣的 DSA 开源生态。",
+      "full_desEN": null,
+      "tech_tag": "[[\"chip\",\"Chip Design/Verification\"],[\"datas\",\"AI\"]]",
+      "domain_tag": "[\"Chisel\",\"C++\",\"Rust\"]",
+      "mail_list": [
+        "whmio0115@gmail.com",
+        "zhejiang.arch@gmail.com",
+        "coultrapzahnop442@gmail.com ",
+        "bohanwang_mike@163.com"
+      ],
+      "email": "whmio0115@gmail.com",
+      "emailEN": null,
+      "mainRepo": [
+        "https://github.com/DangoSys/buckyball"
+      ],
+      "programNum": 0,
+      "supportLanguage": 1,
+      "license": [
+        "Apache-2.0 license"
+      ],
+      "canPublishDirection": -1
+    },
+    {
+      "anchor": "74bfef73-c313-4d12-81b3-c5a82dcaff81",
+      "img": "https://summer-resource.obs.cn-north-4.myhuaweicloud.com:443/org-LOGO_c7d144a657da46f19c049a8e8a19b15c.png?AccessKeyId=PVWAQ81YUWFDVEUNOSXR&Expires=1881230643&Signature=liuzq5eMajqG1s79FOetO5g59Zs%3D",
+      "title": "eweOS",
+      "titleEN": "eweOS",
+      "url": "https://os.ewe.moe",
+      "urlEN": "https://os.ewe.moe",
+      "description": "eweOS 是一款滚动发布模式的轻量级、多架构的通用 Linux 发行版，构建在 musl libc、LLVM 之上，注重采用现代、轻量、实验性的技术，摒弃传统或庞大的组件，旨在实现系统整体简洁高效的目标。eweOS 目前已支持 x86_64、aarch64、riscv64 和 loongarch64 四种主流架构。",
+      "descriptionEn": "eweOS is a lightweight, multi-arch, general-purpose Linux distro with a rolling release model, based on musl libc, LLVM, as well as modern, lightweight and experimental alternatives to traditional or bulky components, achieving simplicity and efficiency. eweOS currently supports 4 mainstream architectures: x86_64, aarch64, riscv64, and loongarch64.",
+      "full_des": "eweOS 是一款滚动发布模式的轻量级、多架构的通用 Linux 发行版，构建在 musl libc、LLVM 之上，注重采用现代、轻量、实验性的技术，摒弃传统或庞大的组件，旨在实现系统整体简洁高效的目标。eweOS 目前已支持 x86_64、aarch64、riscv64 和 loongarch64 四种主流架构。eweOS 软件包数量已达 1600+，在四种架构上的软件包可用率均在 90% 以上。\n\n作为一个独立维护的发行版，eweOS 很大程度上选择了与主流发行版相异的软件选型。与大多数依赖 GNU C 库（glibc）和 GNU 编译器集（gcc）的发行版不同，eweOS 仅使用 musl libc 和 clang 编译器构建整个软件仓库。选择了现代的 Wayland 协议，抛弃了 X11 与其沉重的历史包袱，拥抱更加活跃的生态与特性集。使用 dinit 作为 init 进程，以更加轻量的程序提供与 systemd 相似的服务描述能力。在引导程序方面，eweOS 放弃了同样具有历史包袱的 GRUB，转而使用更加简洁，可移植性更强的 Limine。\n\neweOS 鼓励贡献者将下游特性和修复上游化以使社区获益。在 musl，busybox 与 LLVM 等项目中均可见到 eweOS 贡献者的身影。",
+      "full_desEN": "eweOS is a lightweight, multi-arch, general-purpose Linux distro with a rolling release model, based on musl libc, LLVM, as well as modern, lightweight and experimental alternatives to traditional or bulky components, achieving simplicity and efficiency. eweOS currently supports 4 mainstream architectures: x86_64, aarch64, riscv64, and loongarch64. Boasting over 1600 packages, eweOS ensures a package availability exceeding 90% on all 4 architectures.\n\nBeing an independently maintained distro, eweOS picks software selections that diverge significantly from mainstream distributions. Unlike most distributions that rely on the GNU C Library (glibc) and the GNU Compiler Collection (gcc), eweOS exclusively utilizes musl libc and Clang to build its entire software repository. Opting for the modern Wayland protocol, it drops X11 and its burden, and embraces a more active ecosystem and feature set. Leveraging dinit as its init process, it offers service description capabilities akin to systemd but in a more lightweight manner. For its bootloader, eweOS is ditching GRUB, another component with historical burden, for the more streamlined and portable Limine.\n\neweOS encourages upstreaming downstream features and fixes to benefit the community. eweOS contributors are actively involved in projects like musl, busybox, and LLVM.",
+      "tech_tag": "[[\"os\",\"Linux\"],[\"os\",\"ARM\"],[\"os\",\"LLVM\"],[\"os\",\"RISC-V\"],[\"os\",\"x86\"]]",
+      "domain_tag": "[\"Shell\",\"Perl\",\"Lua\",\"C\"]",
+      "mail_list": [
+        "eweos-dev@freelists.org"
+      ],
+      "email": "os@ewe.moe",
+      "emailEN": "os@ewe.moe",
+      "mainRepo": [
+        "https://github.com/eweOS/packages"
+      ],
+      "programNum": 0,
+      "supportLanguage": 0,
+      "license": [
+        "Zero-Clause BSD"
+      ],
+      "canPublishDirection": -1
+    },
+    {
+      "anchor": "0dca9fd4-2728-4b8e-b384-389c951fd490",
+      "img": "https://summer-resource.obs.cn-north-4.myhuaweicloud.com:443/org-LOGO_44752ea655144f7ea73adc3636783b17.png?AccessKeyId=PVWAQ81YUWFDVEUNOSXR&Expires=1881230643&Signature=AxnGL7yY%2B7bZ2%2FiqOhqqKq6mKek%3D",
+      "title": "SpinalHDL",
+      "titleEN": "SpinalHDL",
+      "url": "https://github.com/SpinalHDL",
+      "urlEN": "https://github.com/SpinalHDL",
+      "description": "本社区围绕SpinalHDL库，维护和开发基于高级语言的数字描述相关支持库、通用模块、典型IP核。",
+      "descriptionEn": "This community maintains and develops high-level language-based digital description-related support libraries, generic modules, and typical IP cores around the SpinalHDL library.",
+      "full_des": "社区现在正在维护SpinalHDL核心库、三个RISC-V核和一个SoC集成方案，是基于Scala开发数字逻辑电路的一种广受产业界认可的方案。现维护的SOC和RISC-V核已在多款FPGA上成功运行Linux操作系统和部分应用程序。",
+      "full_desEN": "The community is now maintaining the SpinalHDL core library, three RISC-V cores, and an SoC integration solution, a widely recognized industry solution for developing digital logic circuits based on Scala. The now-maintained SOC and RISC-V cores have been successfully running Linux OS and some applications on several FPGAs.",
+      "tech_tag": "[[\"codelang\",\"Programming Language\"]]",
+      "domain_tag": "[\"Scala\"]",
+      "mail_list": [],
+      "email": "spinalhdl@gmail.com",
+      "emailEN": "spinalhdl@gmail.com",
+      "mainRepo": [
+        "https://github.com/SpinalHDL/SpinalHDL",
+        "https://github.com/SpinalHDL/VexRiscv",
+        "https://github.com/SpinalHDL/VexiiRiscv",
+        "https://github.com/SpinalHDL/NaxRiscv",
+        "https://github.com/SpinalHDL/SaxonSoc",
+        "https://github.com/SpinalHDL/SpinalSchemaGen"
+      ],
+      "programNum": 0,
+      "supportLanguage": 0,
+      "license": [
+        "MIT",
+        " LGPL",
+        "MIT",
+        "MIT",
+        "MIT",
+        "MIT"
+      ],
+      "canPublishDirection": -1
+    },
+    {
+      "anchor": "98ab8bae-a41e-4282-a7bf-5a1c0fafd440",
+      "img": "https://summer-resource.obs.cn-north-4.myhuaweicloud.com:443/org-LOGO_f49ad077cf7548528db5404b722869cf.png?AccessKeyId=PVWAQ81YUWFDVEUNOSXR&Expires=1881230643&Signature=N85GNY%2FrO3vOpIB%2FfB9yBK7CktU%3D",
+      "title": "KubeEdge",
+      "titleEN": "KubeEdge",
+      "url": "https://kubeedge.io",
+      "urlEN": "https://kubeedge.io",
+      "description": "KubeEdge 是业界首个云原生边缘智算框架、云原生计算基金会（CNCF）唯一毕业级边缘计算开源项目。作为一个基于 Kubernetes 的边缘计算开源项目，KubeEdge 将原生容器编排、设备管理与 AI 能力延伸至边缘端，实现云边协同、计算下沉、海量边缘设备管理与边缘自治等核心能力，让 AI 模型在边缘侧完成训练与推理，完整打通了边缘计算中云、边、设备协同的场景，目前已广泛应用于金融、物流、智能 CDN、车联网、工业互联网、航空航天等领域。社区下设 Scalability、Node、Device-IoT、AI、Dashboard、Example 等 10 余个 SIG，孵化了业界首个分布式协同 AI 框架 Sedna 及业界首个边云协同终身学习范式、业界首个分布式协同 AI 基准测试平台 Ianvs 等行业领先项目，覆盖从底层基础设施到上层应用场景的完整技术图景，持续推动云原生边缘智能技术在各行业场景的创新落地。 ",
+      "descriptionEn": "KubeEdge is the industry's first cloud-native edge intelligent computing framework,  and the only graduated-level edge computing project under CNCF. Built upon Kubernetes, it extends container orchestration, device management, and AI capabilities to the edge, enabling cloud-edge synergy, lightweight computing, massive device management, edge autonomy, and AI training and inference at the edge — fully bridging cloud, edge, and device collaboration. Widely adopted in finance, logistics, smart CDN, IoV, industrial IoT, and aerospace, the community operates 10+ SIGs including Scalability, Node, Device-IoT, AI, Dashboard, and Example, and has incubated Sedna (the first distributed collaborative AI framework with lifelong learning) and Ianvs (the first distributed synergy AI benchmarking platform), spanning from infrastructure to applications and driving cloud-native edge intelligence across industries.",
+      "full_des": "KubeEdge 是业界首个云原生边缘智算框架，也是 CNCF（Cloud Native Computing Foundation）唯一毕业级云原生边缘计算开源项目。项目于 2018 年 11 月开源，2019 年成为首个进入 CNCF Sandbox 的云原生边缘项目，并于 2024 年 10 月正式晋升为毕业级项目（Graduated）。\n\n作为一个基于 Kubernetes 的开源边缘计算项目，KubeEdge 将原生容器编排、设备管理与 AI 能力延伸至边缘端，实现云边协同、计算下沉、海量边缘设备管理与边缘自治等核心能力，让 AI 模型在边缘侧完成训练与推理，完整打通了边缘计算中云、边、设备协同的场景，目前已广泛应用于金融、物流、智能 CDN、车联网、工业互联网、航空航天等领域，行业典型应用案例包括业界最大规模云原生边云协同高速公路项目（统一管理 10 万边缘节点 / 50 万边缘应用）、业界首个云原生星地协同卫星、业界首个云原生车云协同汽车、业界首个云原生油田项目等，落地用户包括联通沃云、谐云、时速云、中移在线、瑞斯康达、KubeSphere、兴海物联、精英数智、华为云等组织。\n\n社区下设 Scalability、Node、Device-IoT、AI、Dashboard、Example 等 10 余个 SIG，并孵化了业界首个分布式协同 AI 框架 Sedna 及业界首个边云协同终身学习范式、业界首个分布式协同 AI 基准测试平台 Ianvs 等行业领先项目，覆盖从底层基础设施到上层应用场景的完整技术图景，持续推动云原生边缘智能技术在各行各业的创新落地。",
+      "full_desEN": "KubeEdge is the industry's first cloud-native edge intelligent computing framework, and the only graduated-level cloud-native edge computing open source project under CNCF (Cloud Native Computing Foundation). The project was open sourced in November 2018, became the first cloud-native edge project accepted into the CNCF Sandbox in 2019, and officially graduated in October 2024.\n\nBuilt upon Kubernetes, KubeEdge extends native container orchestration, device management, and AI capabilities to the edge, enabling cloud-edge synergy, lightweight computing, massive edge device management, and edge autonomy — with AI model training and inference performed directly at the edge — fully bridging cloud, edge, and device collaboration. It is widely adopted in finance, logistics, smart CDN, IoV, industrial IoT, aerospace, and beyond, with landmark deployments including the industry's largest cloud-native edge-cloud collaborative highway project (managing 100,000 edge nodes and 500,000 edge applications), the industry's first cloud-native satellite-ground collaborative satellite, the industry's first cloud-native vehicle-cloud collaborative automobile, and the industry's first cloud-native oilfield project. Production users include China Unicom, HUAWEI CLOUD, DaoCloud, KubeSphere, China Mobile Online, Raisecom, and many others.\n\nThe community operates 10+ SIGs including Scalability, Node, Device-IoT, AI, Dashboard, and Example, and has incubated industry-leading projects such as Sedna — the industry's first distributed collaborative AI framework featuring an edge-cloud collaborative lifelong learning paradigm — and Ianvs, the industry's first distributed synergy AI benchmarking platform, spanning the full technology landscape from infrastructure to application scenarios and driving cloud-native edge intelligence across industries.",
+      "tech_tag": "[[\"cloudnative\",\"Docker\"],[\"cloudnative\",\"Kubernetes\"],[\"datas\",\"AI\"],[\"os\",\"RISC-V\"]]",
+      "domain_tag": "[\"Go\"]",
+      "mail_list": [],
+      "email": "kubeedge@gmail.com",
+      "emailEN": "kubeedge@gmail.com",
+      "mainRepo": [
+        "https://github.com/kubeedge"
+      ],
+      "programNum": 2,
+      "supportLanguage": 0,
+      "license": [
+        " Apache-2.0 license"
+      ],
+      "canPublishDirection": 1
+    },
+    {
+      "anchor": "192db666-dfa0-46d9-9f58-9d8d165e2914",
+      "img": "https://summer-resource.obs.cn-north-4.myhuaweicloud.com:443/org-LOGO_576dca5854a54a32ae72d4c83070ac8e.png?AccessKeyId=PVWAQ81YUWFDVEUNOSXR&Expires=1881230643&Signature=ombsDSrXRA8IZKxZ2cyzRCv1Aq0%3D",
+      "title": "EROFS文件系统社区",
+      "titleEN": "EROFS file system community",
+      "url": "https://erofs.docs.kernel.org",
+      "urlEN": "https://erofs.docs.kernel.org",
+      "description": "EROFS文件系统开源社区由来自不同领域公司的开发者（阿里云、华为、Docker、谷歌、微软、英伟达、OPPO、腾讯、Vivo、小米等）及个人爱好者组成，致力于操作系统镜像、容器镜像、AI模型及数据集、软件包等构建分发和运行态的优化。",
+      "descriptionEn": "The EROFS file system open source community is composed of developers from various companies (Alibaba Cloud, Huawei, Docker, Google, Microsoft, NVIDIA, OPPO, Tencent, Vivo, Xiaomi, etc.) and individual enthusiasts, dedicated to the optimization of operating system images, container images, AI models and datasets, software packages, etc., in terms of construction, distribution and runtime.",
+      "full_des": "EROFS文件系统是Linux内核中现代增强型镜像文件系统，自Linux 4.19合入Linux主线，相比其他文件系统压缩数据运行时性能更好，内存开销更小，在移动终端侧，已广泛用于Android生态和各大终端厂商产品中；在容器生态已支持containerd、gVisor、Kata containers等生态、不可变OS镜像（如AWS Bottlerocket）、软件包（如玲珑等）分发和AI模型及训练集分发（Deepseek）等新生态。",
+      "full_desEN": "EROFS is a modern, enhanced image filesystem for the Linux kernel that was merged into Linux 4.19. Compared to other filesystems, it offers superior runtime performance for compressed data and lower memory overhead. It is widely adopted within the Android ecosystem and by major device manufacturers. In the container ecosystem, it supports technologies such as containerd, gVisor, and Kata Containers, as well as emerging use cases including immutable OS images (e.g., AWS Bottlerocket), software package distribution (e.g., Linglong), and the distribution of AI models and training datasets (e.g., DeepSeek).",
+      "tech_tag": "[[\"os\",\"Linux\"],[\"cloudnative\",\"Kubernetes\"],[\"cloudnative\",\"Docker\"]]",
+      "domain_tag": "[\"C++\",\"Rust\",\"C\",\"Go\"]",
+      "mail_list": [
+        "xiang@kernel.org",
+        "chao@kernel.org",
+        "jefflexu@linux.alibaba.com",
+        "stopire@gmail.com",
+        "hudson@cyzhu.com"
+      ],
+      "email": "linux-erofs@lists.ozlabs.org",
+      "emailEN": "linux-erofs@lists.ozlabs.org",
+      "mainRepo": [
+        "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/tree/fs/erofs",
+        "https://git.kernel.org/pub/scm/linux/kernel/git/xiang/erofs-utils.git",
+        "https://github.com/erofs/go-erofs"
+      ],
+      "programNum": 1,
+      "supportLanguage": 0,
+      "license": [
+        "GPL-2.0",
+        "GPL-2.0+ OR MIT",
+        "Apache-2.0"
+      ],
+      "canPublishDirection": -1
+    },
+    {
+      "anchor": "62f08510-c082-4975-a9b1-335f495f1658",
+      "img": "https://summer-resource.obs.cn-north-4.myhuaweicloud.com:443/org-LOGO_72e04b4951924677bed0e42d92ee42b8.png?AccessKeyId=PVWAQ81YUWFDVEUNOSXR&Expires=1881230643&Signature=YM4MWCapsgo7ZjLvgZINZvheIhQ%3D",
+      "title": "Apache ShenYu",
+      "titleEN": "",
+      "url": "https://shenyu.apache.org/",
+      "urlEN": "",
+      "description": "Apache ShenYu是一款高性能，多协议，易扩展，响应式的API网关。是Apache软件基金会的顶级项目",
+      "descriptionEn": "",
+      "full_des": "支持各种语言(http 协议)，支持 Dubbo、 Spring Cloud、 gRPC、 Motan、 Sofa、 Tars 等协议。\n插件化设计思想，插件热插拔，易扩展。\n灵活的流量筛选，能满足各种流量控制。\n内置丰富的插件支持，鉴权，限流，熔断，防火墙等等。\n流量配置动态化，性能极高。\n支持集群部署，支持 A/B Test，蓝绿发布。",
+      "full_desEN": "",
+      "tech_tag": "[[\"web\",\"Apache\"]]",
+      "domain_tag": "[\"Java\"]",
+      "mail_list": [
+        "dev@shenyu.apache.org"
+      ],
+      "email": "dev@shenyu.apache.org",
+      "emailEN": "",
+      "mainRepo": [
+        "https://github.com/apache/shenyu"
+      ],
+      "programNum": 2,
+      "supportLanguage": 1,
+      "license": [
+        "Apache 2.0"
+      ],
+      "canPublishDirection": -1
+    },
+    {
+      "anchor": "0240fd06-cd19-4f2b-a397-a8f3414ebc51",
+      "img": "https://summer-resource.obs.cn-north-4.myhuaweicloud.com:443/org-LOGO_9181284e1a004d66a36ba3a7f6e35649.png?AccessKeyId=PVWAQ81YUWFDVEUNOSXR&Expires=1881230643&Signature=oTGYyPVdYcXd2fYLCgn87AL0wu8%3D",
+      "title": "Excelize",
+      "titleEN": "Excelize",
+      "url": "https://xuri.me/excelize",
+      "urlEN": "https://xuri.me/excelize",
+      "description": "Excelize 开源电子表格文档基础库 - 开源社区",
+      "descriptionEn": "Excelize Open Source Community",
+      "full_des": "Excelize 是 Go 语言编写的用于操作 Office Excel 文档基础库，基于 ECMA-376，ISO/IEC 29500 国际标准。可以使用它来读取、写入由 Microsoft Excel™ 2007 及以上版本创建的电子表格文档。支持 XLSX / XLSM / XLTM / XLTX 等多种文档格式，高度兼容带有样式、图片(表)、透视表、切片器等复杂组件的文档，并提供流式读写 API，用于处理包含大规模数据的工作簿。可应用于各类报表平台、云计算、边缘计算等系统。入选开源中国码云最有价值开源项目(GVP)、GopherChina Go 语言领域明星项目(GSP)，Excelize 荣获由中央网信办信息化发展局指导，中国互联网发展基金会、中国网络空间研究院、中国互联网投资基金联合主办的“2022 中国开源创新大赛”一等奖、入选了由中国科协科学技术传播中心、中国计算机学会、中国通信学会、中国科学院软件研究所共同主办的“2023开源创新榜”优秀开源项目。已成为云原生应用尤其是 Go 语言开发者在处理电子表格办公文档时的热门选择，正在被广泛应用于大型互联网公司、中小企业客户和初创公司。",
+      "full_desEN": "Excelize is a library written in pure Go providing a set of functions that allow you to write to and read from XLAM / XLSM / XLSX / XLTM / XLTX files. Supports reading and writing spreadsheet documents generated by Microsoft Excel, KingSoft WPS, Apache OpenOffice, LibreOffice, and etc., Supports complex components by high compatibility, and provided streaming API for generating or reading data from a worksheet with huge amounts of data.",
+      "tech_tag": "[[\"datas\",\"Power BI\"]]",
+      "domain_tag": "[\"Go\",\"XML\"]",
+      "mail_list": [
+        "excelize@googlegroups.com"
+      ],
+      "email": "xuri.me@gmail.com",
+      "emailEN": "xuri.me@gmail.com",
+      "mainRepo": [
+        "https://github.com/xuri/excelize.git"
+      ],
+      "programNum": 2,
+      "supportLanguage": 0,
+      "license": [
+        " BSD-3-Clause license"
+      ],
+      "canPublishDirection": -1
+    },
+    {
+      "anchor": "59ab01aa-4c76-4f61-834f-ac4c636267bf",
+      "img": "https://summer-resource.obs.cn-north-4.myhuaweicloud.com:443/org-LOGO_d1e746bdd793478680cc2d84a38b36f8.png?AccessKeyId=PVWAQ81YUWFDVEUNOSXR&Expires=1881230643&Signature=M902t6PkV6D%2B2G%2BNWd0VHPljvlE%3D",
+      "title": "openRuyi",
+      "titleEN": "openRuyi",
+      "url": "https://www.openruyi.cn/",
+      "urlEN": "https://www.openruyi.cn/",
+      "description": "openRuyi 是一款开源 Linux 发行版，由中国科学院软件研究所发起并长期维护，旨在为 RISC-V 软件生态建设及产业化落地夯实技术基石。\n\n该发行版原生适配 RISC-V 架构，通过优先集成并推动新兴 RISC-V 特性进入上游社区，为开发者及行业合作伙伴提供了一个构建、验证及交付 RISC-V 软件的实践平台。",
+      "descriptionEn": "openRuyi is an open source Linux distribution, initiated and long-term maintained by Institute of Software, Chinese Academy of Sciences, to provide a technical foundation for the RISC-V software ecosystem and real-world adoption.\n\nDesigned natively for RISC-V, it integrates new RISC-V features early and helps move them upstream, giving developers and industry partners a practical platform to build, validate, and deliver RISC-V software.",
+      "full_des": "openRuyi 是一个面向 RISC-V 架构的开放式滚动更新 Linux 发行版项目，由中国科学院软件研究所发起并长期维护，旨在为 RISC-V 软件生态的构建与产业化落地夯实技术基石。该项目原生适配 RISC-V，能够优先集成并推动新兴技术特性向上游社区贡献，为开发者及行业合作伙伴提供了一个集构建、验证与交付于一体的实践平台。openRuyi 持续致力于云原生、人工智能及现代 Linux 系统的深度优化，在追求高性能、高安全性与广泛兼容性的同时，通过关联项目（如 RVCK 通用内核、RuyiAI 软件栈、RuyiSDK 开发环境及教程资源）构建起完善的 RISC-V 技术体系。我们诚邀广大硬件厂商、开发者、维护者及科研人员参与其中，共同推动 RISC-V 软件生态的蓬勃发展。",
+      "full_desEN": "The openRuyi-Project is an open, rolling-release Linux distribution dedicated to the RISC-V architecture. Initiated and long-term maintained by the Institute of Software, Chinese Academy of Sciences (ISCAS), it serves as a robust technical foundation for the RISC-V software ecosystem and its real-world adoption. Designed natively for RISC-V, the project ensures the early integration of emerging features and actively collaborates with upstream communities to foster innovation. It provides developers and industry partners with a practical, high-performance platform for building, validating, and delivering software, with a strong focus on security, compatibility, and ongoing optimizations for cloud-native and AI workloads. The ecosystem is further supported by related initiatives including the RVCK (RISC-V Common Kernel Project), RuyiAI (an AI software stack), RuyiSDK (an all-in-one development environment), and comprehensive tutorials. We warmly welcome hardware vendors, upstream developers, researchers, and open source contributors to join us in advancing the future of the RISC-V software landscape.",
+      "tech_tag": "[[\"os\",\"RISC-V\"],[\"os\",\"QEMU\"],[\"os\",\"Linux\"],[\"os\",\"GNU\"],[\"os\",\"Virtualization\"],[\"os\",\"KVM\"]]",
+      "domain_tag": "[\"C\",\"Perl\",\"Rust\",\"Python\",\"Lua\",\"Go\"]",
+      "mail_list": [],
+      "email": "contact@openruyi.cn",
+      "emailEN": "contact@openruyi.cn",
+      "mainRepo": [
+        "https://github.com/openRuyi-Project/"
+      ],
+      "programNum": 5,
+      "supportLanguage": 0,
+      "license": [
+        "MulanPSL-2.0"
+      ],
+      "canPublishDirection": 1
+    },
+    {
+      "anchor": "2e86918d-35b8-42dd-9403-49cce811296a",
+      "img": "https://summer-resource.obs.cn-north-4.myhuaweicloud.com:443/org-LOGO_85f62679682c4f75b39f2595ae4095b3.png?AccessKeyId=PVWAQ81YUWFDVEUNOSXR&Expires=1881230643&Signature=4uG2W2tTUOc9lamJ8VyrQ7CPTGQ%3D",
+      "title": "Apache Dubbo-go",
+      "titleEN": "Apache Dubbo-go",
+      "url": "https://cn.dubbo.apache.org/zh-cn/overview/mannual/golang-sdk/",
+      "urlEN": "https://cn.dubbo.apache.org/zh-cn/overview/mannual/golang-sdk/",
+      "description": "Apache Dubbo-go 是 go 语言领域的一款优秀微服务开发框架，提供了完善的服务治理能力，包括地址发现、可观测、全链路追踪、流量管控等。",
+      "descriptionEn": "Apache Dubbo-go is an excellent microservice development framework in the Go language, providing comprehensive service governance capabilities, including address discovery, observability, full-link tracing, traffic management, and more.",
+      "full_des": "Apache Dubbo-go 是一个高性能的RPC和微服务框架，与其他Dubbo语言实现兼容。它利用Golang的并发特性提供高效的服务治理，包括服务发现、负载均衡和流量管理。Dubbo-go支持多种协议，例如Dubbo、JSONRPC、Triple（兼容gRPC）、gRPC、HTTP、HTTP2以及HTTP/3，确保在异构环境中实现无缝集成。",
+      "full_desEN": "Apache Dubbo-go is a high-performance RPC and microservice framework compatible with other Dubbo language implementations. It leverages Golang's concurrency features to provide efficient service governance, including service discovery, load balancing, and traffic management. Dubbo-go supports multiple protocols, such as Dubbo, JSONRPC, Triple(gRPC-compatible), gRPC, HTTP, HTTP2, and HTTP/3, ensuring seamless integration in heterogeneous environments.",
+      "tech_tag": "[[\"cloudnative\",\"Cloud Native\"],[\"cloudnative\",\"Kubernetes\"],[\"cloudnative\",\"Prometheus\"],[\"cloudnative\",\"ZooKeeper\"],[\"cloudnative\",\"RabbitMQ\"],[\"cloudnative\",\"Grafana\"],[\"cloudnative\",\"Docker\"]]",
+      "domain_tag": "[\"Go\"]",
+      "mail_list": [
+        "dev@dubbo.apache.org"
+      ],
+      "email": "dev@dubbo.apache.org",
+      "emailEN": "dev@dubbo.apache.org",
+      "mainRepo": [
+        "https://github.com/apache/dubbo-go",
+        "https://github.com/apache/dubbo-go-samples"
+      ],
+      "programNum": 2,
+      "supportLanguage": 0,
+      "license": [
+        "Apache-2.0",
+        "Apache-2.0"
+      ],
+      "canPublishDirection": -1
+    },
+    {
+      "anchor": "e3ba64ae-af33-44a2-96c7-1914c0790f5b",
+      "img": "https://summer-resource.obs.cn-north-4.myhuaweicloud.com:443/org-LOGO_c2b2dd0027b54b818db6dadedc7e3c2c.png?AccessKeyId=PVWAQ81YUWFDVEUNOSXR&Expires=1881230643&Signature=iNUWq6uHJQVT9FByx5OInl5SWdU%3D",
+      "title": "KWDB",
+      "titleEN": "",
+      "url": "https://kwdb.tech",
+      "urlEN": "",
+      "description": "KWDB 是开放原子开源基金会的孵化期项目，是一款面向 AIoT 场景的分布式多模数据库产品 ，支持在同一实例同时建立时序库和关系库并融合处理多模数据，具备千万级设备接入、百万级数据秒级写入、亿级数据秒级读取等时序数据高效处理能力，具有稳定安全、高可用、易运维等特点。KWDB 基于浪潮 KaiwuDB 分布式多模数据库研发开源，典型应用场景包括但不限于物联网、能源电力、交通车联网、智慧政务、IT 运维、金融证券等，旨在为各行业领域提供一站式数据存储、管理与分析的基座，助力企业数智化建设，以更低的成本挖掘更大的数据价值。\nKWDB 为不同角色开发者提供以下支持（包括但不限于）：为开发者提供通用连接接口，具备高速写入、极速查询、SQL 支持、随需压缩、集群部署等特性，与第三方工具无缝集成，降低开发及学习难度，提升开发使用效率。为运维管理人员提供快速安装部署、升级、迁移、监控等能力，降低数据库运维管理成本。\nKWDB 社区是一个开放、平等的数据库开源社区。我们希望通过对 KWDB 数据库的社区贡献、开源创新，推动数据库领域的技术发展与落地实践，为更多的用户赋能，打造更广泛的数据库生态。",
+      "descriptionEn": "",
+      "full_des": "KWDB 是开放原子开源基金会的孵化期项目，是一款面向 AIoT 场景的分布式多模数据库产品 ，支持在同一实例同时建立时序库和关系库并融合处理多模数据，具备千万级设备接入、百万级数据秒级写入、亿级数据秒级读取等时序数据高效处理能力，具有稳定安全、高可用、易运维等特点。KWDB 基于浪潮 KaiwuDB 分布式多模数据库研发开源，典型应用场景包括但不限于物联网、能源电力、交通车联网、智慧政务、IT 运维、金融证券等，旨在为各行业领域提供一站式数据存储、管理与分析的基座，助力企业数智化建设，以更低的成本挖掘更大的数据价值。\nKWDB 是一款面向 AIoT 场景的分布式、多模融合的数据库产品, 支持同一实例同时建立时序库和关系库并融合处理多模数据，具备时序数据高效处理能力，具有稳定安全、高可用、易运维等特点。面向工业物联网、数字能源、车联网、智慧产业等领域，KWDB 提供一站式数据存储、管理与分析的基座。\n\n产品价值\n\nKWDB 具备完善的功能和优异的性能，充分满足不同领域的应用场景需求，赋能行业企业的数字化建设和转型。\n\n更高的处理性能\n优化海量时序数据的高速读写，具备时序数据高效处理能力。\n提供插值查询、数学函数查询等丰富的时序特色查询。\n简化查询分析难度，提高应用效率，提升用户使用体验。\n更低的运管成本\n提供多模数据管理能力，统一存储不同数据模型，实现多业务数据融合，支撑多样化的应用服务。\n企业采用一套数据库系统就能够跨部门、跨业务统一管理数据，降低企业信息化设施的采购成本和运维成本。\n更低的存储成本\n支持 5-30 倍压缩比和数据生命周期管理。\n根据数据的重要程度，灵活制定数据保存策略，使用最少的的节点和资源满足业务需求，极大地降低存储成本。\n更安全的管理\n支持数据库审计与加密等功能以保证安全性，保障数据库在业务场景下稳定安全的运行。\n更简易的使用\n为开发者提供通用连接接口，具备高速写入、极速查询、SQL 支持、随需压缩、数据生命周期管理、集群部署等特性，与第三方工具无缝集成，降低开发及学习难度，提升开发使用效率。\n为运维管理人员提供快速安装部署、升级、迁移、监控等能力，降低数据库运维管理成本。\n应用场景\n\nKWDB 能够赋能工业物联网、数字能源、车联网、智慧矿山等各大行业领域，助力企业从数据中挖掘更大的商业价值。\n\n工业物联网\n\nKWDB 具备对接 SCADA 和 DCS 等系统的能力，能够将机械设备、产线设备在生产过程中产生的实时数据以及生产管理过程中的设备管理数据等进行统一的存储。KaiwuDB 数据服务平台集成来自不同来源的数据，提供强大的分析工具，帮助企业挖掘数据价值，发现业务趋势和问题。有关工业物联网应用场景的更多信息，参见工业物联网解决方案。\n\n数字能源\n\nKWDB 通过 AIoT 多模数据库的能力建设，将传感器、生产状况、机器运行状态等时序数据与人员信息、设备信息、业务数据等关系类数据统一汇聚，集中处理。KWDB 提供强大的实时计算、事务处理、交互查询等能力，通过实时数据预测分析为企业提供准确的调峰调频等方案，通过实时数据的监测预警保障企业安全，实现能源数据的采集、存储、治理、计算分析与应用。有关数字能源应用场景的更多信息，参见数字能源解决方案。\n\n车联网\n\nKWDB 具备构建时序数据引擎的能力，将车端采集的车传感器数据、车辆中控状态数据、发动机数据等时序类数据，通过 MQTT 和移动通信网络高速写入到 KWDB，然后经过网关汇聚到 KWDB 数据库后进行存储、管理、计算、分析，服务上层的业务系统。有关车联网应用场景的更多信息，参见车联网解决方案。\n\n智慧矿山\n\nKWDB 支持存储关系数据、时序数据等多种类型的数据。KWDB 一库多用，以一套数据库打通在采、选、冶、产、供、销全流程下多个业务系统对数据的计算与分析能力。有关智慧矿山应用场景的更多信息，参见智慧矿山解决方案。\n\nKWDB社区角色包括：\n\n技术委员会（TOC — Technical Oversight Committee）：KWDB社区的技术管理机构，提供技术指导、决策和监督，负责对技术事项进行最终决策。\n\nSIGs（Special Interest Groups)：围绕特定技术方向成立的小组，已成立的小组信息见 SIGs。\n\nMaintainer：对所在SIG项目架构设计负责、保证代码质量，拥有SIG项目代码审查和合入代码权限；定期组织社区SIG项目例会，代表SIG参加技术委员会组织的各项会议，参与KWDB项目重大技术决策。\n\nCommitter：KWDB项目的核心贡献者或所在SIG项目的主要开发者，拥有SIG项目代码审查和合入代码权限。\n\nContributor：在KWDB项目中做出代码、文档贡献的的开发者。\n\n用户委员会（User Committee）：KWDB社区用户需求与意见沟通机构，主要负责产品推广与信息收集反馈等社区用户沟通事项。\n\nDemand Specialist：社区用户需求收集分析与反馈沟通。\n\nAmbassador：社区及项目推广及对KWDB用户答疑。",
+      "full_desEN": "",
+      "tech_tag": "[[\"datas\",\"Database\"],[\"datas\",\"Kafka\"],[\"datas\",\"MySQL\"],[\"cloudnative\",\"Prometheus\"],[\"os\",\"Ubuntu\"],[\"os\",\"x86\"],[\"safe\",\"MQTT\"],[\"datas\",\"AI\"]]",
+      "domain_tag": "[\"C++\",\"Go\"]",
+      "mail_list": [
+        "sql@kwdb.org.cn",
+        " aiot@kwdb.org.cn",
+        " storage@kwdb.org.cn",
+        " deploy@kwdb.org.cn",
+        " docs@kwdb.org.cn (此处仅提供SIG邮箱，后续如需要更多开发者信息可再沟通提供）"
+      ],
+      "email": "ambassador@kwdb.org.cn",
+      "emailEN": "",
+      "mainRepo": [
+        "https://gitee.com/kwdb/kwdb"
+      ],
+      "programNum": 2,
+      "supportLanguage": 1,
+      "license": [
+        "https://github.com/kwdb/kwdb"
+      ],
+      "canPublishDirection": -1
+    },
+    {
+      "anchor": "8867f7ac-c3a6-4d7d-8937-e6209ba1b047",
+      "img": "https://summer-resource.obs.cn-north-4.myhuaweicloud.com:443/org-LOGO_73beeb4892914400b4403865f89f46c8.png?AccessKeyId=PVWAQ81YUWFDVEUNOSXR&Expires=1881230643&Signature=PjgYe4Za2pt424FlHxYnG7RD2N0%3D",
+      "title": "deepin",
+      "titleEN": "deepin",
+      "url": "https://www.deepin.org/",
+      "urlEN": "https://www.deepin.org/",
+      "description": "立足开源，驱动创新。思想开放，与未来同行。我们致力推动桌面系统的开源与革新。深度开源社区成立于2021年底，是一个由开发者、设计师、普通成员及倡导者组成的开源社区——我们致力通过社区开发与协作，为所有人提供自由、开放的交流平台以及最好的开源操作系统！",
+      "descriptionEn": "Free and Open Source, from deepin with love.",
+      "full_des": "深度开源社区是一个由开发者、设计师、普通成员及倡导者组成的开源社区——我们致力通过社区开发与协作，为所有人提供自由、开放的交流平台以及最好的开源操作系统！\n\n无论你是一个经验丰富的开发者，有创意的设计师，还是一个普通用户，我们都欢迎你加入我们，为社区贡献一份属于你的力量！\n\n深度开源社区以“开放、透明、革新、共创”的理念，作为社区工作和交流的准则：\n\n开放：不同背景、经验的人们都能加入我们并参与社区工作；\n透明：规划决策、进展过程都将纳入社区，人所共知，人所共建;\n革新：不断采用新的技术、进行产品革新，解决桌面操作系统使用上的长期问题；\n共创：倡导开源协作模式，共同创造优秀的社区成果。",
+      "full_desEN": "Deepin Open Source Community is an open source community composed of developers, designers, members and advocates.\nWe are committed to providing a free and open communication platform and the best open source operating system for all through community development and collaboration!\nWhether you are an experienced developer, a creative designer, or an ordinary user, we welcome you to join us and contribute to the community.\n\nThe deepin open source community takes the concept of \"open,transparency, freedom,sharing and cooperation\" as the criteria for community work and communication:\n\nOpen: people of all backgrounds and experiences can join us and participate in community work\nTransparency: planning decisions and progress will be brought into the community, known to all, and contributed by all\nFreedom: freedom of obtain、use and modify\nSharing: sharing of idea\ncooperation: advocate open source cooperation mode, and jointly create excellent community achievements",
+      "tech_tag": "[[\"os\",\"Linux\"],[\"desk\",\"Qt\"]]",
+      "domain_tag": "[\"C++\",\"Go\"]",
+      "mail_list": [
+        "deepin-devel@freelists.org"
+      ],
+      "email": "support@deepin.org",
+      "emailEN": "support@deepin.org",
+      "mainRepo": [
+        "https://github.com/linuxdeepin/dde-file-manager",
+        "https://github.com/linuxdeepin/dde-daemon",
+        "https://github.com/linuxdeepin/dde-launchpad",
+        "https://github.com/linuxdeepin/linglong",
+        "https://github.com/linuxdeepin/dtkcore"
+      ],
+      "programNum": 2,
+      "supportLanguage": 0,
+      "license": [
+        "GPL-3.0",
+        "GPL-3.0",
+        "GPL-3.0",
+        "GPL-3.0",
+        "GPL-3.0"
+      ],
+      "canPublishDirection": -1
+    },
+    {
+      "anchor": "760ded98-7752-400c-8d11-45a7aba8e3ff",
+      "img": "https://summer-resource.obs.cn-north-4.myhuaweicloud.com:443/org-LOGO_6d2ebb3a7b234b4fb3bd719a0c754ed8.png?AccessKeyId=PVWAQ81YUWFDVEUNOSXR&Expires=1881230643&Signature=xSSj7bh5dzSksz488utm1JepPuA%3D",
+      "title": "进迭时空",
+      "titleEN": "SpacemiT",
+      "url": "https://www.spacemit.com/",
+      "urlEN": "https://www.spacemit.com/",
+      "description": "进迭时空是一家聚焦下一代 RISC-V 架构的 AI CPU 芯片企业，成立于 2021 年 11月，通过自研高性能 RISC-V CPU 核、AI 核、NoC 互联总线等全栈技术，为大模型时代提供云端 AI 推理芯片、云端服务器 AI CPU 芯片、终端 AI CPU 芯片等产品和计算系统。致力于以 RISC-V 新 AI CPU 构建面向大模型新 AI 时代的最佳原生计算平台，推动 RISC-V+AI+Trtion/Tilelang 智算生态普及，助力 AI 计算机、AI 机器人等新质生产力的发展。",
+      "descriptionEn": "SpacemiT is an AI CPU chip company focused on next-generation RISC-V architectures. Founded in November 2021, the company develops a full stack of proprietary technologies, including high-performance RISC-V CPU cores, AI cores, and network-on-chip (NoC) interconnects. Its products and computing systems include cloud AI inference chips, AI CPUs for cloud servers, and AI CPUs for edge devices, serving the era of large AI models.\n\nSpacemiT is committed to building the best native computing platform for the new era of large AI models with a new generation of RISC-V AI CPUs. It promotes the adoption of the RISC-V + AI + Triton/TileLang intelligent computing ecosystem and supports the development of new productive capabilities, including AI computers and AI robots.",
+      "full_des": "两大目标应用场景\n1. 智能体计算机（Agent Computer）\nAgent Computer 是一个开放的端侧 AI 平台，旨在将多模态智能带入真实世界的设备。它提供统一的软件栈，用于构建能够理解语言、视觉、音频及周围环境的 AI 智能体，并使其能够在本地硬件上高效运行。\n\n目前可以使用的功能：\n- 端侧 AI 基础能力： 通过 AI SDK 构建和部署端侧 AI 应用。\n- 会议与翻译助手： 构建注重隐私保护的会议助手和实时翻译应用，详见相关方案。\n- 文档转 Markdown： 将复杂文档转换为清晰、结构化的 Markdown 格式，详见相关方案。\n- 多路语音识别： 使用端侧模型同时处理和转录多路音频流，详见相关方案。\n\n\n2. AI 机器人\n面向 RISC-V 的可复用机器人软件基础平台。SpacemiT Robot SDK 为机器人开发提供一体化软件栈，覆盖系统服务、外设驱动、多媒体加速、端侧 AI，以及用于感知、SLAM、导航、规划和控制的 ROS 2 软件包。\n\n开箱即用的能力：\n- 模仿学习与操作： 直接运行行为克隆策略，包括 ACT、SmolVLA。\n- 人形机器人与四足机器人控制： 运行低延迟的强化学习（RL）全身控制策略。\n- 空间自主能力： 实时视觉惯性 SLAM、点云处理和机载路径规划。\n- 仿真到现实的部署流程（Sim-to-Real）： 实现从 MuJoCo 物理仿真环境到 K3 裸机环境的直接迁移，避免额外运行时开销。\n\n此外，我们积极参与开源基础软件项目的开发与贡献。K1 和 K3 均获得了主线 Linux、标准 GCC、LLVM 和 Binutils 的支持。无需依赖专有工具链或过时的定制分支，Debian、Ubuntu 和 Fedora 等标准发行版的软件包即可开箱使用。",
+      "full_desEN": "Two Key Application Areas\n1. Agent Computer\nAgent Computer is an open edge AI platform designed to bring multimodal intelligence to real-world devices. It provides a unified software stack for building AI agents that understand language, vision, audio, and their surroundings, enabling them to run efficiently on local hardware.\n\nCurrently available capabilities:\n\nCore edge AI capabilities: Build and deploy edge AI applications using the AI SDK.\nMeeting and translation assistants: Build privacy-focused meeting assistants and real-time translation applications. See the relevant solutions for details.\nDocument-to-Markdown conversion: Convert complex documents into clean, structured Markdown. See the relevant solutions for details.\nMulti-stream speech recognition: Process and transcribe multiple audio streams simultaneously using on-device models.\n\n\n2. AI Robotics\nA reusable robotics software platform for RISC-V. The SpacemiT Robot SDK provides an integrated software stack for robotics development, covering system services, peripheral drivers, multimedia acceleration, edge AI, and ROS 2 packages for perception, SLAM, navigation, planning, and control.\n\nOut-of-the-box capabilities:\n\nImitation learning and manipulation: Run behavior cloning policies directly, including ACT and SmolVLA.\nHumanoid and quadruped robot control: Run low-latency reinforcement learning (RL) policies for whole-body control.\nSpatial autonomy: Real-time visual-inertial SLAM, point cloud processing, and onboard path planning.\nSimulation-to-real deployment workflow (Sim-to-Real): Transfer directly from the MuJoCo physics simulation environment to a K3 bare-metal environment, avoiding additional runtime overhead.\nWe also actively contribute to open-source infrastructure software projects. Both K1 and K3 are supported by mainline Linux and standard GCC, LLVM, and Binutils. Packages from standard distributions such as Debian, Ubuntu, and Fedora work out of the box, without requiring proprietary toolchains or outdated custom branches.",
+      "tech_tag": "[[\"chip\",\"Chip Design/Verification\"]]",
+      "domain_tag": "[\"Assembly\",\"Python\",\"Triton\"]",
+      "mail_list": [],
+      "email": "developer@spacemit.com",
+      "emailEN": "developer@spacemit.com",
+      "mainRepo": [
+        "https://github.com/spacemit-com"
+      ],
+      "programNum": 1,
+      "supportLanguage": 0,
+      "license": [
+        "Apache-2.0"
+      ],
+      "canPublishDirection": -1
+    },
+    {
+      "anchor": "580649c5-cc91-4f82-8614-7e4870865a18",
+      "img": "https://summer-resource.obs.cn-north-4.myhuaweicloud.com:443/org-LOGO_0309a4b8a7dd4ea19a123a755c411883.png?AccessKeyId=PVWAQ81YUWFDVEUNOSXR&Expires=1881230643&Signature=yAXH%2FIM%2FDGVGhsbCd%2BUPI4t1sO0%3D",
+      "title": "Kata Containers",
+      "titleEN": "Kata Containers",
+      "url": "https://katacontainers.io/",
+      "urlEN": "https://katacontainers.io/",
+      "description": "Kata Containers是一个开源项目和社区，致力于构建轻量级虚拟机（VMs）的标准实现，使其具有容器的感觉和性能，同时提供虚拟机的工作负载隔离和安全优势。",
+      "descriptionEn": "Kata Containers is an open source project and community working to build a standard implementation of lightweight Virtual Machines (VMs) that feel and perform like containers, but provide the workload isolation and security advantages of VMs.",
+      "full_des": "自 2013 年 Docker 问世以来，容器技术立刻让全球的开发者为之着迷，并逐渐成为现代应用程序、构建、发布和运维的主流方式。容器以标准格式对应用程序进行封装，应用程序可从一个计算环境快速、安全地切换到另一个计算环境，这对于那些想要快速构建、测试和部署软件的开发者而言至关重要。然而传统的以 runc 为代表的容器方案基于共享内核技术，通过 Linux 提供的 cgroups 和 namespace 等方案进行隔离和控制，如果某一容器中的恶意程序利用了系统缺陷从容器中逃逸，则会对宿主机系统构成严重威胁。尤其是在公有云环境，这一潜在威胁成为了容器技术普及和落地的一大障碍。\n\n如果将不同容器再嵌套放入到不同的虚拟机，通过增加一层相对安全、成熟的隔离技术，就能大大提高系统的安全性，减少系统被攻破的可能。基于这种思想的开源技术也随之出现，代表性的两个项目为 Intel 开源技术中心的 Clear Containers 和 Hyper.sh 的 runV。\n\n2017 年，这两个开源项目合并，共同创建了开源项目 Kata Containers，其目标是将虚拟机的安全优势与容器的高速及可管理性相结合，为用户提供标准化、安全、高性能的容器解决方案。Kata Containers 创建的不同Pod（容器）运行在不同的虚拟机（kernel）之中，比传统容器提供了更好的隔离性和安全性，同时继承了容器快速启动和标准化等优点。",
+      "full_desEN": "Since Docker was introduced in 2013, container technology immediately fascinated developers worldwide and gradually became the mainstream way for modern application development, building, deployment, and operation. Containers encapsulate applications in a standard format, allowing applications to switch quickly and securely from one computing environment to another, which is crucial for developers who want to rapidly build, test, and deploy software. However, traditional container solutions represented by runc are based on shared kernel technology and use isolation and control solutions such as cgroups and namespaces provided by Linux. If malicious programs in a container exploit system vulnerabilities to escape from the container, they pose a serious threat to the host system. Especially in public cloud environments, this potential threat has become a major obstacle to the popularization and implementation of container technology.\n\nBy nesting different containers into different virtual machines through adding a layer of relatively secure and mature isolation technology can greatly enhance system security and reduce the risk of system compromise. Based on this idea, open-source technologies have emerged accordingly with two representative projects being Clear Containers from Intel Open Source Technology Center and runV from Hyper.sh.\n\nIn 2017, these two open-source projects merged to create the Kata Containers project with the goal of combining the security advantages of virtual machines with the speediness and manageability of containers to provide users with standardized, secure high-performance container solutions. Different Pods (containers) created by Kata Containers run within separate virtual machines (kernels), offering better isolation and security than traditional containers while inheriting benefits like rapid startup time and standardization.",
+      "tech_tag": "[[\"os\",\"Linux\"],[\"os\",\"KVM\"],[\"cloudnative\",\"Kubernetes\"]]",
+      "domain_tag": "[\"Rust\",\"Go\"]",
+      "mail_list": [],
+      "email": "kata-dev@lists.katacontainers.io",
+      "emailEN": "kata-dev@lists.katacontainers.io",
+      "mainRepo": [
+        "https://github.com/kata-containers/kata-containers"
+      ],
+      "programNum": 2,
+      "supportLanguage": 0,
+      "license": [
+        "Apache-2.0"
+      ],
+      "canPublishDirection": 1
+    },
+    {
+      "anchor": "d0485c5b-3389-4591-b095-10451d9a39d8",
+      "img": "https://summer-resource.obs.cn-north-4.myhuaweicloud.com:443/org-LOGO_48554efbf8864b4c91a4687655ffb824.png?AccessKeyId=PVWAQ81YUWFDVEUNOSXR&Expires=1881230643&Signature=zBHBjXEDeofxpkstMQQV0c%2BY5c4%3D",
+      "title": "华中科技大学开放原子开源俱乐部",
+      "titleEN": "HUST OpenAtom Open Source Club",
+      "url": "https://hust.openatom.club/",
+      "urlEN": "https://hust.openatom.club/",
+      "description": "华科开放原子开源俱乐部是一个致力于促进开源文化发展、贡献优秀开源软件的活跃开源社区，我们坚信开源文化的重要性，相信共同的开源目标将会使我们变得更加强大和有影响力。",
+      "descriptionEn": "The OpenAtom Open Source Club at HUST (Huazhong University of Science and Technology) is a vibrant open source community committed to advancing the development of open source culture and contributing high-quality open source software. We firmly believe in the significance of open source philosophy and are convinced that shared open source aspirations will empower us to become stronger and more impactful.",
+      "full_des": "华科开放原子开源俱乐部是一个致力于促进开源文化发展、贡献优秀开源软件的活跃社区，我们坚信开源文化的重要性，相信共同的开源目标将会使我们变得更加强大和有影响力。因此，我们积极投入人力物力开展开源操作系统社区贡献，引导学校老师学生参与开源活动，向开源社区做出自己的贡献。\n\n我们俱乐部遵循开源精神：开放、共享、协同、贡献。我们秉承这一理念来推动学校内外的开源事业，通过不断提升成员技能和能力，进行代码开发、测试、修复、文档编写等工作，为社区贡献自己的力量。在开源社区中，我们以通用 Linux 内核及国产 Linux 发行版（如 OpenEuler，OpenAnolis，OpenKylin，Deepin 等），物联网操作系统（如 LiteOS，RT-Thread，AliOS Things，TencentOS Tiny 等）为目标，持续地拓展贡献范围，不断增加我们的影响力和贡献价值。\n\n我们俱乐部由一群志同道合的老师和学生组成，他们来自各个专业领域，但都对开源文化有着浓厚的兴趣和热情。我们时刻保持着互相学习、协作的态度，并且鼓励所有成员分享知识和经验，以此推动俱乐部的可持续发展。在俱乐部中，成员们可以互相帮助、支持，不断提高自己的技能水平，同时也为社区做出更多的贡献。\n\n我们定期组织讨论班和圆桌会议，分享研究成果、解决问题，增进互相之间的了解和信任。我们欢迎所有对开源文化感兴趣、愿意为开源事业做出贡献的同学加入我们的俱乐部。在这里，你将有机会接触到最新的开源技术、结交志同道合的朋友，打造属于自己的开源之路。",
+      "full_desEN": "The OpenAtom Open Source Club at HUST (Huazhong University of Science and Technology) is a vibrant community dedicated to advancing open source culture and contributing high-quality open source software. We firmly believe in the significance of open source philosophy and are convinced that shared open source aspirations will empower us to become stronger and more influential. To this end, we actively invest resources in contributing to open source operating system communities, guiding faculty and students to engage in open source initiatives and make their own contributions.\n\nOur club upholds the core principles of open source: openness, sharing, collaboration, and contribution. Guided by this ethos, we promote open source endeavors both within and beyond the university. By continuously enhancing members' technical skills, we engage in code development, testing, bug fixing, documentation writing, and other efforts to contribute to the community. Our focus spans mainstream Linux kernels, domestic Linux distributions (e.g., OpenEuler, OpenAnolis, OpenKylin, Deepin), and IoT operating systems (e.g., LiteOS, RT-Thread, AliOS Things, TencentOS Tiny), as we persistently expand our scope of contributions to amplify our impact and value.\n\nComposed of like-minded faculty and students from diverse academic backgrounds, our club unites individuals passionate about open source culture. We foster a culture of mutual learning and collaboration, encouraging all members to share knowledge and experiences to ensure the club's sustainable growth. Within this community, members support one another, refine their technical expertise, and collectively amplify their contributions to open source ecosystems.\n\nWe regularly organize technical workshops and roundtable discussions to share research outcomes, troubleshoot challenges, and strengthen mutual understanding and trust. We warmly welcome all students interested in open source culture and committed to advancing its cause. Here, you will gain exposure to cutting-edge open source technologies, connect with passionate peers, and forge your unique path in the open source world.",
+      "tech_tag": "[[\"os\",\"Linux\"],[\"web\",\"Yarn\"]]",
+      "domain_tag": "[\"C\",\"Rust\",\"Python\",\"Go\"]",
+      "mail_list": [],
+      "email": "openatom_club@hust.edu.cn",
+      "emailEN": "openatom_club@hust.edu.cn",
+      "mainRepo": [
+        "https://github.com/hust-open-atom-club/hust-mirrors",
+        "https://github.com/hust-open-atom-club/S2VulnHub",
+        "https://github.com/hust-open-atom-club/linux-insides-zh",
+        "https://github.com/hust-open-atom-club/robustone",
+        "https://github.com/hust-open-atom-club/robustone-online"
+      ],
+      "programNum": 0,
+      "supportLanguage": 0,
+      "license": [
+        "MIT License",
+        "BSD-2-Clause License",
+        "CC-BY-NC-SA 4.0",
+        "MIT License",
+        "MulanPSL v2"
+      ],
+      "canPublishDirection": -1
+    },
+    {
+      "anchor": "14589184-c893-4563-87e7-d77334a42b37",
+      "img": "https://summer-resource.obs.cn-north-4.myhuaweicloud.com:443/org-LOGO_ee9e2f9b8e97448f8a77b28a2c45c78e.png?AccessKeyId=PVWAQ81YUWFDVEUNOSXR&Expires=1881230643&Signature=FBjp%2FUnsQIVSwflZktbmV4Tev4Y%3D",
+      "title": "Apache GeaFlow（孵化中）",
+      "titleEN": null,
+      "url": "https://geaflow.apache.org/",
+      "urlEN": null,
+      "description": "Apache GeaFlow（孵化中）是一款分布式统一流式-批处理图计算产品，支持混合表图处理、实时图计算和交互式图分析等核心功能。它提供高可用性和一站式云原生开发部署能力。基于自主研发的万亿级图计算实践，Apache GeaFlow（孵化中） 目前已广泛应用于数据仓库加速、金融风险控制、知识图谱和社交网络等场景。GeaFlow 现已成为 Apache 软件基金会 (ASF) 的孵化项目。未来将推动项目从“流图计算引擎”向“智能图基础设施”演进，在 AI Context Memory 与 Graph Infra 方向持续深耕",
+      "descriptionEn": null,
+      "full_des": "早期大数据处理主要依赖离线处理，Hadoop等技术有效地解决了大规模数据分析的问题。然而，其处理效率不足以应对高实时性需求场景。以Storm为代表的流式计算引擎的出现，有效解决了实时数据处理的问题，提高了处理效率。但是，Storm本身缺乏状态管理能力，无法处理聚合等有状态计算。Flink的出现通过引入状态管理和检查点机制，有效地弥补了这一不足，实现了高效的有状态流式计算能力。\n\n随着实时数据处理场景的演进，尤其是在实时数据仓库场景中，实时关系操作（例如流连接）日益成为实现数据实时性的一大挑战。尽管 Flink 拥有卓越的状态管理能力和出色的性能，但在处理连接操作时，特别是涉及三级或更多级连接时，其性能瓶颈会更加明显。这是因为连接的每一端都需要自身的数据状态，而当存在多个连接时，状态中的数据量会显著增加，导致性能难以接受。问题的根源在于，像 Flink 这样的流式计算系统使用表作为其数据模型。然而，表模型是一种二维结构，不包含关系定义和存储，因此在处理关系操作时，只能通过连接操作来实现，这会带来很高的开销。\n\n在蚂蚁金服的大数据应用场景中，尤其是在金融风险控制和实时数据仓库方面，存在大量的连接操作，如何提升连接操作的效率和性能已成为我们面临的一项重要挑战。我们引入了图模型，这是一种使用点-边结构描述实体关系的数据模型。在图模型中，点代表实体，边代表关系，数据以点-边的形式存储。因此，图模型既能自然地定义关系，又能同时在存储层面实现点-边关系。基于图模型，我们实现了新一代实时计算引擎 Apache GeaFlow（孵化中），有效解决了传统流式计算引擎在处理复杂关系操作时遇到的问题。目前，Apache GeaFlow（孵化中）已广泛应用于数据仓库加速、金融风险控制、知识图谱和社交网络等场景。未来将推动项目从“流图计算引擎”向“智能图基础设施”演进，在 AI Context Memory 与 Graph Infra 方向持续深耕",
+      "full_desEN": null,
+      "tech_tag": "[[\"web\",\"GraphQL\"],[\"datas\",\"Graph Database\"],[\"datas\",\"CNN\"],[\"web\",\"Apache\"]]",
+      "domain_tag": "[\"Java\"]",
+      "mail_list": [],
+      "email": "dev@geaflow.apache.org",
+      "emailEN": null,
+      "mainRepo": [
+        "https://github.com/apache/geaflow"
+      ],
+      "programNum": 2,
+      "supportLanguage": 1,
+      "license": [
+        "Apache-2.0"
+      ],
+      "canPublishDirection": -1
+    },
+    {
+      "anchor": "7bf145ad-b3f8-4060-b3f3-9d578e98372b",
+      "img": "https://summer-resource.obs.cn-north-4.myhuaweicloud.com:443/org-LOGO_7bd924ffb8e943ae87836542bd9670e2.png?AccessKeyId=PVWAQ81YUWFDVEUNOSXR&Expires=1881230643&Signature=GVrPKueDAfpT4%2F%2FCi%2BL831JU9hI%3D",
+      "title": "AReno",
+      "titleEN": "",
+      "url": "https://asystem-ai.io/docs/areno/",
+      "urlEN": "",
+      "description": "ASystem 是 inclusionAI 面向 AI Infra 的开源技术社区，聚焦大模型训练、后训练、显存管理与开发者工具，持续开源 AReno、AMem 等项目，帮助研究者和开发者更高效地构建本地化 AI 系统。",
+      "descriptionEn": "",
+      "full_des": "AReno 是 ASystem 开源的单节点 LLM 后训练工具包，面向 RL、SFT、Agentic RL 和模型 serving 场景。它采用自包含的 full-stack 设计，将 rollout、reward、训练、serving 和 agent trajectory 处理整合在一个轻量工具包中，帮助研究者和开发者在本地快速完成从基础模型到后训练模型的实验闭环。",
+      "full_desEN": "",
+      "tech_tag": "[[\"datas\",\"AI\"],[\"datas\",\"LLM\"]]",
+      "domain_tag": "[\"Python\"]",
+      "mail_list": [
+        "lizongyu.lzy@antgroup.com",
+        "zibo.hzb@antgroup.com",
+        "sule.sl@antgroup.com"
+      ],
+      "email": "pub_areno@antgroup.com",
+      "emailEN": "",
+      "mainRepo": [
+        "https://github.com/inclusionAI/AReno/"
+      ],
+      "programNum": 3,
+      "supportLanguage": 1,
+      "license": [
+        "Apache-2.0"
+      ],
+      "canPublishDirection": -1
+    },
+    {
+      "anchor": "c52cb3cc-bb86-4345-874f-e889e5d89d31",
+      "img": "https://summer-resource.obs.cn-north-4.myhuaweicloud.com:443/org-LOGO_4275f1bfc9c2461f90c60f17f81e1787.png?AccessKeyId=PVWAQ81YUWFDVEUNOSXR&Expires=1881230643&Signature=pxplFrFtHfGJYreqsXTQugZfEUo%3D",
+      "title": "VSAG",
+      "titleEN": "",
+      "url": "https://github.com/alipay/vsag",
+      "urlEN": "",
+      "description": "VSAG 是一个用于相似性搜索的向量索引库。索引算法允许用户搜索各种大小的向量集，尤其是那些无法放入内存的向量集。该库还提供了基于向量维度和数据比例生成参数的方法，允许开发人员在不了解算法原理的情况下使用它。VSAG 是用 C++ 编写的，并提供一个名为 pyvsag 的 Python 包装器包。",
+      "descriptionEn": "",
+      "full_des": "VSAG 是一个用于相似性搜索的向量索引库。索引算法允许用户搜索各种大小的向量集，尤其是那些无法放入内存的向量集。该库还提供了基于向量维度和数据比例生成参数的方法，允许开发人员在不了解算法原理的情况下使用它。VSAG 是用 C++ 编写的，并提供一个名为 pyvsag 的 Python 包装器包。\n\nVSAG 算法实现了效率的显著提高，并且明显优于以前的最先进的 （SOTA）。 具体来说，根据 GIST 数据集上的 ann-benchmark 结果，VSAG 的 QPS 比之前的 SOTA 算法 Glass 高出 100% 以上，基线算法 HNSWLIB 高出 300% 以上，召回率为 90%。\n\n虽然 VSAG 最初是由 Ant Group 的 Vector Database 团队开发的，但它是社区的工作，我们始终欢迎贡献！",
+      "full_desEN": "",
+      "tech_tag": "[[\"datas\",\"AI\"],[\"datas\",\"Vector Database\"],[\"datas\",\"GPU\"],[\"datas\",\"LLM\"],[\"datas\",\"Quantization\"],[\"datas\",\"SSD\"],[\"codelang\",\"Programming Language\"]]",
+      "domain_tag": "[\"C++\"]",
+      "mail_list": [],
+      "email": "the.vsag.project@gmail.com",
+      "emailEN": "",
+      "mainRepo": [
+        "https://github.com/alipay/vsag"
+      ],
+      "programNum": 7,
+      "supportLanguage": 1,
+      "license": [
+        "Apache 2.0"
+      ],
+      "canPublishDirection": -1
+    },
+    {
+      "anchor": "f42fd38d-6bd7-43b9-898f-dbe10fd89957",
+      "img": "https://summer-resource.obs.cn-north-4.myhuaweicloud.com:443/org-LOGO_5de4cb7f7133403e9bf05eb68fdf068b.png?AccessKeyId=PVWAQ81YUWFDVEUNOSXR&Expires=1881230643&Signature=ARvWk8oQtGTfrEtlHFXnkdeUlPo%3D",
+      "title": "DB-GPT",
+      "titleEN": "",
+      "url": "http://docs.dbgpt.cn/",
+      "urlEN": "",
+      "description": "DB-GPT 是一款开源的 AI 数据助理，也是面向企业与开发者的 AI 原生数据应用开发框架。它能够连接数据库、Excel/CSV 和知识库，理解自然语言问题，自动生成 SQL 与分析代码，并将分析过程沉淀为清晰、直观的报告，实现从数据提问到业务洞察的完整闭环。\n通过多模型管理（SMMF）、Multi-Agents 协作、AWEL 编排和 RAG 等核心框架能力构建大模型领域的基础设施，显著降低开发与使用门槛，让围绕数据库构建大模型应用变得更加简单、高效。\n愿景是在AI时代，改变企业/开发者的数据分析交互范式，帮助企业加快智能化转型，推进数据分析范式的变革。",
+      "descriptionEn": "",
+      "full_des": "关键特性\n一、安全可控\n通过私有化部署、MCP 安全认证、沙箱隔离环境，保障私域问答过程安全可控\n二、企业级应用能力\n支持Excel、数据库、数仓、文档等多种数据源交互；结合 RAG 语义检索、知识库问答、长文档处理等手段，提升知识召回质量；面对开放式数据分析任务，可自动拆解目标、规划执行步骤，完成端到端分析流程。\n三、多模型管理\n海量模型支持，包括开源、API代理等几十种大语言模型。如DeepSeek、Qwen、LLaMA/LLaMA3、GPT系列、ChatGLM、文心、Gemini等。\n四、全面生态支持\n支持多种模型代理接入和本地模型部署；通过Agent Skill、MCP等能力，赋予更Agent灵活的分析能力；\n五、Text2SQL评测集\n面向 Text2SQL 任务，社区开源 Falcon 评测集提供 Text2SQL 评测能力\n六、隐私安全\n通过私有化大模型、代理脱敏等多种技术保障数据的隐私安全\n",
+      "full_desEN": "",
+      "tech_tag": "[[\"datas\",\"AI\"],[\"datas\",\"Database\"],[\"datas\",\"LLM\"],[\"dev\",\"LLMOps\"]]",
+      "domain_tag": "[\"Python\"]",
+      "mail_list": [
+        "ariesketing@gmail.com",
+        "1165243776@qq.com",
+        "staneyffer@gmail.com",
+        "tuyang.yhj@antgroup.com",
+        "cfqcsunny@gmail.com"
+      ],
+      "email": "alan.cl@antgroup.com",
+      "emailEN": "",
+      "mainRepo": [
+        "https://github.com/eosphoros-ai/DB-GPT"
+      ],
+      "programNum": 3,
+      "supportLanguage": 1,
+      "license": [
+        "MIT License"
+      ],
+      "canPublishDirection": -1
+    },
+    {
+      "anchor": "9f7da647-7a2c-48df-8303-8c5013615f1d",
+      "img": "https://summer-resource.obs.cn-north-4.myhuaweicloud.com:443/org-LOGO_87d9cd8678ef4eb18574fea153b188cb.png?AccessKeyId=PVWAQ81YUWFDVEUNOSXR&Expires=1881230643&Signature=nnAJ3YT8n50psBXsNIvvq7dhhC8%3D",
+      "title": "pixiu社区",
+      "titleEN": "pixiu",
+      "url": "https://cn.dubbo.apache.org/zh-cn/overview/reference/pixiu/",
+      "urlEN": "https://cn.dubbo.apache.org/zh-cn/overview/reference/pixiu/",
+      "description": "Dubbo-go-pixiu 社区围绕 高效、稳定、云原生方向持续优化，为 Golang 生态提供强大的 API 网关能力。",
+      "descriptionEn": "The Dubbo-go-pixiu community continues to optimize around the direction of efficiency, stability, and cloud native, providing powerful API gateway capabilities for the Golang ecosystem. ",
+      "full_des": "Dubbo-go-pixiu 社区围绕高效、稳定、云原生方向持续优化，为 Golang 生态提供强大的 API 网关能力。作为 Dubbo-go 生态的一部分，它不仅能满足 Dubbo 微服务需求，还能作为通用网关，在 分布式系统、微服务架构、边缘计算等场景中发挥重要作用。社区活跃，持续优化，是 Golang 领域 API 网关的优质选择。",
+      "full_desEN": "The Dubbo-go-pixiu community continues to optimize around the direction of efficiency, stability, and cloud native, providing powerful API gateway capabilities for the Golang ecosystem. As part of the Dubbo-go ecosystem, it not only meets the needs of Dubbo microservices, but also serves as a general gateway, playing an important role in distributed systems, microservice architectures, edge computing and other scenarios. With an active community and continuous optimization, it is the good choice for API gateways in the Golang field.",
+      "tech_tag": "[[\"web\",\"RESTful API\"],[\"cloudnative\",\"Cloud Native\"]]",
+      "domain_tag": "[\"Go\"]",
+      "mail_list": [],
+      "email": "nosilverbullet.wu@gmail.com",
+      "emailEN": "nosilverbullet.wu@gmail.com",
+      "mainRepo": [
+        "https://github.com/apache/dubbo-go-pixiu",
+        "https://github.com/apache/dubbo-go-pixiu-samples"
+      ],
+      "programNum": 2,
+      "supportLanguage": 0,
+      "license": [
+        "Apache-2.0 license",
+        "Apache-2.0 license"
+      ],
+      "canPublishDirection": -1
+    },
+    {
+      "anchor": "e16e08d0-b480-4d74-bfea-222e208c5111",
+      "img": "https://summer-resource.obs.cn-north-4.myhuaweicloud.com:443/org-LOGO_7f39454e8b8a418aa07ded58eefed7d9.png?AccessKeyId=PVWAQ81YUWFDVEUNOSXR&Expires=1881230643&Signature=cr5jc7wAc4YUeBIvltJbuyk1LL0%3D",
+      "title": "RuyiSDK",
+      "titleEN": "RuyiSDK",
+      "url": "https://ruyisdk.org/",
+      "urlEN": "https://ruyisdk.org/",
+      "description": "RuyiSDK 是中国科学院软件研究所主导的开源项目，致力于通过完整的工具链体系与广泛的硬件生态支持，为RISC-V开发者打造开箱即用的开发体验。",
+      "descriptionEn": "RuyiSDK is an open-source project led by the Institute of Software, Chinese Academy of Sciences. It delivers a complete toolchain ecosystem and extensive hardware support, providing RISC-V developers with an out-of-the-box development experience.",
+      "full_des": "RuyiSDK 依托ruyi包管理器、IDE插件体系，整合编译工具链（GCC/LLVM）、模拟器（QEMU）、调试工具（GDB/LLDB）及运行时环境，覆盖从编码、构建、调试到部署的全流程开发支持。RuyiSDK 已实现与主流RISC-V硬件平台的深度生态整合，通过包管理器、IDE插件、系统镜像与应用示例库的多维度支持，兼容数十款主流开发板及Debian、Fedora、openEuler、openRuyi等主流操作系统，是推动RISC-V软件生态建设的重要基础设施。项目采用开源协作模式，欢迎开发者参与共建，共同降低RISC-V开发门槛。",
+      "full_desEN": "RuyiSDK, built around the ruyi package manager and IDE plugin ecosystem, integrates compilation toolchains (GCC/LLVM), emulation (QEMU), debugging tools (GDB/LLDB), and runtime environments, covering the entire development workflow from coding and building to debugging and deployment. RuyiSDK has established deep ecosystem integration with mainstream RISC-V hardware platforms, offering multi-dimensional support through package management, IDE plugins, system images, and application example repositories. It is compatible with dozens of mainstream development boards and operating systems including Debian, Fedora, openEuler, and openRuyi, serving as essential infrastructure for the RISC-V software ecosystem. The project embraces open-source collaboration and welcomes developers to join in lowering the barriers to RISC-V development.",
+      "tech_tag": "[[\"os\",\"Linux\"],[\"os\",\"RISC-V\"],[\"os\",\"GNU\"],[\"os\",\"LLVM\"],[\"os\",\"QEMU\"]]",
+      "domain_tag": "[\"C\",\"C++\",\"Python\",\"Java\",\"Typescript\",\"Shell\"]",
+      "mail_list": [],
+      "email": "contact@ruyisdk.cn",
+      "emailEN": "contact@ruyisdk.cn",
+      "mainRepo": [
+        "https://github.com/ruyisdk/"
+      ],
+      "programNum": 0,
+      "supportLanguage": 0,
+      "license": [
+        "Apache-2.0"
+      ],
+      "canPublishDirection": -1
+    },
+    {
+      "anchor": "ab188e59-fab8-468f-bc89-bdc2bd8b5e64",
+      "img": "https://summer-resource.obs.cn-north-4.myhuaweicloud.com:443/org-LOGO_3293e8fae5f140da921217e07115809f.png?AccessKeyId=PVWAQ81YUWFDVEUNOSXR&Expires=1881230643&Signature=o2X0bX1hM%2B98GO07lhGwu1hJG3Y%3D",
+      "title": "Nacos",
+      "titleEN": "Nacos",
+      "url": "https://nacos.io",
+      "urlEN": "https://nacos.io",
+      "description": "Nacos是一个易于构建 AI Agent 应用的动态服务发现、配置管理和AI智能体管理平台 。",
+      "descriptionEn": "Nacos is a dynamic service discovery, configuration management, and AI agent management platform that makes it easy to build AI Agent applications.",
+      "full_des": "Nacos是一个易于构建 AI Agent 应用的动态服务发现、配置管理和AI智能体管理平台 。\n官网地址：nacos.io\nGithub地址：https://github.com/alibaba/nacos\n自2018年孵化并开源以来，共收获33K的star数，13.3K的Fork数，现已被大量微服务架构的软件公司选型作为其服务注册与发现中心。自Nacos 3.x 之后，Nacos扩充支持了以Agentic资源为中心的资源管理及发现能力， 包含了Skill，Agent，MCP等。",
+      "full_desEN": "Nacos is a dynamic service discovery, configuration management, and AI agent management platform that makes it easy to build AI Agent applications \nOfficial Website: nacos.io\nGithub Website: https://github.com/alibaba/nacos\n\nSince its incubation and open-sourcing in 2018, it has garnered 33K stars and 13.3K forks, and is now widely adopted by software companies with microservices architecture as their service registry and discovery center. Since Nacos 3.x, Nacos support Agentic resource discovery and management, include SKILL, Agent, MCP and so on.",
+      "tech_tag": "[[\"web\",\"Spring Cloud\"],[\"cloudnative\",\"Cloud Native\"]]",
+      "domain_tag": "[\"Java\",\"Go\"]",
+      "mail_list": [
+        "yangyi@apache.org"
+      ],
+      "email": "xiweng.yy@alibaba-inc.com",
+      "emailEN": "xiweng.yy@alibaba-inc.com",
+      "mainRepo": [
+        "https://github.com/alibaba/nacos",
+        "https://github.com/nacos-group/nacos-sdk-go"
+      ],
+      "programNum": 2,
+      "supportLanguage": 0,
+      "license": [
+        "Apache-2.0 license",
+        "Apache-2.0 license"
+      ],
+      "canPublishDirection": -1
+    },
+    {
+      "anchor": "6eba80a6-81a9-4999-8c3b-70796665f622",
+      "img": "https://summer-resource.obs.cn-north-4.myhuaweicloud.com:443/org-LOGO_614b74ae5d2c49b6b67fbae432a776c9.png?AccessKeyId=PVWAQ81YUWFDVEUNOSXR&Expires=1881230643&Signature=QKyDEecZ0%2BS5JICEjwDUYVjX%2BwI%3D",
+      "title": "LoongSuite",
+      "titleEN": "LoongSuite",
+      "url": "https://cnops.com.cn/projects/p0ddwzs2lutt63pe6e390hs4",
+      "urlEN": "https://cnops.com.cn/projects/p0ddwzs2lutt63pe6e390hs4",
+      "description": "LoongSuite 是阿里巴巴开源的统一可观测数据采集套件，致力于为现代云原生环境与 AI 时代提供高性能、端到端的可观测能力。其核心组件 LoongCollector 是一款高性能、轻量级的可观测数据采集器，源自阿里巴巴 15 年海量数据采集的生产实践，支持日志、指标、链路、事件、性能剖析等多种数据的一体化采集，具备基于 eBPF 的网络与安全监测能力，拥有 100+ 插件的可插拔架构，已在阿里巴巴集团、阿里云、蚂蚁集团等超大规模生产环境中稳定运行，日均采集数百 PB 可观测数据。面向 AI 编程的新场景，LoongSuite Pilot 是一款运行于开发者本地的 AI 编程智能体（AI Coding Agent）遥测采集器，能够自动发现 Claude Code、Codex、Cursor 等主流编程智能体，将其活动数据规范化为统一的 GenAI 事件模型，并支持导出至 JSONL、SLS、HTTP 及 OTLP Trace 等多种后端，同时内置隐私控制与敏感信息脱敏能力，帮助团队洞察 AI 编程工具的使用情况、Token 消耗与会话行为。",
+      "descriptionEn": "LoongSuite is Alibaba's open-source unified observability data collection suite, dedicated to providing high-performance, end-to-end observability for modern cloud-native environments and the AI era. Its core component, LoongCollector, is a high-performance, lightweight observability data collector built on 15 years of Alibaba's production experience in large-scale data collection. It offers all-in-one collection of logs, metrics, traces, events, and profiles, features eBPF-powered network and security monitoring, and provides a pluggable architecture with 100+ plugins. It has been battle-tested in ultra-large-scale production environments at Alibaba Group, Alibaba Cloud, and Ant Group, collecting hundreds of petabytes of observability data daily. Addressing the emerging AI coding scenario, LoongSuite Pilot is a local telemetry collector for AI coding agents that runs on developer machines. It automatically discovers mainstream coding agents such as Claude Code, Codex, and Cursor, norm",
+      "full_des": "### 一、组织概述\nLoongSuite 是阿里巴巴开源的统一可观测数据采集套件（Alibaba's Unified Observability Data Collection Suite），致力于为现代云原生环境与 AI 时代提供高性能、端到端、全链路的可观测数据采集能力。套件覆盖从主机节点、容器集群到应用进程，再到 AI 编程智能体（AI Coding Agent）的完整采集场景，包含 LoongCollector（通用节点采集器）、LoongSuite Pilot（AI 编程智能体遥测采集器），以及面向 Java、Go、Python、JavaScript 等语言的进程级探针等多个子项目。所有项目均以 Apache 2.0 协议开源，社区每月举办线上分享会，并通过 GitHub Discussions、钉钉群、微信群、B 站等渠道与开发者保持密切互动。\n本次参与开源之夏的两个核心仓库为：\n- **LoongCollector**（https://github.com/alibaba/loongcollector）：高性能、轻量级的可观测数据采集器；\n- **LoongSuite Pilot**（https://github.com/alibaba/loongsuite-pilot）：运行在开发者本机的 AI Coding Agent 遥测采集器。\n### 二、LoongCollector：高性能可观测数据采集器\n#### 1. 项目定位与背景\nLoongCollector 是面向现代云原生环境设计的高性能、轻量级可观测数据采集器，是 LoongSuite 套件的核心组件。它源自阿里巴巴 15 年应对指数级流量增长的技术沉淀（前身为知名开源项目 iLogtail），支撑着数千万级的部署实例。与主流开源同类产品相比，LoongCollector 在实现 10 倍以上吞吐量的同时，资源消耗降低约 80%。\n#### 2. 核心能力\n**一体化采集（All-in-One Collection）**：以单一 Agent 统一采集日志（Logs）、指标（Metrics）、链路（Traces）、事件（Events）与性能剖析（Profiles）五类可观测数据，原生支持 Kubernetes 环境，并提供基于 eBPF 的网络监测与安全事件采集能力，避免了在同一节点部署多个采集器带来的资源浪费与运维复杂度。\n**可插拔架构（Pluggable Architecture）**：内置 100 余个插件，支持 C++ 与 Go 双语言插件开发，覆盖丰富的输入（Input）、处理（Processor）与输出（Flusher）场景；内置强大的 SPL 数据处理引擎，支持灵活的数据加工与转换。\n**先进的管控能力**：支持通过 SLS 控制台、SDK、Kubernetes Operator 进行远程配置管理，并具备完善的自监控、流量控制、资源控制、告警与统计采集能力。\n#### 3. 性能表现\n在单行日志采集场景下，LoongCollector 单处理线程最高吞吐可达 546 MB/s，而 FluentBit、Vector、Filebeat 分别仅为 36 MB/s、38 MB/s、9 MB/s；多行日志与正则解析场景下同样保持数倍到数十倍的领先。在 10 MB/s 处理负载下，LoongCollector 的 CPU 与内存占用显著低于同类产品（如简单单行场景仅需 3.40% CPU、29 MB 内存）。当同类产品在约 40 MB/s 即达到 CPU 饱和时，LoongCollector 仍可保持线性扩展。\n#### 4. 架构亮点\n- **内存池零拷贝设计（Memory Arena）**：通过共享内存池（SourceBuffer）为每个事件组只存储一份字符串数据，以 string_view 引用原始数据段，避免重复拷贝；\n- **无锁事件池（Lock-Free Event Pool）**：线程感知的分配策略消除锁竞争，同线程直接复用、跨线程双缓冲；\n- **零拷贝序列化**：绕过中间 Protobuf 对象，直接序列化为网络传输格式；\n- **多租户流水线隔离**：基于高低水位反馈队列防止流水线间相互干扰，每条流水线独立分配资源并自动反压，确保单条流水线故障不影响其他流水线；\n- **公平资源调度**：优先级感知的轮询调度，兼顾业务优先级与公平性；\n- **自愈型网络韧性**：基于 AIMD（加性增、乘性减）算法对每个目的端进行自适应并发控制，快速故障探测与渐进恢复，保障数据零丢失。\n#### 5. 生产验证\nLoongCollector 已在全球最严苛的生产环境中久经考验：支撑阿里巴巴集团全体系（包括双 11 大促）、服务阿里云数万家企业客户、承载蚂蚁集团海量金融交易可观测场景，日均采集数百 PB 可观测数据，活跃部署实例达数千万级。\n### 三、LoongSuite Pilot：AI Coding Agent 遥测采集器\n#### 1. 项目背景与定位\n随着 AI 编程的普及，团队中往往同时使用多个 AI Coding Agent（如 Claude Code、Codex、Cursor 等），而每个 Agent 的本地数据格式、Hook 机制和日志结构各不相同，导致团队难以统一回答\"哪些 Agent 正在被使用、发生了哪些模型调用与工具调用、Token 消耗多少\"等基本问题。LoongSuite Pilot 是一个运行在开发者本机的 AI Coding Agent 遥测采集器，提供统一的本机采集方案：自动发现本机已安装的 Agent，部署所需的 Hook 或插件，将不同 Agent 的活动数据归一化为统一的 GenAI 事件 Schema，并输出到适合分析、审计与可观测的后端。\n#### 2. 核心能力\n- **Agent 自动发现**：通过本地路径与命令自动检测本机已安装的受支持 Agent；\n- **采集能力部署**：自动安装 Hook 或插件，读取本地日志、会话或数据文件；\n- **统一事件 Schema**：将各 Agent 的原生事件归一化为统一的 GenAI 事件模型，覆盖模型调用、会话（Session）、轮次（Turn）、工具调用（Tool Call）与 Token 用量等维度；\n- **多目标输出**：支持本地 JSONL 文件（默认开启，便于备份与调试）、阿里云日志服务 SLS（支持 WebTracking 与 AK 模式）、自定义 HTTP 端点批量上报，以及 OTLP Trace（将 GenAI 活动导出为 OpenTelemetry 链路）；\n- **隐私控制**：支持按 Agent 粒度控制内容采集策略，并在输出前对敏感 Prompt、工具参数与密钥进行脱敏；\n- **本地运维**：提供服务状态查看、启停、重启、回滚等命令，内置可选的本地 Dashboard（展示多 Agent 采集状态、Token 用量与上报健康度），macOS 上还提供菜单栏 App 实时展示 Token、会话、请求与工具调用统计。\n#### 3. 广泛的 Agent 支持与可扩展性\nPilot 目前已支持 Claude Code、Codex、Cursor、Kiro CLI、OpenCode、Qoder 系列（含 Qoder、Qoder CLI、Qoder Work、Qoder for JetBrains 等）、Qwen Code CLI、Wukong 等十余种主流 AI 编程工具，集成方式涵盖 Hook、插件注入、会话轮询与 CLI API 轮询等。Agent 定义以声明式方式存放在 `agents.d/` 目录中，接入新 Agent 无需改动部署框架，具备良好的可扩展性，社区提供了完整的 Agent Onboarding 开发者指南。\n#### 4. 技术特性\nPilot 基于 Node.js/TypeScript 构建，支持 Linux、macOS 与 Windows 三大平台，提供一键安装脚本。它还支持可选的\"上游 Trace 串联\"能力：通过关联文件或环境变量传递 `traceparent`，将采集到的 Agent Span 挂接到上游调用链路之下，实现 AI 编程活动与业务链路的端到端串联，且全程 fail-open，不影响正常采集与上报。\n### 四、开源社区与生态\nLoongSuite 社区生态活跃、体系完整：除上述两个仓库外，还包括 LoongSuite Java Agent、LoongSuite Go Agent（编译期插桩）、LoongSuite Python Agent、LoongSuite JS（面向 JS 系 AI Coding Agent 的 OpenTelemetry 插件）等项目，各方向均设有 SIG（特别兴趣小组）。社区通过 GitHub Issues/Discussions、钉钉群、微信群进行日常协作，每月举办线上分享会，往期回放发布于 B 站，并在知乎设有专栏，配套文档站点（observability.cn）提供完整的用户手册、配置参考与开发者指南。\n### 五、我们期待你的参与\n无论你对高性能 C++/Go 系统编程、eBPF 内核技术、云原生与 Kubernetes、OpenTelemetry 可观测标准感兴趣，还是希望在 AI Coding Agent 这一前沿方向探索 GenAI 可观测与 TypeScript 工程实践，LoongSuite 都能为你提供真实生产级场景与经验丰富的社区导师。欢迎同学们通过开源之夏加入 LoongSuite 社区，与我们一起构建 AI 时代的可观测基础设施！\n",
+      "full_desEN": "### 1. About the Organization\nLoongSuite is Alibaba's open-source unified observability data collection suite, dedicated to providing high-performance, end-to-end, full-stack observability data collection for modern cloud-native environments and the AI era. The suite covers the complete collection landscape — from host nodes and container clusters, to application processes, and further to AI coding agents. It consists of multiple sub-projects, including LoongCollector (a universal node-level collector), LoongSuite Pilot (a telemetry collector for AI coding agents), and process-level agents for Java, Go, Python, JavaScript, and other languages. All projects are open-sourced under the Apache 2.0 License. The community hosts monthly online sharing meetings and stays closely connected with developers through GitHub Discussions, DingTalk groups, WeChat groups, and Bilibili.\nThe two core repositories participating in OSPP 2026 are:\n- **LoongCollector** (https://github.com/alibaba/loongcollector): a fast and lightweight observability data collector;\n- **LoongSuite Pilot** (https://github.com/alibaba/loongsuite-pilot): a local telemetry collector for AI coding agents running on developer machines.\n### 2. LoongCollector: High-Performance Observability Data Collector\n#### 2.1 Positioning and Background\nLoongCollector is a high-performance, lightweight observability data collector designed for modern cloud-native environments and serves as the core component of the LoongSuite family. Born from Alibaba's 15-year journey of handling exponential traffic growth (evolved from the well-known open-source project iLogtail), it powers tens of millions of active deployments. Compared with mainstream open-source alternatives, LoongCollector delivers more than 10x higher throughput while reducing resource usage by roughly 80%.\n#### 2.2 Core Capabilities\n**All-in-One Collection**: A single unified agent collects all five types of observability data — logs, metrics, traces, events, and profiles. It provides native Kubernetes support and eBPF-powered network monitoring and security event collection, eliminating the resource waste and operational complexity of deploying multiple collectors on the same node.\n**Pluggable Architecture**: With 100+ built-in plugins and multi-language plugin development support (C++ and Go), LoongCollector covers a rich set of input, processor, and flusher scenarios. A powerful built-in SPL engine enables flexible data processing and transformation.\n**Advanced Management**: It supports remote configuration management via the SLS console, SDK, and Kubernetes Operator, along with comprehensive self-monitoring, flow control, resource control, alarms, and statistics collection.\n#### 2.3 Performance Benchmarks\nIn single-line log collection scenarios, LoongCollector reaches a maximum throughput of 546 MB/s on a single processing thread, while FluentBit, Vector, and Filebeat achieve only 36 MB/s, 38 MB/s, and 9 MB/s respectively. It also leads by several to dozens of times in multi-line (238 MB/s) and regex-parsing (68 MB/s) scenarios. Under a 10 MB/s processing load, its footprint is far lower than competitors — only 3.40% CPU and about 29 MB RAM in the simple single-line scenario, versus 12.29% CPU for FluentBit and 35.80% CPU for Vector. While competitors hit CPU saturation at around 40 MB/s, LoongCollector maintains linear scaling with predictable performance growth.\n#### 2.4 Architecture Highlights\n- **Memory Arena with Zero-Copy Design**: A shared memory pool (SourceBuffer) stores all string data only once per event group, with string_view references pointing to the original data segments instead of copying;\n- **Lock-Free Event Pool**: Thread-aware allocation strategies eliminate lock contention — same-thread pools enable direct reuse, while double-buffer pools handle cross-thread scenarios;\n- **Zero-Copy Serialization**: Bypasses intermediate Protobuf objects and serializes directly into the network output format;\n- **Multi-Tenant Pipeline Isolation**: High-low watermark feedback queues prevent interference between pipelines; each pipeline has independent resource allocation with automatic back-pressure control, ensuring that one pipeline's failure never affects others;\n- **Fair Resource Allocation**: Priority-aware round-robin scheduling ensures fairness while respecting business priorities — higher-priority pipelines are always processed first, with fair distribution within the same priority level;\n- **Self-Healing Network Resilience**: Adaptive concurrency limiting per destination based on the AIMD (Additive Increase, Multiplicative Decrease) algorithm, with fast failure detection and gradual recovery to prevent network jitter, providing a zero-data-loss guarantee with intelligent back-pressure control.\n#### 2.5 Production Validation\nLoongCollector has been battle-tested in some of the world's most demanding production environments: it powers the entire Alibaba ecosystem (including the Double 11 shopping festival), serves tens of thousands of Alibaba Cloud enterprise customers, and handles financial transaction observability at massive scale for Ant Group. It collects hundreds of petabytes of observability data daily across tens of millions of active deployments.\n### 3. LoongSuite Pilot: Telemetry Collector for AI Coding Agents\n#### 3.1 Background and Positioning\nWith the rapid adoption of AI-assisted programming, development teams often use multiple AI coding agents at the same time (such as Claude Code, Codex, and Cursor), yet each agent records its activity in a different local format with different hook mechanisms and log structures. This makes it hard for teams to answer basic questions such as \"which agents are being used, what model calls and tool calls happened, and how many tokens were consumed.\" LoongSuite Pilot is a local telemetry collector for AI coding agents that runs on developer machines. It provides a unified local collection solution: it automatically discovers supported agents installed on the machine, deploys the required hooks or plugins, normalizes each agent's activity data into a shared GenAI event schema, and exports the data to backends suitable for analysis, audit, and observability.\n#### 3.2 Core Capabilities\n- **Agent Discovery**: Automatically detects supported agents through local paths and commands;\n- **Collection Deployment**: Automatically installs hooks or plugins and reads local logs, sessions, or data files;\n- **Unified Event Schema**: Normalizes agent-native events into a shared GenAI event model, covering model calls, sessions, turns, tool calls, and token usage;\n- **Multi-Destination Output**: Supports local JSONL files (enabled by default for backup and easy inspection), Alibaba Cloud Log Service SLS (supporting both WebTracking and AK modes), batched POST to custom HTTP endpoints, and OTLP traces (exporting GenAI activity as OpenTelemetry traces);\n- **Privacy Controls**: Supports per-agent content capture policies and masks sensitive prompts, tool arguments, and secrets before export;\n- **Local Operations**: Provides service commands for status, start/stop, restart, and rollback, plus an optional local dashboard showing multi-agent collection status, token usage, and reporting health at a glance. On macOS, a menu bar app displays live token, session, request, and tool-call counts with per-agent and per-provider breakdowns.\n#### 3.3 Broad Agent Support and Extensibility\nPilot currently supports more than a dozen mainstream AI coding tools, including Claude Code, Codex, Cursor, Kiro CLI, OpenCode, the Qoder family (Qoder, Qoder CLI, Qoder Work, Qoder for JetBrains, etc.), Qwen Code CLI, and Wukong, with integration methods covering hooks, plugin injection, session polling, and CLI API polling. Agent definitions live declaratively in the `agents.d/` directory, so new agents can be added without changing the deployment framework. The community provides a complete Agent Onboarding developer guide, making the project highly extensible and friendly to new contributors.\n#### 3.4 Technical Features\nPilot is built with Node.js/TypeScript, supports Linux, macOS, and Windows, and offers one-command installation scripts. It also provides an optional \"upstream trace linking\" capability: by passing the `traceparent` through a correlation file or an environment variable, the collected agent spans can be reparented under an upstream trace, enabling end-to-end correlation between AI coding activity and business call chains. This feature is fully fail-open and never affects normal collection or reporting.\n### 4. Open-Source Community and Ecosystem\nThe LoongSuite community is active and well organized. Beyond the two repositories above, the ecosystem also includes the LoongSuite Java Agent, LoongSuite Go Agent (compile-time instrumentation), LoongSuite Python Agent, and LoongSuite JS (OpenTelemetry instrumentation plugins for JS-based AI coding agents), each with its own SIG (Special Interest Group). The community collaborates through GitHub Issues/Discussions, DingTalk groups, and WeChat groups, hosts monthly online sharing meetings with recordings published on Bilibili, maintains a Zhihu column, and provides a documentation site (observability.cn) with a complete user manual, configuration references, and developer guides.\n### 5. Join Us\nWhether you are interested in high-performance C++/Go systems programming, eBPF kernel technology, cloud-native and Kubernetes, and the OpenTelemetry observability standard, or you want to explore GenAI observability and TypeScript engineering in the cutting-edge field of AI coding agents, LoongSuite offers real production-grade scenarios and experienced community mentors. We warmly welcome students to join the LoongSuite community through OSPP 2026 and build the observability infrastructure for the AI era together with us!\n",
+      "tech_tag": "[[\"dev\",\"ELK Stack\"],[\"cloudnative\",\"Cloud Native\"],[\"cloudnative\",\"Docker\"],[\"cloudnative\",\"Elasticsearch\"],[\"cloudnative\",\"Kubernetes\"],[\"cloudnative\",\"Logstash\"],[\"cloudnative\",\"Prometheus\"],[\"os\",\"Linux\"],[\"dev\",\"AIOps\"],[\"dev\",\"LLMOps\"],[\"datas\",\"AI\"]]",
+      "domain_tag": "[\"C++\",\"Go\"]",
+      "mail_list": [],
+      "email": "ilogtail@163.com",
+      "emailEN": "ilogtail@163.com",
+      "mainRepo": [
+        "https://github.com/alibaba/loongcollector",
+        "https://github.com/alibaba/loongsuite-pilot"
+      ],
+      "programNum": 1,
+      "supportLanguage": 0,
+      "license": [
+        " Apache 2.0",
+        " Apache 2.0"
+      ],
+      "canPublishDirection": -1
+    },
+    {
+      "anchor": "ec8b597b-248f-4592-bd1c-be22e52a5654",
+      "img": "https://summer-resource.obs.cn-north-4.myhuaweicloud.com:443/org-LOGO_8015dbc2ff63499db15177fe7b4cec36.png?AccessKeyId=PVWAQ81YUWFDVEUNOSXR&Expires=1881230643&Signature=BNHSypgt%2F%2FFDOI%2FRWpZde5qXRHA%3D",
+      "title": "Apache HugeGraph",
+      "titleEN": "Apache HugeGraph",
+      "url": "https://hugegraph.apache.org/cn/",
+      "urlEN": "https://hugegraph.apache.org/ ",
+      "description": "Apache HugeGraph 社区是隶属于 Apache 基金会下的一个顶级项目, 秉持开源中立/完全遵循 ASF (Apache Software Foundation)的规范和规则, 坚持公开/多元化/共识方式进行社区管理迭代",
+      "descriptionEn": "Apache HugeGraph is a top-level project under the Apache Foundation. We're fully open and neutral, strictly following ASF (Apache Software Foundation) standards and rules, and we run/iterate the community through open, diverse, and consensus-based management.",
+      "full_des": "Apache HugeGraph 是 Apache 基金会下唯一的全栈图系统，覆盖图数据库、图计算与图 AI。HugeGraph 具有出色的 OLTP + OLAP能力，可以轻松地将数百亿 ~ 千亿个顶点和边存储到 HugeGraph 中并从中进行查询。\n\n它支持主流图查询语言, 在不同场景下使用 Rust/Java/Go/Python 作为技术语言栈 (积极拥抱组件 Rust 化重写), 并能轻松的与多种大数据组件/SQL/RocksDB 等进行快速对接。当下它朝着 \"图记忆\" 作为 LLM Memory 底座持续演进, 非常欢迎合作共建.",
+      "full_desEN": "Apache HugeGraph is the only full-stack graph system under the Apache Foundation, covering graph databases, graph computing, and graph AI. It's got killer OLTP + OLAP capabilities, easily storing and querying tens to hundreds of billions of vertices and edges. \n\nIt supports mainstream graph query languages, relies on Rust/Java/Go/Python for different scenarios (actively rewriting components in Rust), and plugs right into various big data components, SQL, and RocksDB. Right now, it's evolving toward \"graph memory\" as an LLM Memory base. Super welcome to collaborate and build together!",
+      "tech_tag": "[[\"web\",\"RESTful API \"],[\"datas\",\"AI\"],[\"os\",\"Linux\"],[\"datas\",\"Database\"],[\"datas\",\"Graph Database\"]]",
+      "domain_tag": "[\"Java\",\"Python\",\"Go\"]",
+      "mail_list": [
+        "dev@hugegraph.apache.org"
+      ],
+      "email": "dev@hugegraph.apache.org",
+      "emailEN": "dev@hugegraph.apache.org",
+      "mainRepo": [
+        "https://github.com/apache/hugegraph",
+        "https://github.com/apache/hugegraph-toolchain",
+        "https://github.com/apache/hugegraph-computer",
+        "https://github.com/apache/hugegraph-ai",
+        "https://github.com/apache/hugegraph-doc"
+      ],
+      "programNum": 2,
+      "supportLanguage": 0,
+      "license": [
+        "Apache 2.0",
+        "Apache 2.0",
+        "Apache 2.0",
+        "Apache 2.0",
+        "Apache 2.0"
+      ],
+      "canPublishDirection": 1
+    },
+    {
+      "anchor": "44357f9d-af1a-4bfd-9887-375a4bee5b9f",
+      "img": "https://summer-resource.obs.cn-north-4.myhuaweicloud.com:443/org-LOGO_11ceedce8a2740ed8b74093ed3736c10.png?AccessKeyId=PVWAQ81YUWFDVEUNOSXR&Expires=1881230643&Signature=AjKC8bE2RUY%2BwEXckHf4JX6GhwA%3D",
+      "title": "Apache Seata Go",
+      "titleEN": null,
+      "url": "https://seata.apache.org/",
+      "urlEN": null,
+      "description": "Apache Seata™ (incubating) 是一款开源的分布式事务解决方案，致力于在微服务架构下提供高性能和简单易用的分布式事务服务。",
+      "descriptionEn": null,
+      "full_des": "Seata 是一款开源的分布式事务解决方案，致力于提供高性能和简单易用的分布式事务服务。Seata 将为用户提供了 AT、TCC、SAGA 和 XA 事务模式，为用户打造一站式的分布式解决方案。",
+      "full_desEN": null,
+      "tech_tag": "[[\"cloudnative\",\"RabbitMQ\"],[\"cloudnative\",\"ZooKeeper\"],[\"cloudnative\",\"Grafana\"],[\"cloudnative\",\"Docker\"],[\"cloudnative\",\"Docker Compose\"]]",
+      "domain_tag": "[\"Go\"]",
+      "mail_list": [],
+      "email": "dev@seata.apache.org",
+      "emailEN": null,
+      "mainRepo": [
+        "https://github.com/apache/incubator-seata-go"
+      ],
+      "programNum": 2,
+      "supportLanguage": 1,
+      "license": [
+        "Apache License 2.0"
+      ],
+      "canPublishDirection": -1
+    },
+    {
+      "anchor": "cf411925-44ce-4d94-8006-09b38943f80f",
+      "img": "https://summer-resource.obs.cn-north-4.myhuaweicloud.com:443/org-LOGO_125313fa7fa04ece9e7f00aa0bb6f087.png?AccessKeyId=PVWAQ81YUWFDVEUNOSXR&Expires=1881230643&Signature=mc%2FxGJDC8zGLF68ShwbtMz7E%2FfE%3D",
+      "title": "Dubbo Admin",
+      "titleEN": null,
+      "url": "https://cn.dubbo.apache.org/zh-cn/overview/mannual/control-plane/",
+      "urlEN": null,
+      "description": "Dubbo Admin 是 Dubbo 应用的统一运维管控平台，支持 VM、Kubernetes 等异构环境中的 Dubbo 应用，并兼容 dubbo-java、dubbo-go 等多语言生态。平台围绕应用、实例、服务三个维度提供统一的观测与流量管控能力，支持接入多种 Metric、Trace、Log 数据源，并结合 Grafana 提供丰富的可视化观测面板。",
+      "descriptionEn": null,
+      "full_des": "Dubbo Admin 是 Dubbo 云原生时代的统一运维管控平台，面向大规模微服务架构场景，提供跨环境、跨语言的服务治理与可观测能力。平台支持 VM、Kubernetes 等多种部署形态，以及 dubbo-java、dubbo-go 等多语言 Dubbo 应用，帮助企业构建统一的 Dubbo 服务管理体系。  \n通过应用、实例、服务三个层次的全景视角，Dubbo Admin 提供服务发现、实例管理、运行状态监控、调用链分析等核心能力，并支持接入 Metric、Trace、Log 等多类型观测数据。结合 Grafana 可视化能力，平台能够提供灵活丰富的监控分析面板，帮助开发者和运维人员全面掌握服务运行状态，快速发现并解决线上问题，保障微服务系统的高可靠运行。",
+      "full_desEN": null,
+      "tech_tag": "[[\"cloudnative\",\"Kubernetes\"],[\"cloudnative\",\"Cloud Native\"],[\"web\",\"Vue.js\"]]",
+      "domain_tag": "[\"Go\",\"Typescript\"]",
+      "mail_list": [],
+      "email": "robocanic@apache.org",
+      "emailEN": null,
+      "mainRepo": [
+        "https://github.com/apache/dubbo-admin"
+      ],
+      "programNum": 2,
+      "supportLanguage": 1,
+      "license": [
+        "Apache License 2.0"
+      ],
+      "canPublishDirection": -1
+    },
+    {
+      "anchor": "3b72d5ea-103e-4e91-928f-f1815501bf06",
+      "img": "https://summer-resource.obs.cn-north-4.myhuaweicloud.com:443/org-LOGO_9d6a529ceda24363bcce52f357b00743.png?AccessKeyId=PVWAQ81YUWFDVEUNOSXR&Expires=1881230643&Signature=CCFrR5hsxjNCHpeXbaPKMQHBuG4%3D",
+      "title": "OpenCodeReview",
+      "titleEN": "OpenCodeReview",
+      "url": "https://open-codereview.ai",
+      "urlEN": "https://open-codereview.ai",
+      "description": "OpenCodeReview 是一个 AI 驱动的代码审查开源社区，核心项目 Open Code Review 源自阿里巴巴集团内部官方 AI 代码审查助手。经过两年大规模实践验证，该工具已服务数万名开发者，识别数百万代码缺陷。社区致力于将确定性工程与智能体技术相结合，为全球开发者提供高精度、低误报的自动化代码审查解决方案。项目支持 Windows、macOS、Linux 全平台，兼容 Claude Code、Codex、Cursor 等主流编码智能体，并提供完善的 CI/CD 集成能力。项目采用 Apache-2.0 开源协议，已获得 OpenSSF Best Practices 银牌认证，在 GitHub Trending 周榜名列前茅。",
+      "descriptionEn": "OpenCodeReview is an open source community focused on AI-powered code review. The flagship project, Open Code Review, originated as Alibaba Group's internal official AI code review assistant. Over two years of large-scale production use, it has served tens of thousands of developers and identified millions of code defects. The community is dedicated to combining deterministic engineering with agent technology to deliver high-precision, low-false-positive automated code review solutions for developers worldwide. The project supports Windows, macOS, and Linux, integrates with mainstream coding agents including Claude Code, Codex, and Cursor, and provides comprehensive CI/CD integration with GitHub Actions, GitLab CI, and more. Licensed under Apache-2.0 and certified with OpenSSF Best Practices Silver badge, the project has been consistently ranked among the top trending repositories on GitHub.",
+      "full_des": "OpenCodeReview 是一个专注于 AI 代码审查的开源社区，旗舰项目 Open Code Review（简称 OCR）是一个基于大语言模型的智能代码审查命令行工具。\n\n**项目背景与愿景**\n\nOpen Code Review 源自阿里巴巴集团内部官方 AI 代码审查助手。过去两年间，该工具在集团内部大规模生产环境中持续运行，服务数万名开发者，累计识别数百万代码缺陷。经过海量场景的充分验证后，我们将其孵化为开源项目回馈社区。社区的愿景是为全球开发者提供一套高精度、高效率、可定制的 AI 代码审查基础设施。\n\n**核心设计理念：确定性工程 × 智能体混合架构**\n\n与通用 AI 编码助手不同，Open Code Review 的核心理念是让确定性工程和智能体各司其职：\n\n确定性工程负责\"不能出错\"的环节：\n- 精确的文件筛选机制，确保不遗漏重要变更\n- 智能文件分组策略，将关联文件合并为审查单元，每个分组作为独立子智能体运行，天然支持并发审查\n- 细粒度规则匹配，基于模板引擎而非纯自然语言，更稳定可预测\n- 独立的定位与反思模块，系统性提升评论的位置准确度和内容准确度\n\n智能体负责动态决策与上下文获取：\n- 针对代码审查场景深度优化的提示词模板\n- 从大规模生产数据的工具调用链分析中提炼的专用工具集\n\n**性能基准**\n\n我们构建了一个真实世界代码审查基准测试：基于 50 个热门开源仓库、200 个真实 Pull Request、覆盖 10 种编程语言，由 80+ 位资深工程师交叉验证标注 1,505 个 ground-truth 问题。测试结果显示，相比通用智能体（如 Claude Code），Open Code Review 在相同底层模型下显著提升了精确率和 F1 分数，同时仅消耗约 1/9 的 token 用量。\n\n**技术栈与平台支持**\n\n- 主要编程语言：Go\n- 支持平台：Windows、macOS、Linux\n- 支持的编码智能体：Claude Code、Codex、Cursor、OpenCode 等\n- CI/CD 集成：GitHub Actions、GitLab CI、GitFlic CI、Gerrit\n- 安装方式：npm、安装脚本、GitHub Release 二进制文件、源码编译\n\n**功能特性**\n\n- 工作区模式：审查所有暂存、未暂存和未跟踪的变更\n- 分支范围模式：比较两个 Git 引用之间的差异\n- 单 commit 审查\n- 全文件扫描（ocr scan）：无需 diff，直接审查整个文件或目录\n- 委托模式（Delegation Mode）：让编码智能体自身执行审查，无需配置 OCR 的 LLM API 密钥\n- 会话管理：支持中断恢复、历史回放\n- MCP Server 支持：可通过外部工具扩展审查能力\n- 可定制审查规则：支持路径过滤和目标定向\n\n**社区与开源治理**\n\n- 开源协议：Apache-2.0\n- 获得 OpenSSF Best Practices 银牌认证\n- 位列 GitHub Trending 热门仓库周榜\n- 完善的贡献者指南和开发文档\n- 官网：https://open-codereview.ai\n\n我们欢迎对 AI 代码审查、软件工程效能、大语言模型应用等方向感兴趣的同学参与开源之夏项目，一起推动 AI 代码审查技术的发展。\n",
+      "full_desEN": "OpenCodeReview is an open source community dedicated to AI-powered code review. The flagship project, Open Code Review (OCR), is an intelligent code review CLI tool powered by large language models.\n\n**Background and Vision**\n\nOpen Code Review originated as Alibaba Group's internal official AI code review assistant. Over the past two years, it has operated continuously in large-scale production environments within the group, serving tens of thousands of developers and identifying millions of code defects. After thorough validation at massive scale, we incubated it into an open source project for the global developer community. Our vision is to provide developers worldwide with a high-precision, high-efficiency, and customizable AI code review infrastructure.\n\n**Core Design: Deterministic Engineering × Agent Hybrid Architecture**\n\nUnlike general-purpose AI coding agents, Open Code Review's core philosophy is to combine deterministic engineering with an agent, each handling what it does best.\n\nGeneral-purpose agents (e.g., Claude Code with Skills) often suffer from incomplete coverage on larger changesets, position drift in reported issues, and unstable quality. The root cause is that a purely language-driven architecture lacks hard constraints on the review process.\n\nDeterministic Engineering handles steps that must not go wrong:\n- Precise file selection — determines exactly which files need review and which should be filtered, ensuring no important change is missed\n- Smart file bundling — groups related files into a single review unit, each bundle runs as a sub-agent with isolated context, naturally supporting concurrent review\n- Fine-grained rule matching — matches review rules to each file's characteristics using a template engine rather than purely natural language, more stable and predictable\n- External positioning and reflection modules — independent modules systematically improve both location accuracy and content accuracy of AI feedback\n\nAgent handles dynamic decision-making:\n- Scenario-tuned prompts — prompt templates deeply optimized for code review, improving effectiveness while reducing token consumption\n- Scenario-tuned toolset — distilled from deep analysis of tool-call traces in large-scale production data, resulting in a purpose-built toolset more stable and predictable than generic agent toolkits\n\n**Benchmark**\n\nWe built a real-world code review benchmark from 50 popular open-source repositories, 200 real Pull Requests, and 10 programming languages — cross-validated by 80+ senior engineers with 1,505 annotated ground-truth issues. Results show that compared to general-purpose agents (Claude Code), Open Code Review achieves significantly higher Precision and F1 with the same underlying model, while consuming only approximately 1/9 of the tokens and completing reviews faster.\n\n**Technology Stack and Platform Support**\n\n- Primary language: Go\n- Supported platforms: Windows, macOS, Linux\n- Supported coding agents: Claude Code, Codex, Cursor, OpenCode, and any skill-compatible agent\n- CI/CD integration: GitHub Actions, GitLab CI, GitFlic CI, Gerrit\n- Installation methods: npm, install script, GitHub Release binary, build from source\n\n**Key Features**\n\n- Workspace mode: review all staged, unstaged, and untracked changes\n- Branch range mode: compare two Git refs\n- Single commit review\n- Full-file scan (ocr scan): review entire files or directories without requiring a diff\n- Delegation mode: let your coding agent perform the review using its own LLM — no OCR API key required\n- Session management: support for resuming interrupted reviews and replaying history\n- MCP Server support: extend the review agent with external tools\n- Customizable review rules: path filtering and targeting\n- Session Viewer: browse and replay review sessions in browser\n- OpenTelemetry integration for observability\n\n**Open Source Governance**\n\n- License: Apache-2.0\n- OpenSSF Best Practices Silver certified\n- Ranked among top trending repositories on GitHub Trending\n- Comprehensive contributor guide and development documentation\n- Official website: https://open-codereview.ai\n\nWe welcome students interested in AI code review, software engineering productivity, and large language model applications to participate in Open Source Summer projects and contribute to advancing AI code review technology together.\n",
+      "tech_tag": "[[\"datas\",\"AI\"],[\"datas\",\"LLM\"],[\"dev\",\"AIOps\"],[\"dev\",\"Git\"],[\"dev\",\"LLMOps\"]]",
+      "domain_tag": "[\"Go\",\"JavaScript\",\"Typescript\"]",
+      "mail_list": [],
+      "email": "1165592375@qq.com",
+      "emailEN": "1165592375@qq.com",
+      "mainRepo": [
+        "https://github.com/alibaba/open-code-review"
+      ],
+      "programNum": 1,
+      "supportLanguage": 0,
+      "license": [
+        "Apache-2.0 license"
+      ],
+      "canPublishDirection": -1
+    },
+    {
+      "anchor": "176182b5-031b-4793-9180-96b46a0544a3",
+      "img": "https://summer-resource.obs.cn-north-4.myhuaweicloud.com:443/org-LOGO_1792ffd966094840ac9a8646212d8ff8.png?AccessKeyId=PVWAQ81YUWFDVEUNOSXR&Expires=1881230643&Signature=qOKPXN%2F6vhKp8xC%2FD7viJpgUifs%3D",
+      "title": "AGIROS",
+      "titleEN": "",
+      "url": "https://agiros.org.cn",
+      "urlEN": "",
+      "description": "智能机器人操作系统（AGIROS）开源社区，是一个提供安全、高效的开源软件、工具链和服务平台，致力于成为汇聚全球智能机器人开发者和使用者的创新平台。AGIROS开源社区秉承共建、共享、共治、创新的理念，以成为智能机器人操作系统最具活力的开源社区为愿景，汇聚产、学、研、用全链力量，与100余家共建单位携手打造AGIROS开源生态。",
+      "descriptionEn": "",
+      "full_des": "从2024年6月成立至今，AGIROS社区已发布了5个社区发行版，最新发布的AGIROS 26.06 DEV版本，包含了1800余个软件包，1000多万行代码，完成了分布式通信中间件TravoDDS、仿真平台Alpha Platform以及具身推理器Embodied Reasoner等多个核心组件的发布。\nAGIROS作为自主机器人操作系统完成了国产化软硬件底座的适配与优化，支持国产化多样化算力（ARM/x86/RISCV）,支持鲲鹏、昇腾、瑞芯微、海光等主流国产化芯片。适配多种基础操作系统，支持openEuler等国产化操作系统以及国际主流Linux操作系统。\n实现智能机器人仿真开发与工具链平台，研发三维实时渲染引擎、高精度物理仿真引擎，提供智能机器人仿真测试数据集和测试床，实现端到端的智能机器人开发联调测试环境。建设域随机化具身智能模型库，实现智能算法和策略到现实环境的一次性迁移。\n智能机器人操作系统AGIROS未来将应用于民用、工业等多种人形机器人、机器狗、机械臂上，推动机器人技术向更智能、更可靠的方向发展，为我国的机器人智能化升级提供操作系统支持。",
+      "full_desEN": "",
+      "tech_tag": "[[\"datas\",\"AI\"],[\"datas\",\"OpenCV\"],[\"datas\",\"Computer Vision(CV)\"],[\"datas\",\"Deep Learning\"]]",
+      "domain_tag": "[\"C\",\"C++\",\"Python\"]",
+      "mail_list": [
+        "support@agiros.org.cn"
+      ],
+      "email": "support@agiros.org.cn",
+      "emailEN": "",
+      "mainRepo": [
+        "https://gitee.com/agiros/agiros"
+      ],
+      "programNum": 4,
+      "supportLanguage": 1,
+      "license": [
+        "MulanPSL-2.0"
+      ],
+      "canPublishDirection": -1
+    },
+    {
+      "anchor": "2dcaf5e0-6cb4-47ad-a80d-f12804d628a2",
+      "img": "https://summer-resource.obs.cn-north-4.myhuaweicloud.com:443/org-LOGO_ee49aa74805c433ab9440e662a0ce6ad.png?AccessKeyId=PVWAQ81YUWFDVEUNOSXR&Expires=1881230643&Signature=Yo1DjPoQO5wiDJblN3CXYwnoLCo%3D",
+      "title": "Libra",
+      "titleEN": null,
+      "url": "https://libra.tools",
+      "urlEN": null,
+      "description": "Libra‑开源社区，面向人工智能开发时代，致力于建设新一代 AI 原生代码版本管理基础设施，下辖两大核心开源项目：Libra、Mega。\n传统版本控制系统以人类为主角定制流程，难以承接 AI‑Agent 批量生成代码、多轮迭代调试、调用工具链路追溯、工程上下文留存等全新研发场景。社区立足于当下 AI 编程浪潮，解决 AI 生成代码溯源、执行链路回放、任务上下文沉淀、团队协作对齐、知识产权存证、模型训练数据集沉淀等工程痛点。\n项目面向开发者、AI 基建从业者、企业研发团队，提供可追踪、可复盘、可复用、可审计的代码底层工具链。社区秉持开源共建理念，打通 AI 代码生成、流程追踪、工作流模板、权限审计、工程数据沉淀全链路，打造适配 Agent 智能体开发环境的下一代版本管理体系，赋能开发者高效驾驭 AI 编程，重构现代软件工程底层底座。",
+      "descriptionEn": null,
+      "full_des": "1. 社区概述\n1.1 社区定位\nLibra 开源社区是专注AI‑Native 代码版本管理基础设施的开源共建组织。\nLibra 社区的核心使命，就是补齐传统版本控制系统在 AI 编程场景下的短板，搭建一套面向 AI 时代的工程底层底座。\n社区当前托管两大主力开源仓库：Libra（libra‑tools/libra）、Mega（gitmono‑dev/mega），两套工具分工协作，覆盖代码溯源、会话回放、智能体工作流、全链路审计、工程数据沉淀、企业级协作等核心能力，面向独立开发者、Rust 技术爱好者、AI 基建开发者、企业研发团队开放共建。\n\n1.2 成立背景\n当下 AI‑Agent 自动编码正在重塑软件开发范式，行业出现十分鲜明的行业现状：\n1. AI 生成代码效率极高，短时间产出大量工程文件，人工审核负担急剧加重；\n2. 普通 Git 仅保存代码文件快照，无法记录 AI 生成代码背后的提示词、工具调用顺序、调试轨迹、边缘案例考量；\n3. 团队成员接手 AI 产出项目时，缺失完整决策上下文，不清楚依赖包、工具函数、分支方案的诞生原因；\n4. Agent 多步骤任务链无法沉淀为可复用模板，团队重复搭建同类自动化工作流；\n5. AI 生成代码缺少完整的操作存证，企业面临知识产权溯源、合规审计、数据泄露排查等风险；\n6. 缺少真实软件开发轨迹数据集，行业难以训练出适配工程场景的高性能代码大模型。\n市面上现有版本管理工具均诞生于人工主导的软件开发阶段，没有针对智能体运行链路做原生设计。基于该行业缺口，Libra 开源社区正式组建，依托双开源项目，从零搭建 AI 原生版本管理基础设施。\n\n2. 旗下开源项目介绍\n2.1 Libra\n仓库地址：https://github.com/libra-tools/libra\nLibra 为社区核心主体项目，定位 AI 原生新一代版本控制系统。\n它在传统代码快照能力之外，新增智能体会话回放、推理链路追踪、操作日志固化、工程上下文存储等原生功能。\n开发者可以回溯每一段 AI 代码的完整生成流程：查看提示词、API 调用记录、数据库操作、环境命令、多轮调试记录，完整还原 Agent 的全部思考与执行轨迹。\n面向团队协作场景，Libra 留存全部决策记录、业务沉淀资料，解决团队上下文断层、信息不对齐的痛点；面向企业合规场景，提供不可篡改的操作谱系，留存开发者输入、模型版本、Agent 指令，为软件知识产权归属提供凭证，抵御侵权纠纷；面向安全管控，能够审计智能体所有外部调用，拦截数据外泄风险，落地零信任安全审计。\n2.2 Mega\n仓库地址：https://github.com/gitmono-dev/mega\nMega 是Google Piper的开源实现，它是一个兼容 Git 的单体仓库引擎，专为 AI 原生工程工作流程而构建。Mega 能够大规模管理代码，提供完整的代码库上下文、基于主干的开发以及细粒度的访问控制。它为代理提供依赖关系分析、影响评估和跨项目推理所需的全局可见性。\nMega 完全用 Rust 编写，旨在管理 PB 级代码库，同时作为 AI 编码代理的核心基础设施。\n\n3. 社区核心能力与技术方向\n3.1 Agent 全链路可回溯\n完整记录 AI 智能体每一步动作：提示词输入、外部 API 请求、数据库查询、终端指令、文件修改、报错调试流程。\n当代码出现缺陷、模型产生幻觉问题时，开发者直接回放完整运行会话，快速定位故障节点，不需要反复重新调试、重复编写提示词。\n3.2 工程上下文长效沉淀\n传统版本工具只保存最终代码文件；Libra 社区工具保存整套工程信息：依赖选型理由、边缘场景考量、辅助函数设计思路、每一次方案取舍记录。\n团队人员交接、项目迭代维护时，新人能够完整读懂 AI 代码背后的设计逻辑，大幅降低沟通成本，解决团队对齐瓶颈。\n3.3 可复用智能体工作流模板\n将经过实战验证的多步骤 Agent 任务封装成工程模板。\n团队内部沉淀成熟自动化流程，面对同类工程任务，所有成员使用统一可靠的 AI 工作流，减少无效试错，统一团队开发规范。\n3.4 知识产权溯源与合规存证\n生成不可篡改的完整操作谱系，绑定开发者输入、启用的模型版本、Agent 执行指令。\n留存完整证据链条，证明代码产权归属，帮助企业应对知识产权纠纷；同时全量审计智能体所有外部访问行为，监控数据流出风险，落地零信任模式下的 Agent 安全审计。\n3.5 真实工程数据集，赋能代码大模型训练\n收集真实、完整的软件开发执行轨迹，附带编译结果、单元测试成败等客观反馈。\n产出高质量 SFT、RLHF 训练数据集，用于训练面向工程场景的专用编码大模型；同时支持垂直行业私有框架、嵌入式设备、企业 DSL 专属数据采集，完成领域模型微调优化。\n3.6 组织研发数据洞察\n汇总全团队 Agent 调用数据、Token 开销、任务成功率，产出研发数据看板。\n技术管理者识别高价值自动化范式，削减无效 AI 资源消耗，统一项目架构规范，量化 AI 工具投入带来的研发收益。\n",
+      "full_desEN": null,
+      "tech_tag": "[[\"datas\",\"AI\"],[\"dev\",\"Git\"],[\"dev\",\"AIOps\"]]",
+      "domain_tag": "[\"Rust\"]",
+      "mail_list": [],
+      "email": "contact@gitmono.com",
+      "emailEN": null,
+      "mainRepo": [
+        "https://github.com/libra-tools/libra",
+        "https://github.com/gitmono-dev/mega"
+      ],
+      "programNum": 2,
+      "supportLanguage": 1,
+      "license": [
+        "MIT",
+        "MIT & Apache2.0"
+      ],
+      "canPublishDirection": -1
+    },
+    {
+      "anchor": "8bf4a200-dfac-47ea-af19-5b03caa0d6d3",
+      "img": "https://summer-resource.obs.cn-north-4.myhuaweicloud.com:443/org-LOGO_346fd1b23996487884e0b6fd49869064.png?AccessKeyId=PVWAQ81YUWFDVEUNOSXR&Expires=1881230643&Signature=fTkp%2FI7SYkY7kyUG3sZyWTH8gQo%3D",
+      "title": "PikaPython",
+      "titleEN": "PikaPython",
+      "url": "http://pikapython.com/",
+      "urlEN": "http://pikapython.com/",
+      "description": "PikaPython 是面向资源受限微控制器、以 C 从头实现的超轻量级 Python 编程语言运行时与\n嵌入式基础软件。项目零第三方依赖、易于集成和扩展，可在约 4 KB RAM 的 MCU 上运行，并支持\nC 模块绑定与调试。PikaPython 仓库已提供 CH32V103R8、CH582 等 RISC-V BSP，包含\n启动代码、RISC-V 核心与外设适配、Python 应用入口及 RV32 CMake 工具链配置。社区关注\nPython 解析与执行、运行时资源管理、嵌入式编译构建和 RISC-V 平台适配。",
+      "descriptionEn": "PikaPython is an ultra-lightweight Python language runtime and embedded systems project implemented\nfrom scratch in C for resource-constrained microcontrollers. With no third-party dependencies, it\nis easy to integrate and extend, can run with about 4 KB of RAM, and supports C module bindings and\ndebugging. The PikaPython repository includes RISC-V BSPs for CH32V103R8 and CH582, covering\nstartup code, core and peripheral adaptation, Python application entry points, and RV32 CMake\ntoolchain settings. The community works on language execution, runtime resource management,\nembedded build systems, and RISC-V platform support.",
+      "full_des": "PikaPython 是一个以 C 从头实现、面向微控制器的 Python 编程语言运行时。项目不是对桌面版\nPython 的简单裁剪，而是针对有限 RAM、Flash 和裸机环境设计运行时，使 Python 脚本\n能够进入资源受限的嵌入式 C 工程。\n\n项目的基础软件工作涵盖 Python 源码解析与执行、对象和内存管理、内建模块、C 扩展绑定、\n板级支持包以及交叉编译配置。PikaPython 不依赖操作系统或文件系统，也没有第三方运行时\n依赖。开发者可以把它作为普通 C 组件加入现有 Keil、IAR、CMake 或 RT-Thread 工程，继续\n使用原有编译器、链接器和 C 调试器定位运行时及扩展模块问题。\n\n低资源占用是 PikaPython 的主要设计约束。PikaPython 可在约 4 KB RAM 和 64 KB Flash 的\nMCU 上运行，适合 STM32F103C8T6、STM32G0 等资源受限器件。项目提供 Python 到 C 模块的\n接口和代码组织方式，减少手工注册模块、维护复杂宏和重复编写构建文件的工作。\n\nRISC-V 是社区当前重点支持的指令集生态。PikaPython V1 仓库已经包含 CH32V103R8 和\nCH582 的 BSP 资产。其中可核对的内容包括 `core_riscv`、`RVMSIS`、启动文件、外设代码、\n`PikaScript/main.py` 应用入口，以及 `rv32imac`、`ilp32`、`medany` 等 RV32 CMake 配置。\n这些代码说明 PikaPython 已经具备将语言运行时接入 RISC-V MCU、启动流程和嵌入式工具链\n的工程基础。\n\n社区希望继续完善 RISC-V 支持矩阵、BSP 结构、构建配置、示例和移植文档，并围绕解析执行、\n运行时资源管理和 C 扩展机制推进可审查的代码改进。开源之夏项目将以 PikaPython 仓库\n中的真实代码为起点，产出能够进入上游仓库的文档或代码提交。",
+      "full_desEN": "PikaPython is a Python language runtime implemented from scratch in C for microcontrollers. It is\nnot a simple reduction of desktop Python. Its runtime is designed for limited RAM and Flash and\nfor bare-metal systems, allowing Python scripts to be integrated into resource-constrained\nembedded C projects.\n\nThe foundational software work covers Python source parsing and execution, object and memory\nmanagement, built-in modules, C extension bindings, board support packages, and cross-compilation\nconfiguration. PikaPython does not require an operating system, a file system, or third-party\nruntime dependencies. Developers can add it to existing Keil, IAR, CMake, or RT-Thread projects\nand continue using their C compiler, linker, and debugger to inspect the runtime and extension\nmodules.\n\nLow resource usage is a primary design constraint. PikaPython can run on MCUs with about 4 KB of\nRAM and 64 KB of Flash, including resource-constrained devices such as STM32F103C8T6 and STM32G0.\nIts C extension interface and module organization reduce the amount of manual registration,\ncomplex macro code, and duplicated build configuration required for embedded Python modules.\n\nRISC-V is a current focus of the community. The PikaPython V1 repository already contains BSP\nassets for CH32V103R8 and CH582. Repository-visible components include `core_riscv`, `RVMSIS`,\nstartup files, peripheral code, the `PikaScript/main.py` application entry point, and RV32 CMake\nsettings such as `rv32imac`, `ilp32`, and `medany`. These assets provide an engineering basis for\nintegrating the language runtime with RISC-V MCUs, startup flows, and embedded toolchains.\n\nThe community plans to improve the RISC-V support matrix, BSP organization, build configuration,\nexamples, and porting documentation. It also welcomes reviewable contributions to language\nexecution, runtime resource management, and C extension support. Open Source Promotion Plan\nprojects will start from code already present in the PikaPython repository and aim to produce\ndocumentation or code changes suitable for upstream review.",
+      "tech_tag": "[[\"software\",\"ARM\"],[\"software\",\"RTOS\"],[\"software\",\"GDB\"],[\"software\",\"QEMU\"],[\"software\",\"GNU\"],[\"network\",\"TCP/IP\"],[\"network\",\"Socket\"],[\"network\",\"MQTT\"],[\"network\",\"HTTP\"],[\"os\",\"FreeRTOS\"],[\"os\",\"RTOS\"],[\"os\",\"Linux\"],[\"os\",\"GDB\"],[\"codelang\",\"Programming Language\"],[\"os\",\"RISC-V\"],[\"codelang\"]]",
+      "domain_tag": "[\"C++\",\"Python\",\"C\"]",
+      "mail_list": [],
+      "email": "liang6516@outlook.com",
+      "emailEN": "liang6516@outlook.com",
+      "mainRepo": [
+        "https://gitee.com/lyon1998/pikapython",
+        "https://github.com/pikastech/pikapython"
+      ],
+      "programNum": 0,
+      "supportLanguage": 0,
+      "license": [
+        "MIT",
+        "MIT"
+      ],
+      "canPublishDirection": -1
+    },
+    {
+      "anchor": "22999f09-2be2-4dd8-b10f-bc4d6610cc25",
+      "img": "https://summer-resource.obs.cn-north-4.myhuaweicloud.com:443/org-LOGO_c312b466e5ac41a6954eaff8da061b0b.png?AccessKeyId=PVWAQ81YUWFDVEUNOSXR&Expires=1881230643&Signature=QZ6O7mRfYRGLclzJ93IeupFv3nk%3D",
+      "title": "Apache DolphinScheduler",
+      "titleEN": "Apache DolphinScheduler",
+      "url": "https://dolphinscheduler.apache.org/zh-cn",
+      "urlEN": "https://dolphinscheduler.apache.org/",
+      "description": "Apache DolphinScheduler 是一款云原生分布式易扩展的可视化 DAG 工作流任务调度系统。DolphinScheduler 于 2021 年 4 月 9 号正式成为 Apache 顶级项目，这是首个由国人主导并贡献到 Apache 基金会的大数据工作流领域的顶级项目。\n\n目前，DolphinScheduler 已经被阿里、腾讯、华为等 3000+ 家公司在生产环境上使用 ，是中国流行的大数据调度项目，GitHub上获得Star数14.4K+。社区有 6000+ 实名认证用户及来自 400 多家公司的 600+ 贡献者，维护着项目代码的迭代更新，以及社区活动的开展。目前，社区已组织近百场线上线下用户交流活动及跨社区合作活动，范围覆盖中国、美国、东南亚地区、中东地区等全球区域，使得Apache DolphinScheduler成为享誉海内外的的大数据任务调度开源产品。\n",
+      "descriptionEn": "Apache DolphinScheduler is a cloud-native, distributed, easily extensible, and visualized DAG workflow task scheduling system. On April 9, 2021, DolphinScheduler officially became a top-level project of the Apache Software Foundation. This is the first top-level project in the big data workflow field led and contributed by Chinese people to the Apache Foundation.\n\nCurrently, DolphinScheduler has been adopted in production environments by over 3,000 companies, including Alibaba, Tencent, and Huawei. It is a popular big data scheduling project in China, having amassed over 14.4k stars on GitHub. The community boasts more than 6,000 verified users and over 600 contributors from more than 400 companies, who are responsible for the iterative updates of the project code and the organization of community activities.\n\nSo far, the community has organized nearly a hundred online and offline user exchanges and cross-community cooperation activities.",
+      "full_des": "Apache DolphinScheduler 是一款云原生分布式易扩展的可视化 DAG 工作流任务调度系统。DolphinScheduler 于 2021 年 4 月 9 号正式成为 Apache 顶级项目，这是首个由国人主导并贡献到 Apache 基金会的大数据工作流领域的顶级项目。\n\n目前，DolphinScheduler 已经被阿里、腾讯、华为等 3000+ 家公司在生产环境上使用 ，是中国流行的大数据调度项目，GitHub上获得Star数14.4K+。社区有 6000+ 实名认证用户及来自 400 多家公司的 600+ 贡献者，维护着项目代码的迭代更新，以及社区活动的开展。目前，社区已组织近百场线上线下用户交流活动及跨社区合作活动，范围覆盖中国、美国、东南亚地区、中东地区等全球区域，使得Apache DolphinScheduler成为享誉海内外的的大数据任务调度开源产品。",
+      "full_desEN": "Apache DolphinScheduler is a cloud-native, distributed, easily extensible, and visualized DAG workflow task scheduling system. On April 9, 2021, DolphinScheduler officially became a top-level project of the Apache Software Foundation. This is the first top-level project in the big data workflow field led and contributed by Chinese people to the Apache Foundation.\n\nCurrently, DolphinScheduler has been adopted in production environments by over 3,000 companies, including Alibaba, Tencent, and Huawei. It is a popular big data scheduling project in China, having amassed over 14.4k stars on GitHub. The community boasts more than 6,000 verified users and over 600 contributors from more than 400 companies, who are responsible for the iterative updates of the project code and the organization of community activities.\n\nSo far, the community has organized nearly a hundred online and offline user exchange activities and cross-community cooperation activities, covering regions around the globe such as China, the United States, Southeast Asia, and the Middle East. As a result, Apache DolphinScheduler has become a well-known open-source big data task scheduling product both at home and abroad.",
+      "tech_tag": "[[\"datas\",\"Data Science\"],[\"dev\",\"DataOps\"],[\"cloudnative\",\"Spark\"]]",
+      "domain_tag": "[\"Java\"]",
+      "mail_list": [
+        "dev@dolphinscheduler@apache.org"
+      ],
+      "email": "account@whaleops.com",
+      "emailEN": "account@whaleops.com",
+      "mainRepo": [
+        "https://github.com/apache/dolphinscheduler",
+        "https://github.com/WhaleOps/air2phin"
+      ],
+      "programNum": 0,
+      "supportLanguage": 0,
+      "license": [
+        "Apache",
+        "apache"
+      ],
+      "canPublishDirection": -1
+    },
+    {
+      "anchor": "b6635816-1ffc-4547-b962-2d68152731e5",
+      "img": "https://summer-resource.obs.cn-north-4.myhuaweicloud.com:443/org-LOGO_78797147ff7b4e86b0bf864e0ad949f3.png?AccessKeyId=PVWAQ81YUWFDVEUNOSXR&Expires=1881230643&Signature=7RmVOXimkb2dZ5hKxKKdNX9nxnE%3D",
+      "title": "Apache SeaTunnel",
+      "titleEN": "Apache SeaTunnel",
+      "url": "https://seatunnel.apache.org/zh-CN/",
+      "urlEN": "https://seatunnel.apache.org",
+      "description": "Apache SeaTunnel 开源社区遵循 Apache 开源理念，由全球志愿贡献者组成，专注于 Apache SeaTunnel 项目迭代、生态共建与社区运营，致力于打造开放、包容、协作的开源生态。项目自 2017 年开源至今，已汇聚超万名来自各行各业的开发者与使用者，大家携手共建数据集成技术生态，持续推动分布式数据同步技术创新与落地实践。",
+      "descriptionEn": "The Apache SeaTunnel open-source community adheres to Apache open-source principles. Composed of volunteer contributors worldwide, it focuses on the iterative development of the Apache SeaTunnel project, ecosystem co-construction and community operations, and is committed to building an open, inclusive and collaborative open-source ecosystem. Since the project went open-source in 2017, it has gathered more than ten thousand developers and users from all walks of life. Together, we jointly build the data integration technology ecosystem and continuously advance the innovation and practical implementation of distributed data synchronization technologies.",
+      "full_des": "Apache SeaTunnel 是一款超高性能数据集成工具，是面向分布式生产系统的数据集成底座，具备容错、模式演进与多引擎执行能力，覆盖批处理、流处理、CDC、多模态与 AI 数据场景。2023 年 6 月 1 日， SeaTunnel从 Apache 孵化器毕业成为顶级项目，这也是 Apache 基金会中第一个诞生自中国的数据集成平台项目。目前，SeaTunnel 在GitHub 上Star 数达 9.6k+，Contributor 500+，社区达到10000+人规模。截至目前，SeaTunnel 已在3000+企业生产环境中使用，如 Bilibili、新浪、水滴筹、搜狗、Shopee、唯品会等公司将其广泛应用于海量数据集成、数据 ETL、数据聚合以及多源数据处理等场景中。",
+      "full_desEN": "Apache SeaTunnel is an ultra-high-performance data integration tool and a data integration foundation built for distributed production systems. It features fault tolerance, schema evolution and multi-engine execution capabilities, covering batch processing, stream processing, CDC, multimodal data and AI data scenarios.\n\nOn June 1, 2023, SeaTunnel graduated from the Apache Incubator to become a Top-Level Project (TLP). It is also the first data integration platform originating from China within the Apache Software Foundation.\n\nAt present, SeaTunnel has gained over 9.6k GitHub Stars and more than 500 Contributors, with a community size exceeding 10,000 members. Up to now, SeaTunnel has been deployed in production environments of more than 3,000 enterprises. Companies including Bilibili, Sina, Shuidichou, Sogou, Shopee and Vipshop widely adopt it for massive data integration, data ETL, data aggregation, multi-source data processing and other scenarios.",
+      "tech_tag": "[[\"dev\",\"DataOps\"],[\"web\",\"JavaFX\"],[\"datas\",\"Data Science\"],[\"datas\",\"Database\"]]",
+      "domain_tag": "[\"Java\",\"Python\"]",
+      "mail_list": [
+        "dev@seatunnel.apache.org"
+      ],
+      "email": "dev@seatunnel.apache.org",
+      "emailEN": "dev@seatunnel.apache.org",
+      "mainRepo": [
+        "https://seatunnel.apache.org"
+      ],
+      "programNum": 0,
+      "supportLanguage": 0,
+      "license": [
+        "Apache License 2.0"
+      ],
+      "canPublishDirection": -1
+    },
+    {
+      "anchor": "9849cea0-a993-4120-8359-ab5b82ff55fc",
+      "img": "https://summer-resource.obs.cn-north-4.myhuaweicloud.com:443/org-LOGO_66a17b172c4f47a281d9f24c75ad3966.png?AccessKeyId=PVWAQ81YUWFDVEUNOSXR&Expires=1881230643&Signature=K%2F6AiQDb4Sgp%2BE56HUktEZ9UiBA%3D",
+      "title": "星绽OS",
+      "titleEN": "Asterinas",
+      "url": "https://asterinas.github.io/",
+      "urlEN": "https://asterinas.github.io/",
+      "description": "星绽OS（Asterinas）是下一代通用开源OS内核，提供Linux兼容的ABI，完全使用Rust编写",
+      "descriptionEn": "Asterinas is a next-generation, general-purpose, open-source OS kernel, providing Linux ABI and written from scratch in Rust",
+      "full_des": "星绽OS（Asterinas）是下一代通用开源OS内核，由中关村实验室、蚂蚁集团、北京大学、南方科技大学等单位联合发起并开源，它提供与Linux兼容的接口，但通过架构层面的创新从根本上解决了长期困扰Linux的内存安全相关的漏洞，这使得星绽OS对安全攸关的应用场景极具吸引力，比如机密与隐私计算、多租户公有云、自动驾驶与具身智能等等。\n\n● 安全可靠：采用Rust语言和基于框内核架构，极大提升了OS内核的内存安全保障；\n● 性能卓越：经过高度优化，在业界公认的基准测试上（如LMbench等）对齐Linux的性能；\n● 广泛适用：支持多种CPU体系架构（如x86-64和riscv64），支持各种应用场景；\n● 生态兼容：提供与Linux兼容的系统调用（目前超过200个），众多Linux应用开箱即用。",
+      "full_desEN": "Asterinas is a next-generation, general-purpose open source operating system kernel initiated and open sourced by organizations including Zhongguancun Laboratory, Ant Group, Peking University, and Southern University of Science and Technology. It offers Linux-compatible interfaces while fundamentally resolving the long-standing memory safety vulnerabilities that have plagued Linux through architectural innovations. This makes Asterinas highly attractive for security-critical application scenarios such as confidential and privacy computing, multi-tenant public clouds, autonomous driving, and embodied intelligence.\n\n● Security: Utilizes the Rust programming language and a framework-based kernel architecture to significantly enhance the OS kernel’s memory safety.\n● Performance: Highly optimized to deliver performance on par with Linux on industry-recognized benchmarks (e.g., LMbench).\n● Generality: Supports multiple CPU architectures (such as x86-64 and riscv64) and caters to a variety of application scenarios.\n● Compatibility: Provides Linux-compatible system calls (currently over 200), allowing many Linux applications to run out-of-the-box.",
+      "tech_tag": "[[\"os\",\"x86\"],[\"os\",\"Linux\"],[\"os\",\"RISC-V\"]]",
+      "domain_tag": "[\"Rust\"]",
+      "mail_list": [],
+      "email": "tate.thl@antgroup.com",
+      "emailEN": "tate.thl@antgroup.com",
+      "mainRepo": [
+        "https://github.com/asterinas/asterinas"
+      ],
+      "programNum": 8,
+      "supportLanguage": 0,
+      "license": [
+        "Mozilla Public License (MPL) 2.0"
+      ],
+      "canPublishDirection": 1
+    },
+    {
+      "anchor": "2d7e94de-c0e6-49bb-8242-6826d2979e3e",
+      "img": "https://summer-resource.obs.cn-north-4.myhuaweicloud.com:443/org-LOGO_1fb8886454de4569823d7948544dddb1.png?AccessKeyId=PVWAQ81YUWFDVEUNOSXR&Expires=1881230643&Signature=2HBeW%2BZLT9qsUs%2BDJ9rLrGEd%2FnM%3D",
+      "title": "格维开源社区",
+      "titleEN": "Gevico Tech Open Community",
+      "url": "https://github.com/gevico",
+      "urlEN": "https://github.com/gevico",
+      "description": "格维开源社区的名称取意于“格物致知、多维创新、技术包容、社区开放”，是一个聚焦 RISC-V 基础软件、以开源项目建设为主要实践方式的开放技术社区。",
+      "descriptionEn": "Gevico Tech Open Community (GTOC) takes its name from the principles of “investigating things to gain knowledge, multidimensional innovation, technological inclusiveness, and community openness.” It is an open technology community focused on foundational software for RISC-V, with open-source project development at the center of its work.",
+      "full_des": "格维开源社区（Gevico Tech Open Community，GTOC）的名称取意于“格物致知、多维创新、技术包容、社区开放”，是一个聚焦 RISC-V 基础软件、以开源项目建设为主要实践方式的开放技术社区。社区通过代码研发、技术验证、项目共建与上游协作，推动 RISC-V 相关技术沉淀为可运行、可验证、可持续维护的开源实现。\n\nQEMU 是 GTOC 重点投入的技术方向之一。社区围绕 QEMU 开展 RISC-V 设备与板级建模、虚拟化环境构建、测试验证和上游协作，并建设了 QEMU 社区维护版本、qemu-board、QEMU 训练营、技术教程和开源书稿等项目，形成了从技术学习、工程实践到上游贡献的协作路径。\n围绕 RISC-V 与系统软件这条主线，GTOC 的项目也逐渐延伸到模拟器、人工智能、操作系统、编译器和嵌入式系统等方向。Machina 使用 Rust 探索 RISC-V 与 LoongArch64 全系统模拟器；cosim-gpu 连接 QEMU 与 gem5，构建面向 AMD MI300X GPU 的联合仿真环境；RT-Claw 将大模型、Tool Use 与嵌入式系统结合，让 AI 助手运行在 FreeRTOS、RT-Thread、Zephyr 和 Linux 等平台；AntOS、MCS51-ELL 与 MiniDSO-Pro 则沉淀了实时操作系统、硬件抽象平台和开源硬件方面的工程实践。\n\n社区希望以真实项目连接开发者、高校与产业伙伴，共同推进 RISC-V 基础软件及相关开源技术的发展。",
+      "full_desEN": "Gevico Tech Open Community (GTOC) takes its name from the principles of “investigating things to gain knowledge, multidimensional innovation, technological inclusiveness, and community openness.” It is an open technology community focused on foundational software for RISC-V, with open-source project development at the center of its work. Through software development, technical validation, collaborative maintenance, and upstream contribution, GTOC turns RISC-V technologies into runnable, verifiable, and maintainable open-source implementations.\n\nQEMU is one of GTOC’s key technical focus areas. The community works on RISC-V device and board modeling, virtualization environments, testing and validation, and upstream collaboration. It also maintains a QEMU fork, qemu-board, the QEMU Training Camp, technical tutorials, and an open-source book, creating a practical path from learning and hands-on engineering to upstream contribution.\n\nBuilding on its work in RISC-V and system software, GTOC’s projects have expanded into emulation, artificial intelligence, operating systems, compilers, and embedded systems. Machina explores full-system emulation for RISC-V and LoongArch64 in Rust. cosim-gpu connects QEMU with gem5 to provide a co-simulation environment for AMD MI300X GPUs. RT-Claw combines large language models, tool use, and embedded systems, bringing AI assistants to FreeRTOS, RT-Thread, Zephyr, and Linux. AntOS, MCS51-ELL, and MiniDSO-Pro contribute practical work in real-time operating systems, hardware abstraction, and open-source hardware.\n\nGTOC connects developers, universities, and industry partners through real open-source projects, working together to advance foundational software for RISC-V and related open technologies.",
+      "tech_tag": "[[\"os\",\"KVM\"],[\"os\",\"Linux\"],[\"os\",\"QEMU\"],[\"os\",\"RISC-V\"],[\"os\",\"RTOS\"],[\"chip\",\"Chip Design/Verification\"]]",
+      "domain_tag": "[\"C\",\"Rust\",\"Python\"]",
+      "mail_list": [],
+      "email": "chao.liu.zevorn@gmail.com",
+      "emailEN": "chao.liu.zevorn@gmail.com",
+      "mainRepo": [
+        "https://github.com/gevico/cosim-gpu",
+        "https://github.com/gevico/qemu"
+      ],
+      "programNum": 2,
+      "supportLanguage": 0,
+      "license": [
+        "Apache-2.0",
+        "GPL-2.0"
+      ],
+      "canPublishDirection": -1
+    },
+    {
+      "anchor": "b1f8ad0b-8474-43fa-b06f-becf56689bdd",
+      "img": "https://summer-resource.obs.cn-north-4.myhuaweicloud.com:443/org-LOGO_89f149dbcb8e4964b2ddd184e96137c4.png?AccessKeyId=PVWAQ81YUWFDVEUNOSXR&Expires=1881230643&Signature=oz64k25FFPCb1VvlGYyctCBgaOQ%3D",
+      "title": "Kaiwu-PyTorch-Plugin",
+      "titleEN": null,
+      "url": "https://github.com/qboson/kaiwu-pytorch-plugin",
+      "urlEN": null,
+      "description": "Kaiwu-PyTorch-Plugin（KPP）是一个 PyTorch 编程套件，用于在专用量子计算机上对量子原生AI和量子增强AI算法框架进行训练与评估。开发者通过使用 Kaiwu SDK 调用量子真机执行玻尔兹曼分布采样，其他计算（如参数更新）在标准 PyTorch 流程中完成。\n\n插件提供简单易用的接口，使研究人员和开发者能够快速实现能量神经网络模型的训练与验证，并应用于各种机器学习开发任务。",
+      "descriptionEn": null,
+      "full_des": "利用量子玻尔兹曼机编程套件（Kaiwu-PyTorch-Plugin, KPP）可以自由定义和高效训练玻尔兹曼机。Kaiwu-PyTorch-Plugin创新性地将PyTorch和专用量子计算机的采样优势结合，借助PyTorch灵活定义神经网络的能力、量子计算并行特性提供的指数级加速，实现自由定义和训练能量神经网络—玻尔兹曼机&受限玻尔兹曼机（Restricted Boltzmann Machines, RBM）及其扩展神经网络如VAE、Diffusion、GAN等。\n\n玻尔兹曼分布是统计物理的基石之一，刻画了大量粒子构成的系统平衡态规律。玻尔兹曼分布广泛应用于统计物理（热力学平衡）、人工智能（能量模型）以及复杂优化问题（组合优化）研究中。\n\n玻尔兹曼机由2024年诺贝尔物理学奖得主Geoffrey Hinton提出，通过模拟物理系统的能量最小化过程训练网络，使神经元状态按照玻尔兹曼分布（高温随机探索，低温稳定收敛）进行概率更新。由于玻尔兹曼机具备全连接结构，其训练过程需要不断从复杂的玻尔兹曼分布中采样，导致计算复杂度随神经元数量呈指数级增长，本质属于NP-hard问题。专用量子计算机巧妙地搭建了物理Ising模型，由于Ising模型与玻尔兹曼机在数学上的相互映射关系，专用量子计算机凭借量子并行特性可高效处理玻尔兹曼分布采样的优势，能够为经典玻尔兹曼机因采样计算高复杂度而无法高效训练的难点提供解决思路。",
+      "full_desEN": null,
+      "tech_tag": "[[\"datas\",\"AI\"],[\"datas\",\"Machine Learning\"],[\"datas\",\"Natural Language Processing (NLP)\"],[\"datas\",\"PyTorch\"],[\"datas\",\"Deep Learning\"]]",
+      "domain_tag": "[\"Python\"]",
+      "mail_list": [],
+      "email": "developer@boseq.com",
+      "emailEN": null,
+      "mainRepo": [
+        "https://github.com/qboson/kaiwu-pytorch-plugin"
+      ],
+      "programNum": 2,
+      "supportLanguage": 1,
+      "license": [
+        "Apache2.0"
+      ],
+      "canPublishDirection": -1
+    },
+    {
+      "anchor": "22b1e1cb-92ef-446d-b951-1b92f6535cb4",
+      "img": "https://summer-resource.obs.cn-north-4.myhuaweicloud.com:443/org-LOGO_abf7088501a44b65a7b254c93b6f4950.png?AccessKeyId=PVWAQ81YUWFDVEUNOSXR&Expires=1881230643&Signature=WT6CA2Cq7kAgQy75UULlgAM2oHE%3D",
+      "title": "volclava",
+      "titleEN": "",
+      "url": "https://github.com/bytedance/volclava",
+      "urlEN": "",
+      "description": "Volclava 2.1 是一款基于开源 OpenLava 2.0 开发的工作负载调度工具，遵循 GPL 2.0 开源许可证。OpenLava 本身是一款免费开源且与 IBM LSF 完全兼容的工作负载调度器，它支持各类高性能计算和分析应用，其前身是早期版本的 LSF 开源代码，命令行和文件格式与大多数 LSF 功能类似，对用户和管理员都非常友好，容易上手操作。​\nVolclava 针对 OpenLava 的不足进行了优化。它修复了原有的明显缺陷，还添加了诸多必要功能，尤其满足了电子设计自动化（EDA）业务的基本功能需求。在实际应用中，对于小规模集群（节点数少于 100）且对调度性能要求不是特别高的场景，Volclava 表现出色。它能够稳定、高效地进行任务调度。助力芯片设计公司搭建独立自主的芯片研发环境。",
+      "descriptionEn": "",
+      "full_des": "在国内 EDA 领域，调度器的使用情况较为集中。当前，商业 LSF 软件在众多企业和研究机构中广泛应用。然而，过度依赖这一商业软件使得我们面临着显著的供应链风险。一旦软件供应商在授权、技术支持等方面出现变动，或是受到外部不可控因素影响，相关企业和研究工作可能会陷入被动，甚至面临业务中断的困境，这对我国正蓬勃发展的 EDA 产业而言，无疑是潜在的巨大隐患。​\n在此背景下，字节跳动公司开展开源自研调度器 Volclava的研发。Volclava 1.0.0 基于 OpenLava 2.0 进行开发，并遵循 GPL 2.0 开源许可证。OpenLava 作为一款免费开源且与 IBM LSF 完全兼容的工作负载调度器，有着良好的基础，其命令行和文件格式与大多数 LSF 功能类似，便于用户和管理员上手。Volclava 在此之上，致力于为 EDA 领域提供更贴合自身需求的调度解决方案。它在分布式架构下，努力实现对节点管理的有效把控，当新增节点或节点出现故障时，能尽力做到及时感知并尝试进行调整，以维持集群调度工作的基本稳定；同时，通过不同调度策略尝试根据节点资源状况合理分配计算任务，提升资源利用效率。​\nVolclava 承载着重要使命，它期望成为国内 EDA 领域摆脱对单一商业软件依赖的有力助力，为产业发展筑牢根基。未来，期待 Volclava 能够持续迭代优化，不断提升自身性能和稳定性，更精准地满足 EDA 业务多样化的需求，在复杂多变的市场环境中，成长为一款成熟可靠、被广泛认可的国产调度器，为我国 EDA 产业的自主创新发展贡献关键力量。",
+      "full_desEN": "",
+      "tech_tag": "[[\"codelang\",\"Programming Language\"],[\"os\",\"Linux\"],[\"os\",\"GNU\"],[\"os\",\"GCC\"],[\"os\",\"GDB\"],[\"dev\",\"pytest\"],[\"safe\",\"TCP/IP\"],[\"os\",\"CentOS\"],[\"cloudnative\",\"Distributed Storage\"]]",
+      "domain_tag": "[\"C\",\"Python\",\"Shell\"]",
+      "mail_list": [
+        "qinan.cn@picoheart.com",
+        "limingze.jiayou@picoheart.com",
+        "shuguangbo@picoheart.com\n\n"
+      ],
+      "email": "volclava@picoheart.com",
+      "emailEN": "",
+      "mainRepo": [
+        "https://github.com/bytedance/volclava"
+      ],
+      "programNum": 1,
+      "supportLanguage": 1,
+      "license": [
+        "GPL-2.0 license"
+      ],
+      "canPublishDirection": -1
+    }
+  ],
+  "code": 200,
+  "msg": null
+}
