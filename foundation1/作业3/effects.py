@@ -45,11 +45,11 @@ class HealEffect(Effect):
         print(f"{pokemon.name} heals {self.amount} HP!")
 
 
-"""class ChargingEffect(Effect):
+class ChargingEffect(Effect):
     name = "Charging"
 
     def __init__(self, duration: int = 2):
         super().__init__(duration)
-        if duration ==2:"""
+        pass
 
 

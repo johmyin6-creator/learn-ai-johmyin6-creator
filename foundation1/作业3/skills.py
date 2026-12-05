@@ -118,6 +118,8 @@ class Flame_Charge(Skill):
         self.burn_chance=burn_chance
         self.dodge_chance=dodge_chance
     def execute(self,user:"Pokemon",opponent:"Pokemon",damage:int=105):
+        effects_list=user.statuses
+        exists = any(isinstance(status,ChargingEffect) for status in effects_list)
         self.add_status_effect(effects.ChargingEffect(duration=2))
         opponent.add_status_effects(effects.DodgingEffect(duration=2))
 

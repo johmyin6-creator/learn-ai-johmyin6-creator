@@ -8,7 +8,10 @@ cookies.json
 .env
 
 debug.log
-informations.csv
 attachments/
 zhihu_cookies.json
 cookie.txt
+福大教务处.csv
+informations.csv
+weather_2024_daily.csv
+weather_2024_hourly.csv
