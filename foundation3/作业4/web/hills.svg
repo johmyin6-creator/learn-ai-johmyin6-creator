@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 200">
+<defs>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#c8e8e4"/><stop offset="1" stop-color="#fcf1cd"/></linearGradient>
+ <linearGradient id="lake" x2="0" y2="1"><stop stop-color="#c9e5d4"/><stop offset="1" stop-color="#75b8ae"/></linearGradient>
+ <path id="fir" d="M0 0 -4 12 -2 11 -7 20 -4 19 -10 29 -1 27 -1 34 1 34 1 27 10 29 4 19 7 20 2 11 4 12Z"/>
+</defs>
+<path fill="url(#sky)" d="M0 0h800v200H0z"/>
+<circle cx="609" cy="87" r="60" fill="#ffefbc" opacity=".4"/><circle cx="609" cy="87" r="44" fill="#ffdb8e"/>
+<path fill="#fff9de" opacity=".85" d="M394 71q6-9 24-8 24-26 49-5 24-6 35 13ZM642 60q11-8 28-7 28-31 54-5 19-3 37 12Z"/>
+<path fill="#a5cfc0" d="M252 155 414 105 440 108 507 76 566 108 605 104 644 114 711 74 754 94 800 82V200H250Z"/>
+<path fill="#80b8a9" d="M293 160 428 121 458 126 505 109 559 125 589 127 618 136 638 124 677 115 761 82 800 90V200H270Z"/>
+<path fill="#549887" d="M393 110Q482 118 556 146L680 138 800 98V200H313Z"/>
+<path fill="url(#lake)" d="M302 140H800V200H302Z"/>
+<path fill="#fff1b7" d="M570 143h81l-50 3 33 3-42 2 37 4-59 4 36-6-25-4 29-2Z"/>
+<path fill="#337967" d="M800 98Q744 113 723 130T640 151Q759 164 800 177ZM0 160Q376 100 465 146L545 165 363 175 0 200Z"/>
+<g fill="#296d5b"><use href="#fir" transform="translate(750 91) scale(1.4)"/><use href="#fir" x="730" y="109"/><use href="#fir" transform="translate(775 65) scale(2.1)"/><use href="#fir" x="698" y="119"/><use href="#fir" x="451" y="120"/></g>
+<path fill="#1f594c" d="M800 125Q742 158 714 160L576 189Q482 182 403 150L0 175V200H800Z"/>
+<g fill="#164c40"><use href="#fir" transform="translate(724 119) scale(1.9)"/><use href="#fir" transform="translate(789 86) scale(3.2)"/><use href="#fir" transform="translate(757 128) scale(1.6)"/><use href="#fir" x="695" y="149"/></g>
+<path d="M407 44q40 38 79 6t73-19" fill="none" stroke="#49867a" stroke-width="1.6" stroke-dasharray="5 6"/>
+<path fill="#fff" d="m552 24 58-10-35 33-3-14Z"/><path fill="#609c93" d="m572 33 38-19-32 23-3 10Z"/>
+</svg>

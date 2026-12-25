@@ -4,8 +4,8 @@ from story import DIALOGUES, GIFT_EFFECTS
 
 
 class Game:
-    def __init__(self):
-        self.characters = {
+    def __init__(self) -> None:
+        self.characters: dict[str, Character] = {
             "学姐": Character("学姐", "社团里的艺术少女"),
             "小白": Character("小白", "课堂上的元气同学"),
             "姐姐": Character("姐姐", "食堂里的温柔姐姐"),
@@ -13,7 +13,7 @@ class Game:
         }
         self.current_target = self.characters["None"]
 
-    def start(self):
+    def start(self) -> None:
         print("========== 游戏开始：校园 if·恋 ==========")
         print("你是一名刚刚踏入大学校园的新生。")
         print("在开学典礼上，拿下压倒性成绩第一的你被选为新生代表发言。")
@@ -27,7 +27,7 @@ class Game:
                 if not self.scene_jiejie():  # 姐姐场景
                     print("\n啥，眼前三妹子都不要？？死现充别玩galgame")
 
-    def scene_senpai(self):
+    def scene_senpai(self) -> bool | None:
         print("\n【场景一：社团学姐】")
         print("你路过社团活动室，学姐正拿着画板注意到你。")
         print("学姐：『这位新生？要不要来试试？』")
@@ -47,7 +47,7 @@ class Game:
             print("没有这个选项哦")
             return
 
-    def scene_xiaobai(self):
+    def scene_xiaobai(self) -> bool:
         print("\n【场景二：小白】")
         print("你走进图书馆，发现小白正在奋笔疾书，却被一道算法题难住了。")
         print("小白：『呜呜……这题到底该怎么写呀？』")
@@ -68,7 +68,7 @@ class Game:
             print("你的输入有问题哦")
             return False
 
-    def scene_jiejie(self):
+    def scene_jiejie(self) -> bool:
         print("\n【场景三：姐姐】")
         print(
             "你偶然在校外的咖啡店敲代码,一位看起来成熟知性的姐姐似乎对你感兴趣，缓缓朝你走了过来..."
@@ -89,7 +89,7 @@ class Game:
             print("你继续专注于代码，头也没有抬，姐姐似乎有些失望地离开了。")
             return False
 
-    def story_loop(self):
+    def story_loop(self) -> None:
         """角色线主循环"""
         while True:
             print("\n你要做什么？")

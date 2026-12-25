@@ -40,7 +40,7 @@ def get_body_text(text):
 
 def get_date(text):
     date=re.search(r"(?P<date>\d{4}-\d{2}-\d{2})",text.xpath("string(/html/body/div/div[2]/div[2]/form/div/div[1]/div/div[2]/div[1]/span[1])"))
-    return date.group('date') if date else ""
+    return date.group('date')
 
 def get_fujian(text):
     fujians=[]

@@ -2,12 +2,12 @@ from story import DIALOGUES, GIFT_EFFECTS, ending
 
 
 class Character:
-    def __init__(self, name, role, affinity=0):
+    def __init__(self, name: str, role: str, affinity: int=0) -> None:
         self.name = name
         self.role = role
         self.affinity = affinity
 
-    def talk(self):
+    def talk(self) -> None:
         print(f"你正在和{self.name}对话...")
         # TODO: 补充具体对话，对话内容可以从剧本里面截取 根据主人公的不同，使用不同的对话（你也可以根据好感度的不同/对话次数的不同 改变对话和选项）
         dialogues = DIALOGUES[self.name]
@@ -29,7 +29,7 @@ class Character:
             return
         self.change_affinity(5)
 
-    def give_gift(self, gift):
+    def give_gift(self, gift: str) -> None:
         print(f"你送给 {self.name} 一份 {gift}。")
         # TODO: 完成礼物好感度逻辑（送出不同礼物加不同的好感度） 并调用change_affinity（）函数 传入此次好感度变化的数值value
         if gift in GIFT_EFFECTS:
@@ -43,7 +43,7 @@ class Character:
         else:
             print(f"似乎这种礼物不适合送给{self.name}哦，好感度没有变化。")
 
-    def change_affinity(self, value):
+    def change_affinity(self, value: int) -> None:
         if self.affinity + value > 100:
             value = 100 - self.affinity
             self.affinity += value
@@ -55,7 +55,7 @@ class Character:
             self.affinity += value
         print(f"{self.name} 的好感度变化 {value} -> 当前好感度：{self.affinity}")
 
-    def check_ending(self):
+    def check_ending(self) -> bool:
         if self.affinity >= 100:
             print(f"恭喜！你和 {self.name}{ending[self.name]}")
             return True

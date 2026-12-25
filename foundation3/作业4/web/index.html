@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>拾页 · 待办清单</title>
+    <link rel="stylesheet" href="/style.css" />
+    <script defer src="/vue.global.prod.js"></script>
+    <script defer src="/app.js"></script>
+  </head>
+  <body>
+    <div id="app" v-cloak>
+      <aside>
+        <div class="brand">
+          <svg viewBox="0 0 40 40" width="36" aria-hidden="true">
+            <rect width="40" height="40" rx="12" fill="#16624d" />
+            <path d="M10 10h11q9 0 9 9v11H19q-9 0-9-9Z" fill="#b9edbc" />
+            <path
+              d="m14 20 5 5 9-12"
+              stroke="#16624d"
+              stroke-width="3"
+              stroke-linecap="round"
+              fill="none"
+            /></svg
+          >拾页
+        </div>
+        <div class="caption">我的清单</div>
+        <nav>
+          <button
+            v-for="(label,k) in names"
+            :key="k"
+            :class="{active: status===k && !tag && !term}"
+            @click="view(k)"
+          >
+            <icon :name="k"></icon>{{label}} <span>{{summary[k]}}</span>
+          </button>
+        </nav>
+        <div class="caption">标签</div>
+        <div class="tags">
+          <button
+            v-for="t in tags"
+            :key="t"
+            :class="{active: tag===t}"
+            @click="byTag(t)"
+          >
+            <i :style="{background:color(t)}"></i>{{t}}
+            <span>{{count(t)}}</span>
+          </button>
+        </div>
+        <div class="local"><icon name="db"></icon>数据保存在本机</div>
+      </aside>
+      <main>
+        <header>
+          <div class="date">{{today}}</div>
+          <div class="tools">
+            <form class="search" @submit.prevent="search">
+              <icon name="search"></icon>
+              <input
+                type="search"
+                v-model="query"
+                @input="queueSearch"
+                placeholder="搜索标题或 #编号"
+                aria-label="搜索标题或编号"
+                maxlength="160"
+              />
+            </form>
+            <button class="primary" @click="edit(null)">
+              <icon name="plus"></icon>新建事项
+            </button>
+          </div>
+        </header>
+        <section class="scene">
+          <div class="caption">清单进度</div>
+          <h1 v-if="!summary.all">从一件小事开始</h1>
+          <h1 v-else-if="!summary.pending">清单已全部完成</h1>
+          <h1 v-else>还有 {{summary.pending}} 件待办</h1>
+          <div class="progress">
+            <div><b :style="{width:percent+'%'}"></b></div>
+            {{summary.completed}} / {{summary.all}} 已完成
+          </div>
+        </section>
+        <section class="list">
+          <div class="heading">
+            <h2>
+              {{term ? '搜索结果' : names[status]}}<small>{{total}}</small>
+            </h2>
+            <button class="batch" @click="$refs.bulk.showModal()">
+              <icon name="layers"></icon>批量操作
+            </button>
+          </div>
+          <button class="filter" v-if="tag||term" @click="view(status)">
+            {{[tag,term].filter(Boolean).join(' · ')}}　×
+          </button>
+          <div v-if="error" role="alert" class="error">
+            {{error}} <button @click="refresh">重试</button>
+          </div>
+          <div v-else-if="!items.length&&!loading" class="empty">
+            <svg viewBox="0 0 120 92" width="116" aria-hidden="true">
+              <ellipse cx="60" cy="83" rx="41" ry="5" fill="#e7efe8" />
+              <g stroke="#629780" stroke-width="2" stroke-linecap="round">
+                <rect
+                  x="34"
+                  y="14"
+                  width="56"
+                  height="66"
+                  rx="7"
+                  fill="#cde9d9"
+                  transform="rotate(10 60 48)"
+                />
+                <rect x="31" y="13" width="54" height="67" rx="6" fill="#fff" />
+                <rect
+                  x="46"
+                  y="8"
+                  width="24"
+                  height="10"
+                  rx="4"
+                  fill="#d9efdb"
+                />
+                <path
+                  d="m40 34 3 3 5-6m-8 17 3 3 5-6M55 34h18M55 48h18M40 63h33"
+                  fill="none"
+                />
+                <path d="M102 16v12m-6-6h12M16 45v8m-4-4h8" stroke="#edaf4d" />
+              </g>
+            </svg>
+            <h3>{{summary.all?'没有匹配的事项':'清单还是空的'}}</h3>
+            <button class="text" @click="summary.all?view('all'):edit(null)">
+              {{summary.all?'查看全部事项':'添加第一件待办'}}
+            </button>
+          </div>
+          <article
+            v-for="row in items"
+            :key="row.id"
+            :class="{done:row.completed}"
+          >
+            <input
+              type="checkbox"
+              :checked="row.completed"
+              :aria-label="'切换状态 '+row.title"
+              @change="toggle(row,$event)"
+            />
+            <div class="info">
+              <button class="title" @click="edit(row)">{{row.title}}</button>
+              <div class="meta">
+                <span>#{{row.id}}</span
+                ><button
+                  v-for="t in row.tags"
+                  :key="t"
+                  @click="byTag(t)"
+                  :style="{'--tone':color(t)}"
+                >
+                  {{t}}
+                </button>
+              </div>
+            </div>
+            <button
+              class="action"
+              @click="edit(row)"
+              aria-label="编辑"
+              title="编辑"
+            >
+              <icon name="edit"></icon>
+            </button>
+            <button
+              class="action trash"
+              @click="confirmAction('one',row)"
+              aria-label="删除"
+              title="删除"
+            >
+              <icon name="delete"></icon>
+            </button>
+          </article>
+          <footer v-if="total>0">
+            共 {{total}} 条 <span>第 {{page}} / {{pages}} 页</span>
+            <button
+              :disabled="page<=1"
+              @click="page--;load()"
+              aria-label="上一页"
+            >
+              ‹
+            </button>
+            <button
+              :disabled="page>=pages"
+              @click="page++;load()"
+              aria-label="下一页"
+            >
+              ›
+            </button>
+          </footer>
+        </section>
+      </main>
+      <dialog ref="editor">
+        <form @submit.prevent="save">
+          <h2>
+            {{draft.id?'编辑事项':'新建事项'}}<button
+              type="button"
+              @click="$refs.editor.close()"
+              aria-label="关闭"
+            >
+              ×
+            </button>
+          </h2>
+          <label
+            >事项标题<input
+              ref="title"
+              v-model="draft.title"
+              placeholder="接下来想做什么？"
+              maxlength="160"
+              required
+          /></label>
+          <label
+            >标签<input
+              v-model="draft.labels"
+              placeholder="用逗号分隔，最多 8 个"
+          /></label>
+          <div class="suggest">
+            <button
+              type="button"
+              v-for="t in tags.slice(0,8)"
+              @click="pick(t)"
+              :class="{active:labels.includes(t)}"
+            >
+              {{t}}
+            </button>
+          </div>
+          <p v-if="message" role="alert" class="error">{{message}}</p>
+          <div class="buttons">
+            <button type="button" @click="$refs.editor.close()">取消</button
+            ><button class="primary" :disabled="busy||!draft.title.trim()">
+              保存
+            </button>
+          </div>
+        </form>
+      </dialog>
+      <dialog ref="bulk">
+        <h2>
+          批量操作<button @click="$refs.bulk.close()" aria-label="关闭">
+            ×
+          </button>
+        </h2>
+        <p>操作覆盖所有页，忽略当前搜索和标签筛选。</p>
+        <button
+          v-for="a in actions"
+          :key="a.key"
+          class="option"
+          :class="{danger:a.remove}"
+          :disabled="!summary[a.scope]"
+          @click="confirmAction(a.key)"
+        >
+          {{a.label}} <span>{{summary[a.scope]}} 条</span>
+        </button>
+      </dialog>
+      <dialog ref="confirm">
+        <h2>{{pending.label}}</h2>
+        <p>{{pending.note}}</p>
+        <div class="buttons">
+          <button @click="$refs.confirm.close()">取消</button>
+          <button
+            class="primary"
+            :class="{red:pending.remove}"
+            :disabled="busy"
+            @click="applyAction"
+          >
+            确认
+          </button>
+        </div>
+      </dialog>
+      <div v-if="notice" class="toast" role="status">{{notice}}</div>
+    </div>
+  </body>
+</html>
